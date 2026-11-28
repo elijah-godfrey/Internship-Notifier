@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3947** of **3947** cached companies (all cached companies).
+Showing **3948** of **3948** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -3947,6 +3947,7 @@ Showing **3947** of **3947** cached companies (all cached companies).
 | Prospect Equities | 24 | Medium | 2026-08-03 | gpt-5.6-terra | No | - | A real-estate-focused firm with little apparent software-engineering employer reputation. |
 | SPAICE Technology | 24 | Low | 2026-09-14 | gpt-5.6-terra | No | - | Limited verifiable recognition as a software-engineering employer; its technical career signal is unclear. |
 | Sono Bello | 23 | High | 2026-08-02 | gpt-5.6-terra | No | Sono Bello Centers | Consumer healthcare provider with little meaningful software engineering employer recognition. |
+| Water for Good | 23 | Low | 2026-11-28 | gpt-5.6-terra | No | Lifewater International, Lifewater | International water-and-sanitation nonprofit formed from Water for Good and Lifewater. It has a meaningful mission and some operational technology use, but limited public evidence of a recognized software-engineering organization, selective engineering internship pipeline, or broadly transferable technical-employer signal. |
 | American Rare Earths Limited | 22 | High | 2026-10-16 | gpt-5.6-terra | No | ARR | A niche critical-minerals profile, but public materials position it as a small mining/project-development company rather than a recognized software engineering employer, with little visible software internship or engineering-brand signal. |
 | CloudAct CPA Professional Corporation | 22 | High | 2026-10-16 | gpt-5.6-terra | No | CloudAct, CloudAct CPA | Accounting, tax, ERP, data, and advisory services; public materials indicate a small professional-services firm rather than an established software-engineering employer, so its technical internship signal is limited. |
 | DESIGNME Hair | 22 | Medium | 2026-08-02 | gpt-5.6-terra | No | DESIGNME | Consumer hair-care brand with little established software-engineering reputation. |

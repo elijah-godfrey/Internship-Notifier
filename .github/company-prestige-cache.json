@@ -47560,6 +47560,20 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "water for good": {
+      "aliases": [
+        "Lifewater International",
+        "Lifewater"
+      ],
+      "confidence": "low",
+      "display_name": "Water for Good",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 23,
+      "reason": "International water-and-sanitation nonprofit formed from Water for Good and Lifewater. It has a meaningful mission and some operational technology use, but limited public evidence of a recognized software-engineering organization, selective engineering internship pipeline, or broadly transferable technical-employer signal.",
+      "reviewed_at": "2026-11-28",
+      "rubric_version": "prestige-v2"
+    },
     "waters": {
       "aliases": [],
       "confidence": "medium",
