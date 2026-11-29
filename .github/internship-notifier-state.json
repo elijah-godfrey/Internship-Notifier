@@ -343,9 +343,9 @@
     "qs:workday:salesforce.wd12.myworkdayjobs.com:JR367516": 1
   },
   "quant_scraper_shas": {
-    "quant-scraper/AI-ML-Internships-New-Grad-2027": "57cac861a331f78dee66faff2a54b81a89b5ede4",
-    "quant-scraper/Big-Tech-Internships-New-Grad-2027": "96fc0a7eb55a862f5920c32179c38db153004008",
-    "quant-scraper/Quant-Internships-New-Grad-2027": "f922f938189830d278dc64e93ead15efd0df3463"
+    "quant-scraper/AI-ML-Internships-New-Grad-2027": "85be497794d6b4202d611141a4fd87cd35223db5",
+    "quant-scraper/Big-Tech-Internships-New-Grad-2027": "c1e99da26cd47d34393e8b50b5216ba3003bab64",
+    "quant-scraper/Quant-Internships-New-Grad-2027": "0e278c741b43c92c80e8e066ee852f8d1ea6860e"
   },
   "seen_apply_keys": [
     "amazon:10535149",
