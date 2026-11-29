@@ -44974,6 +44974,21 @@
       "reviewed_at": "2026-07-18",
       "rubric_version": "prestige-v1"
     },
+    "ttm technologies": {
+      "aliases": [
+        "TTM",
+        "TTMI",
+        "ttm.com"
+      ],
+      "confidence": "medium",
+      "display_name": "TTM Technologies",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 52,
+      "reason": "Established public leader in advanced PCBs, RF, and aerospace/defense electronics, providing a credible specialized engineering signal. However, it is primarily a hardware/manufacturing company rather than a broadly recognized or highly selective software-engineering employer.",
+      "reviewed_at": "2026-11-29",
+      "rubric_version": "prestige-v2"
+    },
     "ttp": {
       "aliases": [
         "The Technology Partnership",

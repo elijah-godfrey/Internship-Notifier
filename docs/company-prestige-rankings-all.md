@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3948** of **3948** cached companies (all cached companies).
+Showing **3949** of **3949** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -2393,6 +2393,7 @@ Showing **3948** of **3948** cached companies (all cached companies).
 | TribalScale | 52 | Medium | 2026-07-18 | gpt-5.6-terra | No | - | Established digital-product consultancy, but consulting work carries a more modest software-engineering prestige signal. |
 | Trillium Trading | 52 | Medium | 2026-10-16 | gpt-5.6-terra | No | Trillium, Trillium Management, Trillium Labs | A real in-house engineering function building trading technology and the Surveyor surveillance product, but its software-engineering brand and broader career signal are niche and materially less established than elite quantitative-trading or major technology employers. |
 | TriNet | 52 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established HR technology and services company, but not widely considered a top software-engineering brand. |
+| TTM Technologies | 52 | Medium | 2026-11-29 | gpt-5.6-terra | No | TTM, TTMI, ttm.com | Established public leader in advanced PCBs, RF, and aerospace/defense electronics, providing a credible specialized engineering signal. However, it is primarily a hardware/manufacturing company rather than a broadly recognized or highly selective software-engineering employer. |
 | UMB Financial Corporation | 52 | Medium | 2026-10-16 | gpt-5.6-terra | No | UMB Bank, UMB | A long-established regional financial institution with meaningful technology operations, but its employer brand is primarily banking rather than a broadly recognized or highly selective software-engineering destination. |
 | University Health Network | 52 | Medium | 2026-08-02 | gpt-5.6-terra | No | UHN | Respected academic health network with technical work in healthcare and research, but a limited general software-engineering brand. |
 | Uplinq | 52 | Low | 2026-11-20 | gpt-5.6-terra | No | Uplinq AI, uplinq.com | Venture-backed AI bookkeeping and tax startup with a real product engineering internship, but limited broad recognition or established software-engineering prestige beyond its fintech niche. |
