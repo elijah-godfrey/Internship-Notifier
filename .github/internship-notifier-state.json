@@ -1,6 +1,6 @@
 {
-  "closed_ids_sha": "1574cc2878620604aba153e2599c5ac8627a5299",
-  "listings_sha": "1574cc2878620604aba153e2599c5ac8627a5299",
+  "closed_ids_sha": "0324e5a7272d56a533b0d2ddd4de70ade44a77ca",
+  "listings_sha": "0324e5a7272d56a533b0d2ddd4de70ade44a77ca",
   "quant_scraper_bootstrapped": true,
   "quant_scraper_posted": {
     "qs:amazon:10535149": "2026-11-14",
@@ -343,9 +343,9 @@
     "qs:workday:salesforce.wd12.myworkdayjobs.com:JR367516": 1
   },
   "quant_scraper_shas": {
-    "quant-scraper/AI-ML-Internships-New-Grad-2027": "85be497794d6b4202d611141a4fd87cd35223db5",
-    "quant-scraper/Big-Tech-Internships-New-Grad-2027": "c1e99da26cd47d34393e8b50b5216ba3003bab64",
-    "quant-scraper/Quant-Internships-New-Grad-2027": "0e278c741b43c92c80e8e066ee852f8d1ea6860e"
+    "quant-scraper/AI-ML-Internships-New-Grad-2027": "2953810f2577750189a05872801160f8581115b5",
+    "quant-scraper/Big-Tech-Internships-New-Grad-2027": "183344620a71a5bca8c6c3ff74377edfff805611",
+    "quant-scraper/Quant-Internships-New-Grad-2027": "2fe3d75c3a6b2843c89b221cc2b06ab3a575c961"
   },
   "seen_apply_keys": [
     "amazon:10535149",
