@@ -237,7 +237,7 @@
     "qs:workday:cisco.wd5.myworkdayjobs.com:2026049": "2026-10-24",
     "qs:workday:cisco.wd5.myworkdayjobs.com:2028084": "2026-10-17",
     "qs:workday:intel.wd1.myworkdayjobs.com:JR0287092": "2026-11-23",
-    "qs:workday:intel.wd1.myworkdayjobs.com:JR0287977": "2026-10-29",
+    "qs:workday:intel.wd1.myworkdayjobs.com:JR0287977": "2026-10-30",
     "qs:workday:intel.wd1.myworkdayjobs.com:JR0288086": "2026-10-26",
     "qs:workday:intel.wd1.myworkdayjobs.com:JR0288661": "2026-10-29",
     "qs:workday:nvidia.wd5.myworkdayjobs.com:JR2025096": "2026-10-31",
@@ -343,9 +343,9 @@
     "qs:workday:salesforce.wd12.myworkdayjobs.com:JR367516": 1
   },
   "quant_scraper_shas": {
-    "quant-scraper/AI-ML-Internships-New-Grad-2027": "cf88adf53b23e374f3a76ca279f85bb445bc0210",
-    "quant-scraper/Big-Tech-Internships-New-Grad-2027": "c1343c6b64f0b48755263cf764d6a2a47aed8322",
-    "quant-scraper/Quant-Internships-New-Grad-2027": "ff52851477089a28d60726fc31f202e2d81f43c5"
+    "quant-scraper/AI-ML-Internships-New-Grad-2027": "57cac861a331f78dee66faff2a54b81a89b5ede4",
+    "quant-scraper/Big-Tech-Internships-New-Grad-2027": "96fc0a7eb55a862f5920c32179c38db153004008",
+    "quant-scraper/Quant-Internships-New-Grad-2027": "f922f938189830d278dc64e93ead15efd0df3463"
   },
   "seen_apply_keys": [
     "amazon:10535149",
