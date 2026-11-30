@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3952** of **3952** cached companies (all cached companies).
+Showing **3954** of **3954** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -910,6 +910,7 @@ Showing **3952** of **3952** cached companies (all cached companies).
 | Intrinsic Technologies, Inc. | 66 | Medium | 2026-10-16 | gpt-5.6-terra | No | Axiom | $20M Series A led by Paradigm and Standard Crypto and technically demanding open-source ZK work give it a solid specialized engineering signal, but its recognition is largely confined to the crypto/ZK ecosystem rather than broad software engineering. |
 | JMP Statistical Discovery | 66 | High | 2026-08-02 | gpt-5.6-terra | No | JMP | Well-regarded analytics and statistical software organization with a credible technical product-engineering reputation. |
 | Kinetic Systems and Technologies, Inc. | 66 | Medium | 2026-10-16 | gpt-5.6-terra | No | Kinetic Systems | A 2025 Stanford PhD spinout backed by General Catalyst and other notable investors, with a technically credible research focus in healthcare AI; however, its very early stage and limited broader engineering-market recognition keep the software-internship signal below top-tier. |
+| KPMG | 66 | High | 2026-11-30 | gpt-5.6-terra | No | KPMG International, KPMG LLP, KPMG US, kpmg.com | Globally recognized Big Four professional-services brand with substantial technology, data, and engineering consulting work. It is a solid resume signal and can be selective, but its primary reputation is audit, tax, and advisory rather than elite product-focused software engineering. |
 | Latitude | 66 | Medium | 2026-10-16 | gpt-5.6-terra | No | Latitude Games, AI Dungeon, Voyage | Early, technically distinctive LLM-game work, meaningful user traction, and backing from NFX, Griffin Gaming Partners, Album VC, and later Google’s AI Futures Fund make it a solid software-engineering signal. |
 | Lazard | 66 | High | 2026-10-19 | gpt-5.6-terra | No | Lazard Financial Advisory, Lazard Asset Management, lazard.com | Highly respected global financial-advisory and asset-management firm with a credible AI/data and software-engineering internship path. It is a strong finance-tech signal, though its engineering brand is materially less prominent than that of leading technology companies. |
 | LegalZoom | 66 | High | 2026-08-02 | gpt-5.6-terra | No | - | Well-known legal-tech consumer platform with a meaningful product-engineering signal, though below elite technology-company prestige. |
@@ -1836,6 +1837,7 @@ Showing **3952** of **3952** cached companies (all cached companies).
 | TELUS Digital | 57 | High | 2026-10-19 | gpt-5.6-terra | No | TELUS International, TELUS Digital Experience, TIXT, WillowTree | Established global digital, AI-data, and customer-experience services company with credible product-engineering depth through WillowTree. It is a solid recognizable signal, but its brand is centered more on enterprise services and CX outsourcing than on a broadly selective, elite software-engineering hiring reputation. |
 | Terex | 57 | High | 2026-08-02 | gpt-5.6-terra | No | - | Established industrial equipment manufacturer with credible engineering work, but a modest software-specific brand. |
 | The Wharton School | 57 | High | 2026-08-02 | gpt-5.6-terra | No | Wharton | Exceptionally prestigious business school, but its employer signal for software engineering roles is more academic and institution-specific. |
+| Thornton Tomasetti | 57 | Medium | 2026-11-30 | gpt-5.6-terra | No | thorntontomasetti.com | Well-regarded global structural and applied-science consultancy with credible in-house scientific software, simulation and R&D work. It offers a meaningful but highly industry-specific software engineering signal; it is not broadly recognized as a top software employer. |
 | Trackonomy Systems | 57 | Medium | 2026-10-16 | gpt-5.6-terra | No | Trackonomy, Trackonomy Group | Silicon-to-cloud IoT platform, developer API, enterprise deployments, and recent InPlay and Identiv IoT acquisitions make it a credible specialized engineering employer, but it has limited broad recognition as a top software-engineering brand. |
 | Uncountable | 57 | Medium | 2026-07-18 | gpt-5.6-terra | No | - | Specialized software company with a credible technical product focus, but limited mainstream engineering-brand recognition. |
 | Unisys | 57 | High | 2026-08-02 | gpt-5.6-terra | No | - | Established enterprise IT and technology-services company with relevant engineering roles, though its software brand is not top-tier. |

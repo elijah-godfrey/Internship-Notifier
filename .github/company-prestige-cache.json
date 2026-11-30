@@ -25100,6 +25100,22 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "kpmg": {
+      "aliases": [
+        "KPMG International",
+        "KPMG LLP",
+        "KPMG US",
+        "kpmg.com"
+      ],
+      "confidence": "high",
+      "display_name": "KPMG",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 66,
+      "reason": "Globally recognized Big Four professional-services brand with substantial technology, data, and engineering consulting work. It is a solid resume signal and can be selective, but its primary reputation is audit, tax, and advisory rather than elite product-focused software engineering.",
+      "reviewed_at": "2026-11-30",
+      "rubric_version": "prestige-v2"
+    },
     "kqed": {
       "aliases": [
         "KQED Public Media"
@@ -43961,6 +43977,19 @@
       "reason": "Well-regarded photonics and scientific-hardware employer; software work is credible but not its main career signal.",
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
+    },
+    "thornton tomasetti": {
+      "aliases": [
+        "thorntontomasetti.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Thornton Tomasetti",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 57,
+      "reason": "Well-regarded global structural and applied-science consultancy with credible in-house scientific software, simulation and R&D work. It offers a meaningful but highly industry-specific software engineering signal; it is not broadly recognized as a top software employer.",
+      "reviewed_at": "2026-11-30",
+      "rubric_version": "prestige-v2"
     },
     "thrivent": {
       "aliases": [
