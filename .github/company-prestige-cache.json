@@ -10723,6 +10723,19 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "conning": {
+      "aliases": [
+        "Conning Holdings Limited"
+      ],
+      "confidence": "medium",
+      "display_name": "Conning",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 50,
+      "reason": "Established insurance-focused investment manager with a real risk-modeling software business and an IT internship program, but its engineering brand and selectivity are primarily niche rather than broadly recognized across software recruiting.",
+      "reviewed_at": "2026-11-30",
+      "rubric_version": "prestige-v2"
+    },
     "connor clark and lunn financial group": {
       "aliases": [
         "CC&L Financial Group",
@@ -24470,6 +24483,20 @@
       "reason": "Respected engineering and consulting firm, though its reputation is primarily outside mainstream software engineering.",
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
+    },
+    "kearney": {
+      "aliases": [
+        "Kearney & Company P.C.",
+        "kearneyco.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Kearney & Company",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 44,
+      "reason": "Established federal financial-management, audit, and technology consultancy with a genuine technology internship track, but its core reputation is government accounting and advisory rather than software engineering. It is a credible specialized signal, with limited broad recognition in mainstream engineering recruiting.",
+      "reviewed_at": "2026-11-30",
+      "rubric_version": "prestige-v2"
     },
     "kearny bank": {
       "aliases": [],

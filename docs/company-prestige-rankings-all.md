@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3950** of **3950** cached companies (all cached companies).
+Showing **3952** of **3952** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -2490,6 +2490,7 @@ Showing **3950** of **3950** cached companies (all cached companies).
 | Citizens Financial Group | 50 | High | 2026-08-02 | gpt-5.6-terra | No | Citizens, Citizens Bank | Established regional banking employer with technical roles, but limited broad software-engineering prestige. |
 | City of Austin | 50 | Medium | 2026-07-24 | gpt-5.6-terra | No | City of Austin, Texas | Recognizable public-sector employer with potentially meaningful civic-tech work, but limited broad selectivity or software-engineering prestige signal. |
 | Concord | 50 | Low | 2026-10-16 | gpt-5.6-terra | No | Concord Now, Concord Technologies, Concord CLM | An established B2B SaaS product company, but it has limited broad recognition or demonstrated top-tier selectivity within software engineering. |
+| Conning | 50 | Medium | 2026-11-30 | gpt-5.6-terra | No | Conning Holdings Limited | Established insurance-focused investment manager with a real risk-modeling software business and an IT internship program, but its engineering brand and selectivity are primarily niche rather than broadly recognized across software recruiting. |
 | Consensus Cloud Solutions | 50 | Medium | 2026-07-18 | gpt-5.6-terra | No | Consensus Cloud | Established cloud communications and document-services company, but with modest visibility as a software-engineering destination. |
 | Creative Artists Agency | 50 | Medium | 2026-08-02 | gpt-5.6-terra | No | CAA | Highly recognizable entertainment agency, though software engineering is not its core career signal. |
 | Crowe | 50 | Medium | 2026-08-02 | gpt-5.6-terra | No | Crowe LLP | Established accounting and consulting firm, but its software-engineering brand is not a primary market signal. |
@@ -3148,6 +3149,7 @@ Showing **3950** of **3950** cached companies (all cached companies).
 | Hive Financial Systems | 44 | Medium | 2026-10-16 | gpt-5.6-terra | No | HiveFS | A real technology and internship presence, but limited broad recognition or established top-tier software-engineering brand. |
 | HUB International | 44 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Large insurance brokerage with ordinary technical-employer signaling; it is not broadly known for software engineering. |
 | Ibility LLC | 44 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | Credible technology, data/AI, and systems-integration work for public-sector healthcare, but is a relatively small, specialized consulting employer with limited broad software-engineering brand recognition or evidence of exceptional SWE selectivity. |
+| Kearney & Company | 44 | Medium | 2026-11-30 | gpt-5.6-terra | No | Kearney & Company P.C., kearneyco.com | Established federal financial-management, audit, and technology consultancy with a genuine technology internship track, but its core reputation is government accounting and advisory rather than software engineering. It is a credible specialized signal, with limited broad recognition in mainstream engineering recruiting. |
 | LMI | 44 | Medium | 2026-08-02 | gpt-5.6-terra | No | Logistics Management Institute | Established government consulting and technology contractor, with credible domain work but modest broad software-engineering brand recognition. |
 | Magnera Corporation | 44 | Medium | 2026-10-16 | gpt-5.6-terra | No | MAGN | A substantial global industrial employer, but its public identity and reputation center on materials manufacturing rather than a selective or broadly recognized software-engineering brand, making it an ordinary-to-moderate technical career signal. |
 | NetNow Financial Inc. | 44 | High | 2026-10-16 | gpt-5.6-terra | No | NetNow | Credible fintech validation, including its September 2026 acquisition by BlackLine, but it remains a young, specialized company with limited standalone software-engineering brand recognition or demonstrated internship selectivity. |
