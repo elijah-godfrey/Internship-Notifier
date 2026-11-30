@@ -28,6 +28,8 @@
     "qs:greenhouse:6865687002": "2026-10-23",
     "qs:greenhouse:6866538002": "2026-10-22",
     "qs:greenhouse:7011263002": "2026-11-20",
+    "qs:greenhouse:7231006": "2026-11-30",
+    "qs:greenhouse:7905463": "2026-11-30",
     "qs:greenhouse:7974943": "2026-08-18",
     "qs:greenhouse:8000323": "2026-08-18",
     "qs:greenhouse:8002989": "2026-08-08",
@@ -52,6 +54,7 @@
     "qs:greenhouse:8773447002": "2026-11-27",
     "qs:greenhouse:8777760002": "2026-11-27",
     "qs:greenhouse:8847738002": "2026-10-05",
+    "qs:greenhouse:8964939002": "2026-11-30",
     "qs:lever:315f695d-04d1-4a9a-848e-cb2bec7a997e": "2025-12-11",
     "qs:lever:ac0dc094-2480-43c2-8495-26ade227ff4f": "2026-03-10",
     "qs:lever:ef725594-42dd-4f0d-ba8e-df8179dbc6cb": "2022-08-03",
@@ -343,9 +346,9 @@
     "qs:workday:salesforce.wd12.myworkdayjobs.com:JR367516": 1
   },
   "quant_scraper_shas": {
-    "quant-scraper/AI-ML-Internships-New-Grad-2027": "e63e5a6b56609a4538e665a88e7834537c0b243f",
-    "quant-scraper/Big-Tech-Internships-New-Grad-2027": "d864c8dab42cb4eb6edfafe042a85f66033a2ac5",
-    "quant-scraper/Quant-Internships-New-Grad-2027": "bd0fc8509f7271451ea3be2985ea9f465fc3ff0c"
+    "quant-scraper/AI-ML-Internships-New-Grad-2027": "d4769e16949668da8b5c1b26d294b15bade812ce",
+    "quant-scraper/Big-Tech-Internships-New-Grad-2027": "6de07a8df4af8bd8f390f25c7dc29416b9c757b5",
+    "quant-scraper/Quant-Internships-New-Grad-2027": "732f10417ec0d2272419f0aff492fdccf7198f45"
   },
   "seen_apply_keys": [
     "amazon:10535149",
