@@ -1,6 +1,6 @@
 {
-  "closed_ids_sha": "114e64d63f6b7e3c2b6ec49ae0ed330ab636032a",
-  "listings_sha": "114e64d63f6b7e3c2b6ec49ae0ed330ab636032a",
+  "closed_ids_sha": "cb1b4773fbe677f23a4269f2c7bc072a6bde78f2",
+  "listings_sha": "cb1b4773fbe677f23a4269f2c7bc072a6bde78f2",
   "quant_scraper_bootstrapped": true,
   "quant_scraper_posted": {
     "qs:amazon:10535149": "2026-11-14",
@@ -12734,6 +12734,7 @@
     "84605adf-afe0-493f-be27-5dfabb649811",
     "84606289-9dfc-46a0-b830-87e7e99d8a36",
     "846285eb-2016-4a44-99e9-80f844f4a550",
+    "8463f3ca-a1af-4b4a-93b8-145006e74a83",
     "84664a1e-f4f3-4084-a0ae-e34ca1f5e6a8",
     "8468a0fc-41d7-41eb-b908-66f723a8eea4",
     "846f5230-aa25-4b5b-a053-77098a55ceee",
@@ -13774,6 +13775,7 @@
     "8fbf9282-dab1-49a0-a4b2-061944e6630c",
     "8fc02634-7bf1-4c6c-9d32-78f048f7e7e6",
     "8fc2cb90-08e3-4ad4-bd72-2f24096d4905",
+    "8fc4d076-9ba1-4609-ad0f-a2f843fcda6a",
     "8fc5dfae-9745-459b-8c40-2c93d630e074",
     "8fc66732-6368-4077-ac51-1a98504da240",
     "8fc7291e-0de8-484f-8554-ea5ae8d9b5dd",
