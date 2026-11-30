@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3949** of **3949** cached companies (all cached companies).
+Showing **3950** of **3950** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1069,6 +1069,7 @@ Showing **3949** of **3949** cached companies (all cached companies).
 | Cross River Bank | 64 | Medium | 2026-08-02 | gpt-5.6-terra | No | Cross River | Recognized fintech-oriented bank with a credible technology platform, though not a top-tier engineering signal. |
 | D2L | 64 | High | 2026-08-02 | gpt-5.6-terra | No | Desire2Learn | Well-known learning-platform company with a credible software product and engineering organization, especially in edtech. |
 | Dexcom | 64 | High | 2026-08-02 | gpt-5.6-terra | No | - | Well-regarded medical-device company whose connected health products create a meaningful, though specialized, engineering signal. |
+| Dymon Asia Capital | 64 | Medium | 2026-11-30 | gpt-5.6-terra | No | Dymon Asia, Dymon Asia Capital (Singapore) Pte. Ltd., Dymon Asia Capital (DIFC) Limited, dymonasia.com | Established Asia-focused alternative investment manager with meaningful quantitative, data, AI, and engineering work. It is a credible specialized finance signal, but has limited broad recognition as a top software-engineering employer. |
 | Enveda Biosciences | 64 | Medium | 2026-08-02 | gpt-5.6-terra | No | Enveda | AI-enabled drug-discovery positioning offers a strong specialized technical signal, though it is less established than major technology employers. |
 | Exotec | 64 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Well-regarded warehouse-robotics company with credible technical work, though its software brand is primarily robotics and logistics-specific. |
 | Fable Security Inc | 64 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | $31M launch financing led by Greylock and Redpoint is a meaningful positive signal, but it is a very young company with an emerging—not yet broadly established—software-engineering brand. |

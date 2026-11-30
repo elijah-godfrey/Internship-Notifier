@@ -13879,6 +13879,22 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "dymon asia capital": {
+      "aliases": [
+        "Dymon Asia",
+        "Dymon Asia Capital (Singapore) Pte. Ltd.",
+        "Dymon Asia Capital (DIFC) Limited",
+        "dymonasia.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Dymon Asia Capital",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 64,
+      "reason": "Established Asia-focused alternative investment manager with meaningful quantitative, data, AI, and engineering work. It is a credible specialized finance signal, but has limited broad recognition as a top software-engineering employer.",
+      "reviewed_at": "2026-11-30",
+      "rubric_version": "prestige-v2"
+    },
     "dynamic catholic": {
       "aliases": [
         "Dynamic Catholic Institute"
