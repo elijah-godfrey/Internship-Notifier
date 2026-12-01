@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3960** of **3960** cached companies (all cached companies).
+Showing **3961** of **3961** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -962,6 +962,7 @@ Showing **3960** of **3960** cached companies (all cached companies).
 | AllianceBernstein | 65 | Medium | 2026-09-11 | gpt-5.6-terra | No | AB, AllianceBernstein Holding L.P. | Well-regarded global asset manager with meaningful technology work, though its software-engineering brand is secondary to finance. |
 | Apptronik | 65 | Medium | 2026-07-27 | gpt-5.6-terra | No | - | Notable humanoid-robotics company with a technically compelling engineering brand, though its software-employer signal is still less established than leading robotics firms. |
 | Autostore | 65 | High | 2026-08-02 | gpt-5.6-terra | No | AutoStore Holdings Ltd. | Respected warehouse-automation and robotics company with meaningful systems and software engineering relevance. |
+| Avanade | 65 | High | 2026-12-01 | gpt-5.6-terra | No | Avanade International Corporation, Avanade.com | Well-recognized Microsoft-focused technology consultancy backed by Accenture and Microsoft, with a credible engineering brand in cloud, data, and enterprise delivery; solid signal, though less selective and less broadly elite than top product-engineering employers. |
 | BambooHR | 65 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized HR SaaS company with a credible product-engineering reputation, though not in the top software-employer tier. |
 | Beacon Software | 65 | Medium | 2026-10-16 | gpt-5.6-terra | No | Beacon Holdings, Beacon Acquisition Corp. | Toronto-based Beacon Software, now branded Beacon Holdings: a well-funded AI-focused software acquirer with centralized product and engineering work, but a very new and still-emerging standalone engineering brand. |
 | Booz Allen | 65 | High | 2026-08-02 | gpt-5.6-terra | No | Booz Allen Hamilton, BAH | Widely recognized government and technology consultancy with substantial technical work, though its brand is less software-product-centric. |
@@ -3335,7 +3336,6 @@ Showing **3960** of **3960** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
-| Southern Poverty Law Center | 43 | High | 2026-12-01 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with meaningful public-interest brand value, but it is primarily a legal and advocacy organization rather than a software engineering employer; its technical roles offer limited software-industry signaling. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
@@ -3894,6 +3894,7 @@ Showing **3960** of **3960** cached companies (all cached companies).
 | Plot Technologies | 28 | Low | 2026-09-29 | gpt-5.6-terra | No | - | Limited broadly recognized evidence of a strong or selective software-engineering employer brand under this exact company name. |
 | Premium Merchant Funding | 28 | Medium | 2026-10-16 | gpt-5.6-terra | No | PMF, Premium Merchant Funding One, LLC | An established alternative-finance business, but public evidence indicates a sales/financial-services-focused organization rather than a recognized software engineering employer; its technical brand and software-internship signal appear limited. |
 | Road Commission for Oakland County | 28 | High | 2026-11-17 | gpt-5.6-terra | No | RCOC, rcocweb.org | Established county-level transportation agency with IT work and internships, but its employer reputation is primarily local civil infrastructure rather than software engineering; it has limited broader technical-brand signal or selectivity. |
+| Southern Poverty Law Center | 28 | Medium | 2026-12-01 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with internal technology roles, but it is not a software-focused employer and carries limited software-engineering brand or technical selectivity signal. |
 | Spectra Scientific Inc. | 28 | High | 2026-10-16 | gpt-5.6-terra | No | - | An established niche in groundwater sampling, pumps, sensors, and telemetry, but public evidence indicates a small industrial-instrumentation business rather than a recognized or highly selective software-engineering employer. |
 | STEM Xpert LLC | 28 | Medium | 2026-10-16 | gpt-5.6-terra | No | VerisFederal LLC, STEMXpert | Own site describes outsourced software-product development alongside engineering and workforce services; public profiles indicate a small private firm and a later VerisFederal DBA, with limited broad software-engineering brand recognition or evidence of exceptional internship selectivity. |
 | Upstream USA | 28 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Mission-driven nonprofit organization with little established software-engineering employer recognition. |

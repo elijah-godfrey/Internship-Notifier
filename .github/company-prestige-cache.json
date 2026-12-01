@@ -4621,6 +4621,20 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "avanade": {
+      "aliases": [
+        "Avanade International Corporation",
+        "Avanade.com"
+      ],
+      "confidence": "high",
+      "display_name": "Avanade",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 65,
+      "reason": "Well-recognized Microsoft-focused technology consultancy backed by Accenture and Microsoft, with a credible engineering brand in cloud, data, and enterprise delivery; solid signal, though less selective and less broadly elite than top product-engineering employers.",
+      "reviewed_at": "2026-12-01",
+      "rubric_version": "prestige-v2"
+    },
     "avathon": {
       "aliases": [],
       "confidence": "medium",
@@ -40463,12 +40477,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 43,
-      "reason": "Nationally recognized civil-rights nonprofit with meaningful public-interest brand value, but it is primarily a legal and advocacy organization rather than a software engineering employer; its technical roles offer limited software-industry signaling.",
+      "prestige_score": 28,
+      "reason": "Recognized U.S. civil-rights nonprofit with internal technology roles, but it is not a software-focused employer and carries limited software-engineering brand or technical selectivity signal.",
       "reviewed_at": "2026-12-01",
       "rubric_version": "prestige-v2"
     },
