@@ -40467,8 +40467,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 42,
-      "reason": "A nationally recognized civil-rights nonprofit with a real IT and data-systems function, but it is not a software company and has limited software-engineering brand or demonstrated technical selectivity. The name provides a modest mission-driven/public-interest signal rather than a strong general SWE signal.",
+      "prestige_score": 43,
+      "reason": "A nationally recognized civil-rights nonprofit with established IT and digital functions, but not a software company and without a strong software-engineering hiring or technical-brand signal.",
       "reviewed_at": "2026-12-01",
       "rubric_version": "prestige-v2"
     },
