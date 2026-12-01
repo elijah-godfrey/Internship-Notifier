@@ -40448,12 +40448,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 34,
-      "reason": "Well-known civil-rights and public-interest nonprofit, but its technical roles are primarily internal IT/data support rather than a recognized software-engineering training or hiring signal.",
+      "reason": "Nationally recognized civil-rights nonprofit, but its primary reputation is legal advocacy and public education rather than software engineering; technical roles appear support-oriented, so it provides limited SWE-specific career signal.",
       "reviewed_at": "2026-12-01",
       "rubric_version": "prestige-v2"
     },
