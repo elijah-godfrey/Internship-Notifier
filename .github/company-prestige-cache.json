@@ -40481,8 +40481,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 30,
-      "reason": "Nationally recognized civil-rights nonprofit, but its technical internships center on internal IT, data, and digital operations rather than a strong software-engineering brand. Ongoing high-profile legal allegations also create material reputational uncertainty.",
+      "prestige_score": 32,
+      "reason": "A nationally recognized civil-rights nonprofit with some technical and data-systems internships, but it is not a software-focused employer and has limited engineering-brand or technical-selectivity signal.",
       "reviewed_at": "2026-12-01",
       "rubric_version": "prestige-v2"
     },
