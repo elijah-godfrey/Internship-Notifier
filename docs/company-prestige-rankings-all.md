@@ -3628,7 +3628,6 @@ Showing **3962** of **3962** cached companies (all cached companies).
 | Ruekert & Mielke | 38 | Medium | 2026-09-03 | gpt-5.6-terra | No | R/M | Established regional engineering consultancy, though its reputation is primarily in civil and municipal engineering rather than software. |
 | SanMar | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established apparel and promotional-products distributor with limited software-engineering brand recognition. |
 | SFMOMA | 38 | High | 2026-08-02 | gpt-5.6-terra | No | San Francisco Museum of Modern Art | Well-regarded cultural institution, but it has limited relevance or recognition as a software-engineering employer. |
-| Southern Poverty Law Center | 38 | Medium | 2026-12-01 | gpt-5.6-terra | No | SPLC, SPLC Action Fund, splcenter.org | A nationally known civil-rights nonprofit, but not a recognized software-engineering employer; its technical internships appear centered on IT, data systems, and operations rather than a strong SWE brand. Ongoing federal charges add employer-reputation uncertainty. |
 | Spot Freight | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Logistics-focused company with limited software-engineering brand recognition and a narrower industry signal. |
 | Standard Aero | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | StandardAero | Established aerospace maintenance company, though software engineering is not central to its employer reputation. |
 | T1D Exchange | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected diabetes research nonprofit, but it has limited standalone software-engineering prestige. |
@@ -3977,6 +3976,7 @@ Showing **3962** of **3962** cached companies (all cached companies).
 | EyeSouth Partners | 20 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Healthcare-services organization with little evident software-engineering employer prestige. |
 | Granite Club | 20 | Medium | 2026-09-11 | gpt-5.6-terra | No | - | Hospitality and private-club organization with negligible dedicated software-engineering brand signal. |
 | OBE | 20 | Low | 2026-10-16 | gpt-5.6-terra | No | Open Broadcast Systems, Oldcastle BuildingEnvelope, OBE Digital Group, identity unresolved | With no unambiguous employer match or demonstrated broadly recognized SWE internship brand, I apply a conservative score. |
+| Southern Poverty Law Center | 20 | High | 2026-12-01 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit, but not a technology employer with a meaningful software-engineering brand or established engineering selectivity. Its current federal criminal case also materially weakens its employer signal. |
 
 ## Minimal SWE prestige (1-19)
 
