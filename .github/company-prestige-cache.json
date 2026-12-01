@@ -3497,6 +3497,23 @@
       "reviewed_at": "2026-07-31",
       "rubric_version": "prestige-v1"
     },
+    "arkansas blue cross and blue shield": {
+      "aliases": [
+        "Arkansas Blue Cross",
+        "Arkansas BlueCross BlueShield",
+        "USAble Mutual Insurance Company",
+        "arkansasbluecross.com",
+        "arkbluecross.com"
+      ],
+      "confidence": "high",
+      "display_name": "Arkansas Blue Cross and Blue Shield",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 50,
+      "reason": "Established, major Arkansas health insurer with enterprise software work, but its engineering brand and selectivity are primarily regional rather than broadly distinguished in software.",
+      "reviewed_at": "2026-12-01",
+      "rubric_version": "prestige-v2"
+    },
     "arkansas children s": {
       "aliases": [
         "Arkansas Children's Hospital"
@@ -29981,6 +29998,19 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "netic": {
+      "aliases": [
+        "netic.ai"
+      ],
+      "confidence": "medium",
+      "display_name": "Netic",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 66,
+      "reason": "Well-funded, fast-growing AI startup with notable investors and an engineering-focused internship program. Its applied-AI work and stated technical team pedigree create a solid positive signal, though it is still young and not yet broadly established as a top software-engineering brand.",
+      "reviewed_at": "2026-12-01",
+      "rubric_version": "prestige-v2"
+    },
     "netnow financial": {
       "aliases": [
         "NetNow"
@@ -40413,6 +40443,20 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "southern poverty law center": {
+      "aliases": [
+        "SPLC",
+        "SPLC Action Fund"
+      ],
+      "confidence": "medium",
+      "display_name": "Southern Poverty Law Center",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 30,
+      "reason": "Established civil-rights nonprofit with some IT and data internship roles, but it has limited software-engineering brand recognition and is not regarded as a selective technical employer.",
+      "reviewed_at": "2026-12-01",
+      "rubric_version": "prestige-v2"
+    },
     "southern star central gas pipeline": {
       "aliases": [
         "Southern Star"
@@ -45785,6 +45829,21 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "university of maine at presque isle": {
+      "aliases": [
+        "University of Maine - Presque Isle",
+        "UMPI",
+        "University of Maine System"
+      ],
+      "confidence": "medium",
+      "display_name": "University of Maine at Presque Isle",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 32,
+      "reason": "A small regional public university campus within the University of Maine System, with general campus technology and IT work but a limited, not widely recognized software-engineering employer brand.",
+      "reviewed_at": "2026-12-01",
+      "rubric_version": "prestige-v2"
+    },
     "university of maryland college park": {
       "aliases": [
         "UMD"
@@ -47631,6 +47690,20 @@
       "prestige_score": 68,
       "reason": "A well-funded, billion-dollar cloud-infrastructure company with an S3-compatible storage platform, giving an internship solid technical signal in storage and cloud systems; however, its software-engineering brand and selectivity are less broadly recognized than top hyperscalers or elite infrastructure firms.",
       "reviewed_at": "2026-10-16",
+      "rubric_version": "prestige-v2"
+    },
+    "washington nationals": {
+      "aliases": [
+        "Washington Nationals Baseball Club",
+        "Nationals"
+      ],
+      "confidence": "medium",
+      "display_name": "Washington Nationals",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 51,
+      "reason": "Recognizable Major League Baseball organization with real baseball-technology and data-engineering roles, but it is primarily a sports franchise rather than a broadly established software-engineering employer.",
+      "reviewed_at": "2026-12-01",
       "rubric_version": "prestige-v2"
     },
     "washington university in st louis": {
