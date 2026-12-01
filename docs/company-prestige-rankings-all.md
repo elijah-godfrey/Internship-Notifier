@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3961** of **3961** cached companies (all cached companies).
+Showing **3962** of **3962** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -2936,6 +2936,7 @@ Showing **3961** of **3961** cached companies (all cached companies).
 | Stantec | 47 | High | 2026-08-02 | gpt-5.6-terra | No | - | Widely respected engineering consultancy, though its strongest reputation is outside software engineering. |
 | TD SYNNEX | 47 | High | 2026-08-02 | gpt-5.6-terra | No | Tech Data, SYNNEX | Well-known IT distribution and services company, though it is not especially selective or prominent as a software engineering employer. |
 | The US Oncology Network | 47 | Medium | 2026-09-25 | gpt-5.6-terra | No | US Oncology Network | Established healthcare-services network, but not broadly recognized as a selective or prominent software-engineering employer. |
+| Tokio Marine North America Services | 47 | High | 2026-12-01 | gpt-5.6-terra | No | TMNAS, TMNA Services, LLC | Established shared-services arm of Tokio Marine’s North American insurance group, with a real IT organization and internship program. It offers credible enterprise software experience, but its engineering brand and selectivity are primarily insurance-industry and regional rather than broadly top-tier. |
 | TRC Companies | 47 | Medium | 2026-10-19 | gpt-5.6-terra | No | TRC, trccompanies.com | Established U.S. engineering and environmental consulting firm with meaningful power, infrastructure, and technology work, but its brand is primarily civil/energy consulting rather than a selective, broadly recognized software-engineering employer. |
 | TripArc Inc. | 47 | Medium | 2026-10-16 | gpt-5.6-terra | No | Range Group | It builds booking platforms and offers a substantive .NET/Angular/Azure engineering internship, but its employer recognition and software-engineering brand appear primarily travel-industry-specific rather than broadly prestigious or highly selective. |
 | TripleRing | 47 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected specialized product-development consultancy, but its software-engineering signal is niche rather than broadly elite. |
@@ -3336,7 +3337,6 @@ Showing **3961** of **3961** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
-| Southern Poverty Law Center | 43 | High | 2026-12-01 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with meaningful public-interest name recognition, but it is not a technology company and has limited software-engineering brand or demonstrated engineering selectivity. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
@@ -3737,6 +3737,7 @@ Showing **3961** of **3961** cached companies (all cached companies).
 | Practising Law Institute | 34 | Medium | 2026-08-02 | gpt-5.6-terra | No | PLI | Respected legal-education nonprofit, but it has limited software-engineering employer recognition. |
 | Red Rabbit Robotics | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | Public robotics/ROS and hardware work provides some relevant technical signal, but the company is very small and newly established, with limited broad employer recognition or demonstrated software-engineering selectivity. |
 | Scout Clean Energy | 34 | High | 2026-10-19 | gpt-5.6-terra | No | Scout, Brookfield Renewable portfolio company | Established U.S. renewable-energy developer and operator backed by Brookfield, but its public engineering footprint is centered on power projects, operations, and infrastructure rather than a recognized software-engineering organization or internship pipeline. |
+| Southern Poverty Law Center | 34 | Low | 2026-12-01 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with some IT and data internship work, but it is not a software-focused employer and has limited software-engineering brand or selectivity signal. |
 | Squint Cognition Inc. | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | Squint AI Inc. | A technically specialized product focus in explainable and safety-critical AI and an active engineering/research team, but it is a small, early-stage company with limited broad software-engineering recognition or demonstrated internship selectivity. |
 | STRS Ohio | 34 | High | 2026-08-02 | gpt-5.6-terra | No | State Teachers Retirement System of Ohio | Public pension system with limited relevance or recognition as a software-engineering employer. |
 | System Canada Technologies | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | SystemCanada, SCT, System Canada | Technical roles across enterprise software and embedded systems, but public evidence indicates a services/staffing-oriented employer with limited broad software-engineering brand recognition or demonstrated internship selectivity. |
