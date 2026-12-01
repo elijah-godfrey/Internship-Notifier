@@ -40468,7 +40468,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 42,
-      "reason": "Recognized U.S. civil-rights nonprofit with established public-interest work, but its employer brand is centered on advocacy, litigation, research, and communications rather than software engineering. Technical internships appear oriented toward internal systems, data integrity, and IT, giving it limited software-engineering career signal.",
+      "reason": "Nationally recognized civil-rights and public-interest nonprofit with some technology roles, but it is not a software-focused employer and has limited software-engineering brand or demonstrated engineering selectivity.",
       "reviewed_at": "2026-12-01",
       "rubric_version": "prestige-v2"
     },
