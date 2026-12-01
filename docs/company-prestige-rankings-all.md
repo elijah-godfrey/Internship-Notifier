@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3959** of **3959** cached companies (all cached companies).
+Showing **3960** of **3960** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -3607,6 +3607,7 @@ Showing **3959** of **3959** cached companies (all cached companies).
 | Low Power Futures Inc. | 38 | Medium | 2026-10-16 | gpt-5.6-terra | No | LPF | Technically relevant embedded/firmware and semiconductor-IP work, but has limited public evidence of broad engineering-employer recognition, scale, or selectivity; its career signal is primarily niche and regional. |
 | LUZCO | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | Luzco Technologies | Established engineering-services firm, but its brand is industry-specific and offers limited software-engineering prestige. |
 | Main Line Health | 38 | High | 2026-08-02 | gpt-5.6-terra | No | - | Regional healthcare system whose reputation is primarily clinical rather than software engineering. |
+| MarshBerry | 38 | Medium | 2026-12-01 | gpt-5.6-terra | No | Marsh, Berry & Company, LLC, MarshBerry Holding Company, LLC, Lincoln International | Established, specialized investment-banking and consulting firm in insurance brokerage and wealth management, now part of Lincoln International. It has meaningful industry recognition and data/analytics work, but limited broad software-engineering brand or demonstrated engineering-intern selectivity. |
 | MAT Holdings | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established diversified industrial company, but with limited visible software-engineering brand recognition. |
 | Melaleuca | 38 | Medium | 2026-11-20 | gpt-5.6-terra | No | Melaleuca: The Wellness Company, The Wellness Company, melaleuca.com | Established international consumer-products and direct-selling company with an internal IT organization, but it has limited recognition, selectivity signal, or reputation as a software engineering employer relative to technology-focused companies. |
 | Montgomery Investment Technology, Inc. | 38 | High | 2026-10-16 | gpt-5.6-terra | No | MITI, FinTools | A long-running but small, specialized private firm with a real programming internship and quantitative software work; however, its engineering brand and selectivity have limited recognition outside its niche. |
@@ -3734,7 +3735,6 @@ Showing **3959** of **3959** cached companies (all cached companies).
 | Practising Law Institute | 34 | Medium | 2026-08-02 | gpt-5.6-terra | No | PLI | Respected legal-education nonprofit, but it has limited software-engineering employer recognition. |
 | Red Rabbit Robotics | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | Public robotics/ROS and hardware work provides some relevant technical signal, but the company is very small and newly established, with limited broad employer recognition or demonstrated software-engineering selectivity. |
 | Scout Clean Energy | 34 | High | 2026-10-19 | gpt-5.6-terra | No | Scout, Brookfield Renewable portfolio company | Established U.S. renewable-energy developer and operator backed by Brookfield, but its public engineering footprint is centered on power projects, operations, and infrastructure rather than a recognized software-engineering organization or internship pipeline. |
-| Southern Poverty Law Center | 34 | Medium | 2026-12-01 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit, but its primary reputation is legal advocacy and public education rather than software engineering; technical roles appear support-oriented, so it provides limited SWE-specific career signal. |
 | Squint Cognition Inc. | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | Squint AI Inc. | A technically specialized product focus in explainable and safety-critical AI and an active engineering/research team, but it is a small, early-stage company with limited broad software-engineering recognition or demonstrated internship selectivity. |
 | STRS Ohio | 34 | High | 2026-08-02 | gpt-5.6-terra | No | State Teachers Retirement System of Ohio | Public pension system with limited relevance or recognition as a software-engineering employer. |
 | System Canada Technologies | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | SystemCanada, SCT, System Canada | Technical roles across enterprise software and embedded systems, but public evidence indicates a services/staffing-oriented employer with limited broad software-engineering brand recognition or demonstrated internship selectivity. |
@@ -3835,6 +3835,7 @@ Showing **3959** of **3959** cached companies (all cached companies).
 | Proximate Technologies Inc. | 30 | Medium | 2026-10-16 | gpt-5.6-terra | No | Proximate | A real software-services practice, but its public positioning centers on contract staffing and client delivery rather than a broadly recognized or demonstrably selective software-engineering internship brand. |
 | Riverside Natural Foods Ltd. | 30 | High | 2026-10-16 | gpt-5.6-terra | No | MadeGood, MadeGood Foods, Home of MadeGood | A business-transformation/technology function, but its public profile and hiring brand are centered on consumer-food manufacturing rather than software engineering; it is not a recognized software-engineering internship signal. |
 | SGGG Fund Services Inc | 30 | Medium | 2026-09-11 | gpt-5.6-terra | No | - | Specialized fund-administration business with limited software-engineering employer recognition. |
+| Southern Poverty Law Center | 30 | Medium | 2026-12-01 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit, but its primary reputation is legal advocacy and research rather than software engineering. Its technical internship signal is therefore limited, and current high-profile legal and reputational controversy further weakens the employer signal. |
 | TALON | 30 | Low | 2026-10-16 | gpt-5.6-terra | No | identity ambiguous | Without a specific legal name, website, or job posting, the software-engineering career signal should be assessed conservatively. |
 | Trexon | 30 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Primarily an interconnect and manufacturing business, with limited software-engineering brand recognition. |
 | VetsEZ | 30 | Medium | 2026-07-18 | gpt-5.6-terra | No | - | Government health IT contractor with relevant technical work but limited broad software-engineering prestige. |

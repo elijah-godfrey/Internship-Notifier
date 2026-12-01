@@ -27332,6 +27332,21 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "marshberry": {
+      "aliases": [
+        "Marsh, Berry & Company, LLC",
+        "MarshBerry Holding Company, LLC",
+        "Lincoln International"
+      ],
+      "confidence": "medium",
+      "display_name": "MarshBerry",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 38,
+      "reason": "Established, specialized investment-banking and consulting firm in insurance brokerage and wealth management, now part of Lincoln International. It has meaningful industry recognition and data/analytics work, but limited broad software-engineering brand or demonstrated engineering-intern selectivity.",
+      "reviewed_at": "2026-12-01",
+      "rubric_version": "prestige-v2"
+    },
     "martin marietta": {
       "aliases": [
         "Martin Marietta Materials, Inc.",
@@ -40452,8 +40467,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 34,
-      "reason": "Nationally recognized civil-rights nonprofit, but its primary reputation is legal advocacy and public education rather than software engineering; technical roles appear support-oriented, so it provides limited SWE-specific career signal.",
+      "prestige_score": 30,
+      "reason": "A nationally recognized civil-rights nonprofit, but its primary reputation is legal advocacy and research rather than software engineering. Its technical internship signal is therefore limited, and current high-profile legal and reputational controversy further weakens the employer signal.",
       "reviewed_at": "2026-12-01",
       "rubric_version": "prestige-v2"
     },
