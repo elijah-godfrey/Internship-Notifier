@@ -40570,8 +40570,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 24,
-      "reason": "Recognized U.S. civil-rights nonprofit with some internal IT/data roles, but it has little software-engineering brand or demonstrated engineering selectivity; its public reputation is also presently clouded by serious legal controversy.",
+      "prestige_score": 35,
+      "reason": "Recognized U.S. civil-rights nonprofit with some IT and data-oriented internship work, but it is primarily a legal and advocacy organization rather than a software employer; its software-engineering brand and technical selectivity appear limited.",
       "reviewed_at": "2026-12-02",
       "rubric_version": "prestige-v2"
     },
