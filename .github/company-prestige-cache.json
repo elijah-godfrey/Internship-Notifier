@@ -40558,7 +40558,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 43,
-      "reason": "Nationally recognized civil-rights nonprofit with established IT operations, but it is not a software company and has limited software-engineering brand or internship selectivity signal.",
+      "reason": "Nationally recognized civil-rights nonprofit, but its technical opportunities appear centered on internal IT, data, and digital operations rather than a broadly recognized or highly selective software-engineering brand.",
       "reviewed_at": "2026-12-02",
       "rubric_version": "prestige-v2"
     },
