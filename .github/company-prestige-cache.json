@@ -40571,7 +40571,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 34,
-      "reason": "A nationally recognized civil-rights nonprofit, but its technical roles are primarily internal IT, data, and operations rather than a broadly recognized software-engineering brand; internship requirements indicate an entry-level technical bar.",
+      "reason": "Nationally recognized civil-rights nonprofit, but not a software-focused employer. Its technical internships center on internal systems, data integrity, and IT support with entry-level requirements, yielding limited software-engineering career signal.",
       "reviewed_at": "2026-12-02",
       "rubric_version": "prestige-v2"
     },
