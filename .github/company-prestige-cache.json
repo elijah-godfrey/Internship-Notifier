@@ -40558,7 +40558,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 35,
-      "reason": "Nationally recognized civil-rights nonprofit, but its employer brand is centered on advocacy and litigation rather than software engineering. Public IT and data internship postings indicate technical work, yet provide limited evidence of unusually selective or broadly recognized engineering practice.",
+      "reason": "A nationally recognized civil-rights nonprofit, but it is not a notable software-engineering employer or selective SWE internship brand. Its public legal controversy further weakens employer-reputation signal.",
       "reviewed_at": "2026-12-02",
       "rubric_version": "prestige-v2"
     },
