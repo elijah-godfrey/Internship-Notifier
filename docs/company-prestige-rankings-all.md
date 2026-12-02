@@ -3568,6 +3568,7 @@ Showing **3969** of **3969** cached companies (all cached companies).
 | Medical Informatics Engineering | 39 | Medium | 2026-07-18 | gpt-5.6-terra | No | MIE | Specialized healthcare software company with limited recognition outside its niche. |
 | Scispot.io | 39 | Medium | 2026-09-11 | gpt-5.6-terra | No | Scispot | Relevant laboratory-software startup, but with limited broad recognition or demonstrated selectivity compared with major software firms. |
 | Seamless.AI | 39 | Medium | 2026-08-02 | gpt-5.6-terra | No | Seamless AI | Known in sales-intelligence software but has limited established prestige or selectivity as a software-engineering employer. |
+| Southern Poverty Law Center | 39 | Medium | 2026-12-02 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit, but its technical work is primarily internal IT and data operations rather than a notable software-engineering brand; the internship has limited software-market signal. |
 | SSOE Group | 39 | Medium | 2026-08-02 | gpt-5.6-terra | No | SSOE | Established engineering and architecture consultancy, but its reputation is not primarily as a software-engineering employer. |
 | St. Luke's University Health Network | 39 | Medium | 2026-08-02 | gpt-5.6-terra | No | St. Luke's, SLUHN | Regional healthcare-system employer with limited broad recognition as a software-engineering destination. |
 | Starr Insurance | 39 | Medium | 2026-08-02 | gpt-5.6-terra | No | Starr, Starr Companies | Established insurance firm, but with limited visibility and prestige as a software-engineering employer. |
@@ -3634,7 +3635,6 @@ Showing **3969** of **3969** cached companies (all cached companies).
 | Ruekert & Mielke | 38 | Medium | 2026-09-03 | gpt-5.6-terra | No | R/M | Established regional engineering consultancy, though its reputation is primarily in civil and municipal engineering rather than software. |
 | SanMar | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established apparel and promotional-products distributor with limited software-engineering brand recognition. |
 | SFMOMA | 38 | High | 2026-08-02 | gpt-5.6-terra | No | San Francisco Museum of Modern Art | Well-regarded cultural institution, but it has limited relevance or recognition as a software-engineering employer. |
-| Southern Poverty Law Center | 38 | Medium | 2026-12-02 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with a visible IT internship presence, but it is not a software-focused employer and has limited software-engineering brand or selectivity signal. |
 | Spot Freight | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Logistics-focused company with limited software-engineering brand recognition and a narrower industry signal. |
 | Standard Aero | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | StandardAero | Established aerospace maintenance company, though software engineering is not central to its employer reputation. |
 | T1D Exchange | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected diabetes research nonprofit, but it has limited standalone software-engineering prestige. |
