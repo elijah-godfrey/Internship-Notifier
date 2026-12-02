@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3968** of **3968** cached companies (all cached companies).
+Showing **3969** of **3969** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -2019,6 +2019,7 @@ Showing **3968** of **3968** cached companies (all cached companies).
 | iRhythm Technologies | 55 | Medium | 2026-08-02 | gpt-5.6-terra | No | iRhythm | Credible digital-health and medical-device company, but with a specialized and less broadly visible software engineering brand. |
 | ISO New England | 55 | Medium | 2026-11-24 | gpt-5.6-terra | No | ISO-NE, isonewengland.com, iso-ne.com | A respected, mission-critical regional grid operator with substantive engineering work in real-time power systems, markets, and cloud platforms. It offers a solid energy-infrastructure signal, but its software-engineering brand and selectivity are primarily regional and industry-specific rather than broadly top-tier. |
 | KeyBank | 55 | High | 2026-08-02 | gpt-5.6-terra | No | KeyCorp | Established national bank with meaningful technology work, but not generally viewed as a top-tier software-engineering brand. |
+| Klick | 55 | High | 2026-12-02 | gpt-5.6-terra | No | Klick Health, Klick Group, Klick Katalyst, klick.com | Established, sizable life-sciences commercialization and healthcare-marketing firm with dedicated technology teams and early-career programs. It is well regarded within its niche, but its primary reputation is as an agency/services business rather than a broadly elite software-engineering employer. |
 | KQED | 55 | Medium | 2026-10-07 | gpt-5.6-terra | No | KQED Public Media | Well-known public media organization with credible digital-product work, but limited broad software-engineering prestige or selectivity relative to major technology employers. |
 | Kraft Heinz | 55 | High | 2026-08-02 | gpt-5.6-terra | No | - | Highly recognized consumer-goods employer, but not broadly known as a top software engineering destination. |
 | Kulicke & Soffa | 55 | Medium | 2026-08-02 | gpt-5.6-terra | No | K&S | Respected semiconductor-equipment company; technical hardware reputation exceeds its general software engineering brand. |
@@ -3633,7 +3634,6 @@ Showing **3968** of **3968** cached companies (all cached companies).
 | Ruekert & Mielke | 38 | Medium | 2026-09-03 | gpt-5.6-terra | No | R/M | Established regional engineering consultancy, though its reputation is primarily in civil and municipal engineering rather than software. |
 | SanMar | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established apparel and promotional-products distributor with limited software-engineering brand recognition. |
 | SFMOMA | 38 | High | 2026-08-02 | gpt-5.6-terra | No | San Francisco Museum of Modern Art | Well-regarded cultural institution, but it has limited relevance or recognition as a software-engineering employer. |
-| Southern Poverty Law Center | 38 | High | 2026-12-02 | gpt-5.6-terra | No | SPLC, splcenter.org | Well-known national civil-rights nonprofit with credible technical and data-support roles, but it is not a software-focused employer and has limited software-engineering brand or selectivity signal. |
 | Spot Freight | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Logistics-focused company with limited software-engineering brand recognition and a narrower industry signal. |
 | Standard Aero | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | StandardAero | Established aerospace maintenance company, though software engineering is not central to its employer reputation. |
 | T1D Exchange | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected diabetes research nonprofit, but it has limited standalone software-engineering prestige. |
@@ -3821,6 +3821,7 @@ Showing **3968** of **3968** cached companies (all cached companies).
 | Nanopath | 31 | Low | 2026-09-16 | gpt-5.6-terra | No | - | Early-stage or niche biotechnology company with limited established software-engineering brand recognition. |
 | Riders Plus Insurance Inc | 31 | Medium | 2026-09-11 | gpt-5.6-terra | No | - | Regional insurance specialization with limited broader software-engineering brand recognition. |
 | Sajix Inc. | 31 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | An established niche in healthcare software and product engineering, but public evidence indicates a relatively small, privately held, industry-specific firm with limited broad recognition or demonstrated selectivity in software engineering. |
+| Southern Poverty Law Center | 31 | Medium | 2026-12-02 | gpt-5.6-terra | No | SPLC, splcenter.org | Established civil-rights nonprofit with recognizable public-interest work, but it is not a software company and has limited software-engineering brand or technical hiring signal. |
 | American Association of People With Disabilities | 30 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected advocacy nonprofit, but it has little established software engineering employer reputation. |
 | Angel City | 30 | Low | 2026-10-16 | gpt-5.6-terra | No | Angel City FC | The name is ambiguous; assuming Angel City FC, it has limited relevance and recognition as a software engineering employer. |
 | Ask IT Consulting Inc. | 30 | High | 2026-10-16 | gpt-5.6-terra | No | - | Public descriptions emphasize staffing, recruiting, and government-contract support, with some application-development services; this is a limited software-engineering brand signal rather than a broadly selective or recognized engineering employer. |
