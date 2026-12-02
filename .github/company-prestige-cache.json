@@ -14955,6 +14955,22 @@
       "reviewed_at": "2026-10-16",
       "rubric_version": "prestige-v2"
     },
+    "engelhart": {
+      "aliases": [
+        "Engelhart Commodities Trading Partners",
+        "Engelhart CTP",
+        "ECTP",
+        "BTG Commodities"
+      ],
+      "confidence": "medium",
+      "display_name": "Engelhart",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 67,
+      "reason": "Respected global commodities and energy-trading firm with meaningful quantitative, data, and proprietary-technology work, strengthened by its Trailstone acquisition. It is a solid niche signal for software engineers, particularly in trading and energy, but has less broad engineering-brand recognition than leading technology or top quantitative-trading employers.",
+      "reviewed_at": "2026-12-02",
+      "rubric_version": "prestige-v2"
+    },
     "engineers and geoscientists bc": {
       "aliases": [
         "EGBC",
@@ -40519,15 +40535,15 @@
     "southern poverty law center": {
       "aliases": [
         "SPLC",
-        "SPLC Action Fund"
+        "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 32,
-      "reason": "Recognized civil-rights nonprofit with some IT and digital internship roles, but it is not a software-focused employer and has limited software-engineering brand or technical-selectivity signal.",
-      "reviewed_at": "2026-12-01",
+      "prestige_score": 24,
+      "reason": "Established, recognizable civil-rights nonprofit, but its technical internships are oriented toward internal IT, data, and operations rather than a strong software-engineering brand. Recent serious legal and reputational issues further weaken its career signal.",
+      "reviewed_at": "2026-12-02",
       "rubric_version": "prestige-v2"
     },
     "southern star central gas pipeline": {
@@ -43046,6 +43062,20 @@
       "reviewed_at": "2026-10-16",
       "rubric_version": "prestige-v2",
       "website": "https://tenonhq.com"
+    },
+    "tensordyne": {
+      "aliases": [
+        "Recogni",
+        "tensordyne.ai"
+      ],
+      "confidence": "medium",
+      "display_name": "Tensordyne",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 64,
+      "reason": "Well-funded AI-infrastructure startup (formerly Recogni) building custom inference silicon and systems with notable industry partners. The technical scope is strong, but it remains an early commercial-stage company without broad, established software-engineering brand recognition.",
+      "reviewed_at": "2026-12-02",
+      "rubric_version": "prestige-v2"
     },
     "tensorwave": {
       "aliases": [],
