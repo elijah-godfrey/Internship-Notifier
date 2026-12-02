@@ -20742,6 +20742,20 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "helcim": {
+      "aliases": [
+        "Helcim Payment Services",
+        "helcim.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Helcim",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 64,
+      "reason": "Growing Canadian payments-infrastructure fintech with meaningful recent venture backing, an in-house product and payments stack, and a credible engineering role in a regulated technical domain. It is a solid regional fintech signal, though it has substantially less global software-engineering recognition and selectivity than top payments platforms.",
+      "reviewed_at": "2026-12-02",
+      "rubric_version": "prestige-v2"
+    },
     "helion": {
       "aliases": [
         "Helion Energy",
@@ -40570,8 +40584,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 43,
-      "reason": "Nationally recognized civil-rights nonprofit with established public-interest work, but it has limited software-engineering brand recognition and its technical internships appear centered on internal IT, data, and digital operations rather than a selective engineering organization.",
+      "prestige_score": 38,
+      "reason": "SPLC is a nationally recognized civil-rights nonprofit, but its engineering work is primarily internal IT, data, and digital operations rather than a strong software-engineering brand. It offers some relevant technical internships, though available evidence does not indicate unusually selective SWE hiring.",
       "reviewed_at": "2026-12-02",
       "rubric_version": "prestige-v2"
     },
@@ -46890,6 +46904,22 @@
       "reason": "Established diagnostics company with technical work, though not a major software-engineering destination.",
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
+    },
+    "veradigm": {
+      "aliases": [
+        "Allscripts",
+        "Allscripts Healthcare Solutions",
+        "MDRX",
+        "veradigm.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Veradigm",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 48,
+      "reason": "Established healthcare SaaS, data, and analytics company formerly known as Allscripts; it offers recognizable health-IT domain experience, but its software-engineering signal is primarily industry-specific rather than broadly elite or highly selective.",
+      "reviewed_at": "2026-12-02",
+      "rubric_version": "prestige-v2"
     },
     "veralto": {
       "aliases": [],

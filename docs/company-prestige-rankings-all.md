@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3970** of **3970** cached companies (all cached companies).
+Showing **3972** of **3972** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1087,6 +1087,7 @@ Showing **3970** of **3970** cached companies (all cached companies).
 | Hadrian | 64 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Prominent modern manufacturing and industrial-automation startup with a growing technical reputation, though still less established than leading software firms. |
 | Haize Labs | 64 | Medium | 2026-10-16 | gpt-5.6-terra | No | HaizeLabs | Technical AI-evaluation/reliability focus, General Catalyst-backed seed funding, and small technically experienced team make it a solid positive engineering signal, but it remains a young, niche company without broad top-tier employer recognition. |
 | Harbinger Motors | 64 | Medium | 2026-10-16 | gpt-5.6-terra | No | Harbinger | A well-funded, growing EV startup with meaningful industry backing and vehicle-production traction, plus a 2026 autonomous-driving acquisition, but its software-engineering brand and demonstrated selectivity are not yet broadly top-tier relative to established technology employers. |
+| Helcim | 64 | Medium | 2026-12-02 | gpt-5.6-terra | No | Helcim Payment Services, helcim.com | Growing Canadian payments-infrastructure fintech with meaningful recent venture backing, an in-house product and payments stack, and a credible engineering role in a regulated technical domain. It is a solid regional fintech signal, though it has substantially less global software-engineering recognition and selectivity than top payments platforms. |
 | Helion | 64 | Medium | 2026-10-19 | gpt-5.6-terra | No | Helion Energy, helionenergy.com | High-profile, well-funded fusion-energy company with ambitious commercial power work and meaningful software/control-systems engineering challenges; a solid deep-tech signal, though its software brand and internship selectivity are less broadly established than top software employers. |
 | HyperLight Corporation | 64 | High | 2026-10-16 | gpt-5.6-terra | No | - | Recent $80M Series C and technically differentiated work in AI/datacom photonics provide a solid deep-tech signal, but it remains a small, specialized hardware company with limited broad software-engineering brand recognition. |
 | IDeaS | 64 | High | 2026-08-02 | gpt-5.6-terra | No | IDeaS Revenue Solutions | Established revenue-management software company with a credible enterprise engineering signal, especially in hospitality technology. |
@@ -2866,6 +2867,7 @@ Showing **3970** of **3970** cached companies (all cached companies).
 | USAFacts | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Mission-driven civic-data organization with some technical relevance, but limited broad engineering-market recognition. |
 | UW Credit Union | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Solid regional financial institution, but its software-engineering brand has limited national recognition. |
 | Valstad Shipworks | 48 | Medium | 2026-10-16 | gpt-5.6-terra | No | Valstad | A very young, small company with limited broad employer recognition and no established track record as a selective software-engineering brand. |
+| Veradigm | 48 | Medium | 2026-12-02 | gpt-5.6-terra | No | Allscripts, Allscripts Healthcare Solutions, MDRX, veradigm.com | Established healthcare SaaS, data, and analytics company formerly known as Allscripts; it offers recognizable health-IT domain experience, but its software-engineering signal is primarily industry-specific rather than broadly elite or highly selective. |
 | Veralto | 48 | Medium | 2026-07-23 | gpt-5.6-terra | No | - | Recognized industrial and water-quality technology company, but it has a limited standalone software-engineering brand and is not broadly known as a selective software employer. |
 | Viatris | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established pharmaceutical company, but software engineering is not a central employer-reputation strength. |
 | Vishay Intertechnology | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | Vishay | Respected electronics components manufacturer, but software engineering is not its primary employer brand. |
@@ -3344,7 +3346,6 @@ Showing **3970** of **3970** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
-| Southern Poverty Law Center | 43 | Medium | 2026-12-02 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with established public-interest work, but it has limited software-engineering brand recognition and its technical internships appear centered on internal IT, data, and digital operations rather than a selective engineering organization. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
@@ -3636,6 +3637,7 @@ Showing **3970** of **3970** cached companies (all cached companies).
 | Ruekert & Mielke | 38 | Medium | 2026-09-03 | gpt-5.6-terra | No | R/M | Established regional engineering consultancy, though its reputation is primarily in civil and municipal engineering rather than software. |
 | SanMar | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established apparel and promotional-products distributor with limited software-engineering brand recognition. |
 | SFMOMA | 38 | High | 2026-08-02 | gpt-5.6-terra | No | San Francisco Museum of Modern Art | Well-regarded cultural institution, but it has limited relevance or recognition as a software-engineering employer. |
+| Southern Poverty Law Center | 38 | Medium | 2026-12-02 | gpt-5.6-terra | No | SPLC, splcenter.org | SPLC is a nationally recognized civil-rights nonprofit, but its engineering work is primarily internal IT, data, and digital operations rather than a strong software-engineering brand. It offers some relevant technical internships, though available evidence does not indicate unusually selective SWE hiring. |
 | Spot Freight | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Logistics-focused company with limited software-engineering brand recognition and a narrower industry signal. |
 | Standard Aero | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | StandardAero | Established aerospace maintenance company, though software engineering is not central to its employer reputation. |
 | T1D Exchange | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected diabetes research nonprofit, but it has limited standalone software-engineering prestige. |
