@@ -3507,7 +3507,6 @@ Showing **3970** of **3970** cached companies (all cached companies).
 | Grand Canyon University | 41 | High | 2026-08-02 | gpt-5.6-terra | No | GCU | Established university employer, but not broadly regarded as a notable software-engineering brand. |
 | RFCUNY | 41 | Medium | 2026-07-18 | gpt-5.6-terra | No | RF CUNY | Research-affiliated work can be credible, but it carries limited general employer prestige for software engineering. |
 | Rochester Regional Health | 41 | Medium | 2026-08-02 | gpt-5.6-terra | No | RRH | Established regional healthcare system, but it has limited recognition as a selective software-engineering destination. |
-| Southern Poverty Law Center | 41 | Medium | 2026-12-02 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with some technical and data-oriented internships, but it is not a software-focused employer and offers limited software-engineering brand or demonstrated technical selectivity. |
 | System Automation | 41 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Specialized government case-management software provider with a modest, niche engineering reputation. |
 | Yusen Logistics | 41 | High | 2026-08-02 | gpt-5.6-terra | No | - | Established logistics provider, but its software engineering brand has limited recognition outside logistics. |
 | Alcami | 40 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established pharmaceutical-services firm, but it has limited standalone software engineering reputation. |
@@ -3944,6 +3943,7 @@ Showing **3970** of **3970** cached companies (all cached companies).
 | PHI Air Medical | 25 | Medium | 2026-08-02 | gpt-5.6-terra | No | PHI Air Medical Group | Established air-medical operator, but it has limited software-engineering brand recognition or technical hiring signal. |
 | Rhoda AI | 25 | Low | 2026-09-23 | gpt-5.6-terra | No | - | Limited verifiable public signal as a recognized or selective software-engineering employer; likely a small or early-stage AI brand. |
 | Shinwoo TNS Co Ltd | 25 | Low | 2026-09-11 | gpt-5.6-terra | No | - | Limited identifiable evidence of a recognized software-engineering employer brand. |
+| Southern Poverty Law Center | 25 | Medium | 2026-12-02 | gpt-5.6-terra | No | SPLC, SPLC Action Fund, splcenter.org | Recognized U.S. civil-rights nonprofit, but it has a limited software-engineering brand and the available technical internships emphasize internal systems and IT rather than selective product engineering. Ongoing federal fraud charges also materially weaken its current employer signal. |
 | Tenet3 | 25 | Low | 2026-10-10 | gpt-5.6-terra | No | - | Limited verifiable recognition as a software-engineering employer; its technical brand and internship selectivity are not broadly established. |
 | Treehouse Strategy and Communications | 25 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Strategy and communications focus provides little clear software-engineering employer signal. |
 | Truland Equipment | 25 | Medium | 2026-07-18 | gpt-5.6-terra | No | - | Primarily an equipment dealership business with limited relevant software-engineering prestige. |
