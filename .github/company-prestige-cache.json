@@ -40571,7 +40571,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 35,
-      "reason": "A nationally recognized civil-rights and public-interest legal nonprofit, but not a software company and with limited software-engineering brand or technical selectivity signal. Its technology roles can provide relevant experience, though the name carries modest prestige specifically for software engineering internships.",
+      "reason": "Nationally recognized civil-rights nonprofit, but it has a limited software-engineering brand and technical internship roles appear oriented toward internal IT and data operations rather than a strong engineering talent signal. Ongoing public legal controversy also weakens its general employer signal.",
       "reviewed_at": "2026-12-02",
       "rubric_version": "prestige-v2"
     },
