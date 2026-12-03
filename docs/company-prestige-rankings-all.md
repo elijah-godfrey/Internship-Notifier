@@ -3184,6 +3184,7 @@ Showing **3978** of **3978** cached companies (all cached companies).
 | Sedgwick Claims Management Services | 44 | High | 2026-08-02 | gpt-5.6-terra | No | Sedgwick | Established claims-services employer with technology roles, but limited software-engineering prestige outside its industry. |
 | Sika | 44 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals and construction-materials company, but software engineering is not its primary employer brand. |
 | SOMFY Group | 44 | Medium | 2026-08-02 | gpt-5.6-terra | No | Somfy | Recognized home-automation manufacturer, but not broadly viewed as a notable software engineering destination. |
+| Southern Poverty Law Center | 44 | Medium | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with some technical and IT work, but it has limited software-engineering brand strength and is not generally viewed as a selective engineering employer. |
 | The Campbell's Company | 44 | High | 2026-07-18 | gpt-5.6-terra | No | - | Well-known consumer-goods employer, but not a notable software-engineering brand. |
 | Tiffany & Co. | 44 | High | 2026-08-02 | gpt-5.6-terra | No | - | An iconic luxury brand, but it has limited distinct prestige as a software engineering employer. |
 | Abacus Insights | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Health-data technology company with specialized engineering work, but limited broad employer recognition. |
@@ -3486,7 +3487,6 @@ Showing **3978** of **3978** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
-| Southern Poverty Law Center | 42 | Medium | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with some IT and data-focused internships, but it is not a software-first employer and carries limited software-engineering brand or selectivity signal. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
