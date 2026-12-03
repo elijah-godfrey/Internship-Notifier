@@ -11300,6 +11300,21 @@
       "reviewed_at": "2026-11-03",
       "rubric_version": "prestige-v2"
     },
+    "costello medical": {
+      "aliases": [
+        "Costello Medical Consulting Limited",
+        "Costello Medical Group",
+        "costellomedical.com"
+      ],
+      "confidence": "high",
+      "display_name": "Costello Medical",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 43,
+      "reason": "Established international healthcare consultancy with an in-house engineering team and emerging SaaS work, but its reputation is primarily in medical communications and HEOR rather than software engineering; consequently it offers a niche, modest technical career signal.",
+      "reviewed_at": "2026-12-03",
+      "rubric_version": "prestige-v2"
+    },
     "cotiviti": {
       "aliases": [],
       "confidence": "medium",
@@ -40636,12 +40651,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 46,
-      "reason": "Nationally recognized civil-rights nonprofit with credible public-interest work, but its brand and internship pipeline are centered on legal advocacy rather than software engineering; technical roles appear primarily internal systems and data support.",
+      "prestige_score": 48,
+      "reason": "Nationally recognized civil-rights nonprofit with meaningful data and IT work, but it is not a software-focused employer and its technical internship signal appears primarily operational rather than highly selective engineering.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },

@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3977** of **3977** cached companies (all cached companies).
+Showing **3978** of **3978** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -2831,6 +2831,7 @@ Showing **3977** of **3977** cached companies (all cached companies).
 | SonoThera | 48 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | Credible venture backing and sizable Series A/B financings, but remains an early-stage, preclinical biotech with limited broad recognition and no established software-engineering brand; thus it is a modestly positive but industry-specific signal for a software engineering internship. |
 | SoundOff Signal | 48 | Medium | 2026-09-22 | gpt-5.6-terra | No | - | Established specialized manufacturer of emergency-vehicle lighting, controls, and related systems. It can offer relevant embedded/software experience, but has limited broad software-engineering brand recognition or selectivity signal. |
 | Southern New Hampshire University | 48 | High | 2026-08-02 | gpt-5.6-terra | No | SNHU | Recognized education institution, but not a particularly strong or selective software-engineering signal. |
+| Southern Poverty Law Center | 48 | Medium | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with meaningful data and IT work, but it is not a software-focused employer and its technical internship signal appears primarily operational rather than highly selective engineering. |
 | SouthState Bank | 48 | High | 2026-10-19 | gpt-5.6-terra | No | SouthState Bank, N.A., SouthState Corporation, SSB | Established regional bank with a meaningful internal technology organization, but its engineering brand and internship signal are primarily banking/IT-specific rather than broadly prestigious in software engineering. |
 | Spacial AI | 48 | Medium | 2026-10-16 | gpt-5.6-terra | No | Spacial | Seed-stage backing and technically ambitious product provide a positive niche signal, but it is still a small, young company without broad software-engineering brand recognition or demonstrated selectivity. |
 | Sparksoft Corporation | 48 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | Staff and a NASA SEWP VI prime award, giving it a credible but primarily government-contracting-specific engineering signal rather than broad top-tier software-engineering prestige. |
@@ -3022,7 +3023,6 @@ Showing **3977** of **3977** cached companies (all cached companies).
 | SkyGig | 46 | Medium | 2026-10-16 | gpt-5.6-terra | No | Sky Gig | NSF SBIR support and university/Activate affiliations support credible technical depth, but it remains a small, niche startup with limited broad software-engineering employer recognition or demonstrated SWE selectivity. |
 | Smithfield Foods | 46 | Medium | 2026-08-02 | gpt-5.6-terra | No | Smithfield | Major food producer, but its software engineering brand is not a prominent industry signal. |
 | Socomec Canada | 46 | Medium | 2026-09-11 | gpt-5.6-terra | No | Socomec | Part of an established electrical-power technology company, but with limited software-engineering prestige outside its industry niche. |
-| Southern Poverty Law Center | 46 | High | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with credible public-interest work, but its brand and internship pipeline are centered on legal advocacy rather than software engineering; technical roles appear primarily internal systems and data support. |
 | Systems With Intelligence Inc | 46 | Medium | 2026-09-11 | gpt-5.6-terra | No | SWI | Established niche provider of utility and industrial monitoring technology, with regional rather than broad software-brand recognition. |
 | Tastylive | 46 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Known in retail trading media, but it has a narrower and less established software-engineering prestige signal. |
 | Telix Pharmaceuticals | 46 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialty biopharmaceutical company, but software engineering is not central to its employer reputation. |
@@ -3238,6 +3238,7 @@ Showing **3977** of **3977** cached companies (all cached companies).
 | Compass Group Canada | 43 | High | 2026-09-11 | gpt-5.6-terra | No | Compass Group | Large, recognized food-services employer, but limited dedicated software-engineering brand strength. |
 | Continental Resources | 43 | Medium | 2026-10-19 | gpt-5.6-terra | No | CLR, clr.com | A recognizable U.S. oil-and-gas exploration and production company with an established internship program and internal technology/data work, but it is not a software-first employer and has limited broad software-engineering brand or selectivity signal. |
 | Cooper Standard | 43 | High | 2026-08-02 | gpt-5.6-terra | No | Cooper Standard Holdings | Established automotive supplier, but its software-engineering signal is specialized and not broadly recognized. |
+| Costello Medical | 43 | High | 2026-12-03 | gpt-5.6-terra | No | Costello Medical Consulting Limited, Costello Medical Group, costellomedical.com | Established international healthcare consultancy with an in-house engineering team and emerging SaaS work, but its reputation is primarily in medical communications and HEOR rather than software engineering; consequently it offers a niche, modest technical career signal. |
 | Crest Industries, LLC | 43 | Medium | 2026-10-16 | gpt-5.6-terra | No | Crest Operations, Crest Family of Companies, Pineville, Louisiana | A Developer Intern role and operational technology work, but its reputation is primarily regional power-infrastructure, manufacturing, and industrial services rather than a broadly recognized software-engineering brand. |
 | Cystic Fibrosis Foundation | 43 | High | 2026-08-02 | gpt-5.6-terra | No | CFF | Highly respected healthcare nonprofit, but it is not principally known as a software engineering employer. |
 | Detroit Lions | 43 | High | 2026-08-02 | gpt-5.6-terra | No | Lions, Detroit Lions Football Club | Highly recognizable sports organization, but software engineering is not its core employer brand. |
