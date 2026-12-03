@@ -40607,12 +40607,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 35,
-      "reason": "Well-known civil-rights and public-interest nonprofit, but not a software-focused employer. Its technical internships emphasize internal systems and data integrity, so the software-engineering career signal is limited despite broad nonprofit recognition.",
+      "reason": "Nationally recognized civil-rights nonprofit, but its technical internships are primarily IT and systems/data-integrity oriented rather than a selective software-engineering program, giving it limited software-engineering career signal.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },
