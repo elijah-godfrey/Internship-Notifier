@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3978** of **3978** cached companies (all cached companies).
+Showing **3979** of **3979** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -3011,6 +3011,7 @@ Showing **3978** of **3978** cached companies (all cached companies).
 | PLS Financial Services, Inc. | 46 | Medium | 2026-10-16 | gpt-5.6-terra | No | PLS, PLS247, PLS Check Cashers | A meaningful fintech/operations footprint and an AI internship presence, but it is primarily known for community financial services rather than as a selective or broadly recognized software-engineering employer. |
 | Point C | 46 | High | 2026-10-16 | gpt-5.6-terra | No | Point C Health | An established, PE-backed healthcare-administration platform with some AI/automation engineering work, but it is not broadly recognized as a leading software-engineering employer; the career signal is primarily niche healthcare/insurance operations. |
 | Realty Income | 46 | High | 2026-08-02 | gpt-5.6-terra | No | - | Respected real-estate investment company, but not broadly recognized for software engineering. |
+| Reyes Coca-Cola Bottling | 46 | Medium | 2026-12-03 | gpt-5.6-terra | No | Reyes Coca-Cola, RCCB, Reyes Holdings | Established regional Coca-Cola bottler and distributor within Reyes Holdings, with substantial operations but limited recognition as a software engineering employer. A technical internship would be a credible industry role, though it lacks the selective, engineering-led brand signal of major technology companies. |
 | Rite Hite | 46 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established industrial safety and loading-dock equipment company, but it has limited broad software-engineering brand recognition. |
 | Rockefeller Capital Management | 46 | Medium | 2026-09-03 | gpt-5.6-terra | No | Rockefeller Capital, RCM | Recognized name in wealth management, but it has a limited broad software-engineering reputation compared with major technology or quantitatively oriented finance employers. |
 | ROCKWOOL Group | 46 | Medium | 2026-07-22 | gpt-5.6-terra | No | ROCKWOOL | Established industrial and building-materials company, but its employer reputation is primarily outside software engineering. |
@@ -3352,6 +3353,7 @@ Showing **3978** of **3978** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
+| Southern Poverty Law Center | 43 | High | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognizable civil-rights nonprofit, but its employer reputation is centered on legal advocacy and public-interest work rather than software engineering. Technical internship evidence points to systems, data integrity, and IT support rather than a strong or selective engineering brand. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
@@ -3643,7 +3645,6 @@ Showing **3978** of **3978** cached companies (all cached companies).
 | Ruekert & Mielke | 38 | Medium | 2026-09-03 | gpt-5.6-terra | No | R/M | Established regional engineering consultancy, though its reputation is primarily in civil and municipal engineering rather than software. |
 | SanMar | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established apparel and promotional-products distributor with limited software-engineering brand recognition. |
 | SFMOMA | 38 | High | 2026-08-02 | gpt-5.6-terra | No | San Francisco Museum of Modern Art | Well-regarded cultural institution, but it has limited relevance or recognition as a software-engineering employer. |
-| Southern Poverty Law Center | 38 | High | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit with some IT and systems internship work, but it is not a software-focused employer and has limited software-engineering brand or selectivity signal. |
 | Spot Freight | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Logistics-focused company with limited software-engineering brand recognition and a narrower industry signal. |
 | Standard Aero | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | StandardAero | Established aerospace maintenance company, though software engineering is not central to its employer reputation. |
 | T1D Exchange | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected diabetes research nonprofit, but it has limited standalone software-engineering prestige. |
