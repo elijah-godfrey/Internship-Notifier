@@ -40671,7 +40671,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 43,
-      "reason": "Nationally recognizable civil-rights nonprofit, but its employer reputation is centered on legal advocacy and public-interest work rather than software engineering. Technical internship evidence points to systems, data integrity, and IT support rather than a strong or selective engineering brand.",
+      "reason": "A nationally recognized civil-rights nonprofit, but its reputation and internships are centered on legal advocacy, research, and public-interest work rather than a strong or selective software-engineering brand.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },
