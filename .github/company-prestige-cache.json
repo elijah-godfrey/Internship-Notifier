@@ -40640,8 +40640,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 35,
-      "reason": "Established, nationally recognized civil-rights nonprofit, but its technology roles support advocacy and operations rather than a notable software-engineering brand. It offers relevant technical internships, yet public evidence indicates limited SWE-specific selectivity or industry signaling.",
+      "prestige_score": 46,
+      "reason": "Nationally recognized civil-rights nonprofit with credible public-interest work, but its brand and internship pipeline are centered on legal advocacy rather than software engineering; technical roles appear primarily internal systems and data support.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },
