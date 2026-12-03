@@ -40607,12 +40607,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 43,
-      "reason": "Recognized U.S. civil-rights nonprofit with meaningful technical and data operations, but it is not a software-focused employer and carries limited software-engineering recruiting signal.",
+      "prestige_score": 44,
+      "reason": "Nationally recognized civil-rights nonprofit with established technical and data-related operations, but it is not broadly regarded as a software-engineering employer and has limited engineering-brand signal.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },
