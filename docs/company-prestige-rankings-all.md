@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3974** of **3974** cached companies (all cached companies).
+Showing **3975** of **3975** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1719,6 +1719,7 @@ Showing **3974** of **3974** cached companies (all cached companies).
 | Alaska Airlines | 57 | Medium | 2026-11-05 | gpt-5.6-terra | No | Alaska Air Group, ALK | A recognizable U.S. airline with a legitimate in-house software organization supporting consumer digital products and complex airline operations. It offers relevant production-scale engineering experience, but its software brand and internship selectivity are not broadly viewed as top-tier in the wider engineering market. |
 | Alfa Laval | 57 | High | 2026-08-02 | gpt-5.6-terra | No | - | Globally respected industrial technology company, but software engineering is not its primary employer brand. |
 | Altamira Technologies | 57 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected defense and intelligence technology contractor with technically relevant work, though its engineering brand is specialized rather than broadly elite. |
+| Analysis Group | 57 | High | 2026-12-03 | gpt-5.6-terra | No | AG, analysisgroup.com | Well-regarded international economics and litigation consulting firm with rigorous quantitative and data-focused work, but its software engineering function appears primarily internal and does not carry a broad top-tier engineering-employer signal. |
 | Arc'teryx Equipment | 57 | Medium | 2026-08-02 | gpt-5.6-terra | No | Arc'teryx | Highly respected outdoor-products brand; engineering roles can be solid, but the company is not known primarily for software. |
 | Arcadis | 57 | High | 2026-07-22 | gpt-5.6-terra | No | Arcadis NV | Well-regarded global engineering and consulting firm, but its reputation is centered on infrastructure and design rather than a strong software-engineering hiring signal. |
 | ArchES Computing Systems | 57 | Medium | 2026-10-16 | gpt-5.6-terra | No | ArchES Computing Solutions, ArchES | Technical niche is credible, but it has limited broad software-engineering employer recognition. |
@@ -3482,7 +3483,6 @@ Showing **3974** of **3974** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
-| Southern Poverty Law Center | 42 | Medium | 2026-12-03 | gpt-5.6-terra | No | SPLC, SPLC Action Fund, splcenter.org | Nationally recognized civil-rights nonprofit with legitimate IT and data internship work, but it is not a software-focused employer and has limited engineering-brand or technical-selectivity signal. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
@@ -3749,6 +3749,7 @@ Showing **3974** of **3974** cached companies (all cached companies).
 | Practising Law Institute | 34 | Medium | 2026-08-02 | gpt-5.6-terra | No | PLI | Respected legal-education nonprofit, but it has limited software-engineering employer recognition. |
 | Red Rabbit Robotics | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | Public robotics/ROS and hardware work provides some relevant technical signal, but the company is very small and newly established, with limited broad employer recognition or demonstrated software-engineering selectivity. |
 | Scout Clean Energy | 34 | High | 2026-10-19 | gpt-5.6-terra | No | Scout, Brookfield Renewable portfolio company | Established U.S. renewable-energy developer and operator backed by Brookfield, but its public engineering footprint is centered on power projects, operations, and infrastructure rather than a recognized software-engineering organization or internship pipeline. |
+| Southern Poverty Law Center | 34 | High | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized civil-rights and public-interest nonprofit, but its reputation is centered on advocacy and litigation rather than software engineering. Technical internships appear focused on internal IT, systems, and data operations, giving it limited SWE-specific career signal. |
 | Squint Cognition Inc. | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | Squint AI Inc. | A technically specialized product focus in explainable and safety-critical AI and an active engineering/research team, but it is a small, early-stage company with limited broad software-engineering recognition or demonstrated internship selectivity. |
 | STRS Ohio | 34 | High | 2026-08-02 | gpt-5.6-terra | No | State Teachers Retirement System of Ohio | Public pension system with limited relevance or recognition as a software-engineering employer. |
 | System Canada Technologies | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | SystemCanada, SCT, System Canada | Technical roles across enterprise software and embedded systems, but public evidence indicates a services/staffing-oriented employer with limited broad software-engineering brand recognition or demonstrated internship selectivity. |

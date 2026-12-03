@@ -2619,6 +2619,20 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "analysis group": {
+      "aliases": [
+        "AG",
+        "analysisgroup.com"
+      ],
+      "confidence": "high",
+      "display_name": "Analysis Group",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 57,
+      "reason": "Well-regarded international economics and litigation consulting firm with rigorous quantitative and data-focused work, but its software engineering function appears primarily internal and does not carry a broad top-tier engineering-employer signal.",
+      "reviewed_at": "2026-12-03",
+      "rubric_version": "prestige-v2"
+    },
     "analysys mason": {
       "aliases": [],
       "confidence": "medium",
@@ -40591,15 +40605,14 @@
     "southern poverty law center": {
       "aliases": [
         "SPLC",
-        "SPLC Action Fund",
         "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 42,
-      "reason": "Nationally recognized civil-rights nonprofit with legitimate IT and data internship work, but it is not a software-focused employer and has limited engineering-brand or technical-selectivity signal.",
+      "prestige_score": 34,
+      "reason": "Recognized civil-rights and public-interest nonprofit, but its reputation is centered on advocacy and litigation rather than software engineering. Technical internships appear focused on internal IT, systems, and data operations, giving it limited SWE-specific career signal.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },
