@@ -40598,7 +40598,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 43,
-      "reason": "Nationally recognized civil-rights nonprofit with technical and data roles, but its employer brand is centered on legal advocacy and public-interest work rather than software engineering; it carries limited technical-industry selectivity or engineering-brand signal.",
+      "reason": "Recognized national civil-rights nonprofit with a credible public-interest brand, but it is not primarily a software company and has limited software-engineering signaling or demonstrated technical selectivity.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },
@@ -42653,6 +42653,21 @@
       "reviewed_at": "2026-10-16",
       "rubric_version": "prestige-v2",
       "website": "https://tapengineers.com"
+    },
+    "tapestry": {
+      "aliases": [
+        "TPR",
+        "Coach, Inc.",
+        "Kate Spade New York"
+      ],
+      "confidence": "high",
+      "display_name": "Tapestry",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 48,
+      "reason": "Established global consumer-fashion company behind Coach and Kate Spade with a real IT, digital, and data internship program, but it has limited recognition and selectivity as a software-engineering employer versus technology-focused firms.",
+      "reviewed_at": "2026-12-03",
+      "rubric_version": "prestige-v2"
     },
     "target": {
       "aliases": [],

@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3973** of **3973** cached companies (all cached companies).
+Showing **3974** of **3974** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -2849,6 +2849,7 @@ Showing **3973** of **3973** cached companies (all cached companies).
 | Tandem Intelligence | 48 | Medium | 2026-10-16 | gpt-5.6-terra | No | Tandem, Tandem Technology, Inc. | Technical focus and seed backing provide a positive early-stage signal, but it is a very small, recently founded company without broad established software-engineering recognition. |
 | Tangam Systems Inc | 48 | Medium | 2026-09-11 | gpt-5.6-terra | No | Tangam | Recognized niche technology company in gaming analytics and optimization, but not broadly regarded as a top engineering employer. |
 | TAP Engineering LLC | 48 | Medium | 2026-10-16 | gpt-5.6-terra | No | TAP | A small defense/intelligence-focused microelectronics, firmware, and software engineering firm with credible specialized technical work, but limited broad recognition or established software-engineering internship brand. |
+| Tapestry | 48 | High | 2026-12-03 | gpt-5.6-terra | No | TPR, Coach, Inc., Kate Spade New York | Established global consumer-fashion company behind Coach and Kate Spade with a real IT, digital, and data internship program, but it has limited recognition and selectivity as a software-engineering employer versus technology-focused firms. |
 | Teleo | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Robotics and autonomous-vehicle technology is technically relevant, but the company has limited established market recognition. |
 | The Information Lab | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | Information Lab | Recognized data and analytics consultancy, especially around Tableau, but not broadly prestigious for general software engineering. |
 | The New School | 48 | High | 2026-08-02 | gpt-5.6-terra | No | New School | Respected academic institution, but it has limited software-engineering employer prestige relative to technology companies. |
@@ -3347,7 +3348,7 @@ Showing **3973** of **3973** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
-| Southern Poverty Law Center | 43 | High | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with technical and data roles, but its employer brand is centered on legal advocacy and public-interest work rather than software engineering; it carries limited technical-industry selectivity or engineering-brand signal. |
+| Southern Poverty Law Center | 43 | High | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized national civil-rights nonprofit with a credible public-interest brand, but it is not primarily a software company and has limited software-engineering signaling or demonstrated technical selectivity. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
