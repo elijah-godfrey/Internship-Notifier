@@ -40591,14 +40591,14 @@
     "southern poverty law center": {
       "aliases": [
         "SPLC",
-        "splcenter.org"
+        "SPLC Action Fund"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 35,
-      "reason": "Recognized U.S. civil-rights nonprofit with some technical and IT roles, but it is not a software-focused employer and carries limited software-engineering recruiting signal.",
+      "prestige_score": 42,
+      "reason": "Nationally recognized civil-rights nonprofit, but it has limited software-engineering brand recognition; technical internships appear focused on internal IT, systems, and data operations rather than widely recognized product engineering.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },
