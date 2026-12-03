@@ -25414,6 +25414,19 @@
       "reviewed_at": "2026-09-11",
       "rubric_version": "prestige-v1"
     },
+    "langan": {
+      "aliases": [
+        "Langan Engineering & Environmental Services"
+      ],
+      "confidence": "high",
+      "display_name": "Langan",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 48,
+      "reason": "Established, nationally recognized civil and environmental consulting firm with a real internal technology and digital-solutions practice, but its primary reputation and selectivity are in AEC consulting rather than software engineering; consequently it is a moderate, industry-specific software internship signal.",
+      "reviewed_at": "2026-12-03",
+      "rubric_version": "prestige-v2"
+    },
     "langchain": {
       "aliases": [],
       "confidence": "medium",
@@ -40585,7 +40598,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 28,
-      "reason": "Nationally recognized civil-rights nonprofit, but it has limited software-engineering brand strength; technical internships appear centered on internal IT, systems, and data support rather than selective product-engineering roles.",
+      "reason": "Recognized civil-rights nonprofit, but it is not a software-focused employer and its technical internships appear centered on internal systems, data integrity, and IT support rather than a strong engineering brand. Pending federal fraud charges also create material reputational uncertainty.",
       "reviewed_at": "2026-12-03",
       "rubric_version": "prestige-v2"
     },

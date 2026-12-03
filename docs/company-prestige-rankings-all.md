@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3972** of **3972** cached companies (all cached companies).
+Showing **3973** of **3973** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -2736,6 +2736,7 @@ Showing **3972** of **3972** cached companies (all cached companies).
 | Kirin Holdings Company, Limited | 48 | Medium | 2026-10-16 | gpt-5.6-terra | No | Kirin, Kirin Group | A well-known established multinational and has group internal-systems work, but it does not have a broadly strong or selective software-engineering employer brand. |
 | KOSTAL Group | 48 | Medium | 2026-08-18 | gpt-5.6-terra | No | KOSTAL | Established automotive and industrial supplier with engineering credibility, but a comparatively modest software-specific employer signal. |
 | L.L.Bean | 48 | Medium | 2026-11-07 | gpt-5.6-terra | No | L.L. Bean | A well-known, long-established outdoor retailer with meaningful internal digital, e-commerce, data, and IT work, but it is not broadly recognized as a selective software-engineering employer or a strong technical-brand signal. |
+| Langan | 48 | High | 2026-12-03 | gpt-5.6-terra | No | Langan Engineering & Environmental Services | Established, nationally recognized civil and environmental consulting firm with a real internal technology and digital-solutions practice, but its primary reputation and selectivity are in AEC consulting rather than software engineering; consequently it is a moderate, industry-specific software internship signal. |
 | Lightspeed Systems | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established education technology and security vendor, but with moderate and sector-specific software-engineering recognition. |
 | Live Oak Bank | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected specialized bank with a technology-oriented operating model, but limited broad software-engineering prestige. |
 | Louisiana Blue | 48 | High | 2026-10-16 | gpt-5.6-terra | No | BCBSLA, Louisiana Blue Cross and Blue Shield | A long-established statewide insurer with an in-house IT organization and internship program, but its software work is primarily enterprise healthcare/insurance technology rather than a broadly recognized or highly selective software-engineering brand. |
@@ -3905,7 +3906,7 @@ Showing **3972** of **3972** cached companies (all cached companies).
 | Plot Technologies | 28 | Low | 2026-09-29 | gpt-5.6-terra | No | - | Limited broadly recognized evidence of a strong or selective software-engineering employer brand under this exact company name. |
 | Premium Merchant Funding | 28 | Medium | 2026-10-16 | gpt-5.6-terra | No | PMF, Premium Merchant Funding One, LLC | An established alternative-finance business, but public evidence indicates a sales/financial-services-focused organization rather than a recognized software engineering employer; its technical brand and software-internship signal appear limited. |
 | Road Commission for Oakland County | 28 | High | 2026-11-17 | gpt-5.6-terra | No | RCOC, rcocweb.org | Established county-level transportation agency with IT work and internships, but its employer reputation is primarily local civil infrastructure rather than software engineering; it has limited broader technical-brand signal or selectivity. |
-| Southern Poverty Law Center | 28 | Medium | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit, but it has limited software-engineering brand strength; technical internships appear centered on internal IT, systems, and data support rather than selective product-engineering roles. |
+| Southern Poverty Law Center | 28 | Medium | 2026-12-03 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized civil-rights nonprofit, but it is not a software-focused employer and its technical internships appear centered on internal systems, data integrity, and IT support rather than a strong engineering brand. Pending federal fraud charges also create material reputational uncertainty. |
 | Spectra Scientific Inc. | 28 | High | 2026-10-16 | gpt-5.6-terra | No | - | An established niche in groundwater sampling, pumps, sensors, and telemetry, but public evidence indicates a small industrial-instrumentation business rather than a recognized or highly selective software-engineering employer. |
 | STEM Xpert LLC | 28 | Medium | 2026-10-16 | gpt-5.6-terra | No | VerisFederal LLC, STEMXpert | Own site describes outsourced software-product development alongside engineering and workforce services; public profiles indicate a small private firm and a later VerisFederal DBA, with limited broad software-engineering brand recognition or evidence of exceptional internship selectivity. |
 | Upstream USA | 28 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Mission-driven nonprofit organization with little established software-engineering employer recognition. |
