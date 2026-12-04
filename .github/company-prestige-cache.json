@@ -40666,13 +40666,13 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 36,
-      "reason": "Recognized U.S. civil-rights nonprofit with technical and IT internship roles, but it is not a software-focused employer and carries limited software-engineering brand signal. Ongoing public legal and reputational controversy further weakens its general employer signal.",
-      "reviewed_at": "2026-12-03",
+      "prestige_score": 38,
+      "reason": "Recognized U.S. civil-rights and legal-advocacy nonprofit, but it has little dedicated software-engineering brand or demonstrated technical selectivity; relevant internships appear oriented toward internal IT, systems, data, and project work.",
+      "reviewed_at": "2026-12-04",
       "rubric_version": "prestige-v2"
     },
     "southern star central gas pipeline": {
