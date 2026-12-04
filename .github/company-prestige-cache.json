@@ -40713,12 +40713,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 32,
-      "reason": "Recognized national civil-rights nonprofit, but it has a limited software-engineering brand and technical internships appear oriented toward internal IT, systems, and data operations rather than product engineering. Current public legal controversy further weakens its general employer signal.",
+      "prestige_score": 28,
+      "reason": "A nationally recognized civil-rights nonprofit, but not a technology employer with a meaningful software engineering brand or demonstrated engineering selectivity. Its technical internships appear oriented toward internal IT, systems, and data operations, giving limited software-engineering career signal.",
       "reviewed_at": "2026-12-04",
       "rubric_version": "prestige-v2"
     },
