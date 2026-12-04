@@ -40713,12 +40713,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 25,
-      "reason": "SPLC is the Southern Poverty Law Center, a nationally recognized civil-rights nonprofit rather than a software-focused employer. Its technical internships appear oriented to internal IT, data, and project support, so the software-engineering career signal is limited; ongoing federal fraud charges also create material reputational uncertainty.",
+      "prestige_score": 34,
+      "reason": "Nationally recognized civil-rights nonprofit, but its technical roles are chiefly internal IT, data, and operations rather than a recognized software-engineering organization. It offers some technical internships, yet public evidence does not indicate an especially selective or broadly strong engineering hiring brand.",
       "reviewed_at": "2026-12-04",
       "rubric_version": "prestige-v2"
     },
