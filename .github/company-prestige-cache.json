@@ -40728,12 +40728,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 32,
-      "reason": "Nationally recognized civil-rights nonprofit, but its engineering function is primarily internal IT/data and it has limited software-industry reputation or demonstrated SWE selectivity.",
+      "prestige_score": 42,
+      "reason": "Nationally recognized civil-rights nonprofit, but its technical roles appear centered on internal IT, data systems, and operations rather than a strong software-engineering brand. It offers a modestly positive mission-driven signal but limited broad SWE prestige.",
       "reviewed_at": "2026-12-04",
       "rubric_version": "prestige-v2"
     },
