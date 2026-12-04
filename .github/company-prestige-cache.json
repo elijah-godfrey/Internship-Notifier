@@ -40713,12 +40713,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 24,
-      "reason": "Recognized civil-rights nonprofit with IT and data internship roles, but it has limited software-engineering brand or technical hiring signal; substantial current reputational and legal controversy further weakens its career signal.",
+      "prestige_score": 25,
+      "reason": "Recognized civil-rights nonprofit, but it has limited software-engineering brand and its technical internships center largely on IT, systems, and data operations. Ongoing federal fraud charges, which SPLC has denied, further weaken its current career signal.",
       "reviewed_at": "2026-12-04",
       "rubric_version": "prestige-v2"
     },
