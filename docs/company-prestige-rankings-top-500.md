@@ -4,9 +4,9 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **500** of **3979** cached companies (maximum 500).
+Showing **500** of **3983** cached companies (maximum 500).
 
-_The 3479 lowest-scored companies are omitted by the report cap._
+_The 3483 lowest-scored companies are omitted by the report cap._
 
 ## Exceptional (90-100)
 
@@ -454,6 +454,7 @@ _The 3479 lowest-scored companies are omitted by the report cap._
 | Relativity | 73 | High | 2026-08-02 | gpt-5.6-terra | No | Relativity Technologies | Respected legal-tech software company with a strong product-engineering reputation, particularly in its specialty. |
 | Scopely | 73 | High | 2026-08-02 | gpt-5.6-terra | No | - | Well-known mobile-game developer and publisher with a strong game-engineering signal, though narrower than major general-purpose software companies. |
 | Side Effects Software Inc | 73 | High | 2026-09-11 | gpt-5.6-terra | No | SideFX, Houdini | Houdini's developer is highly respected in visual-effects and computer-graphics circles, creating a strong specialized technical signal. |
+| Sonatype | 73 | High | 2026-12-04 | gpt-5.6-terra | No | Nexus Repository, Sonatype Nexus, Maven Central | Strong developer-infrastructure and software-supply-chain security signal, especially through Maven Central stewardship and Nexus; respected in Java, DevOps, and application-security engineering, though less universally selective or recognized than top-tier platform companies. |
 | Stevens Capital Management | 73 | High | 2026-10-19 | gpt-5.6-terra | No | Steven's Capital Management, Stevens Capital Management LP, SCM, scm-lp.com | Selective quantitative investment firm with a strong technical focus on automated trading and quantitative R&D. Its stated internship hiring bar is exceptionally high, creating a strong signal for engineering roles, though its name recognition is narrower than the most prominent global quant firms. |
 | Swift | 73 | Medium | 2026-10-16 | gpt-5.6-terra | No | Society for Worldwide Interbank Financial Telecommunication | Engineering work carries a strong signal in resilient, security-critical financial infrastructure, but it has less broad software-industry prestige and visible engineering selectivity than top-tier consumer or cloud technology firms. |
 | Talos | 73 | Medium | 2026-10-16 | gpt-5.6-terra | No | Talos Global, Talos Trading, institutional digital-asset trading infrastructure | A well-funded, technically demanding fintech/crypto-infrastructure employer with a structured coding-based internship process and meaningful institutional-market credibility, but its engineering brand is strong primarily within a specialized niche rather than broadly elite across software engineering. |
@@ -521,4 +522,3 @@ _The 3479 lowest-scored companies are omitted by the report cap._
 | Loop | 72 | Medium | 2026-10-16 | gpt-5.6-terra | No | Loop Payments | Substantial Series C backing and technically ambitious enterprise AI platform make it a strong and growing engineering signal, though it remains much less broadly established than top-tier technology employers. |
 | Manhattan Associates | 72 | High | 2026-08-02 | gpt-5.6-terra | No | - | Respected enterprise supply-chain software company with a strong domain-specific engineering and product reputation. |
 | Marqeta | 72 | High | 2026-08-02 | gpt-5.6-terra | No | - | Recognized payments-API fintech with a strong modern engineering and infrastructure reputation. |
-| Maybell Quantum Industries | 72 | Medium | 2026-08-02 | gpt-5.6-terra | No | Maybell Quantum | Well-regarded quantum-networking startup with a technically sophisticated and selective engineering profile. |
