@@ -20390,6 +20390,21 @@
       "reviewed_at": "2026-09-11",
       "rubric_version": "prestige-v1"
     },
+    "hammond power solutions": {
+      "aliases": [
+        "HPS",
+        "HPS.A",
+        "O.S. Hammond and Son"
+      ],
+      "confidence": "medium",
+      "display_name": "Hammond Power Solutions",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 48,
+      "reason": "Established public North American power-equipment manufacturer with credible engineering depth and some software, data, and embedded roles. It is respected in electrical infrastructure, but has limited broad software-engineering brand recognition or selectivity signal.",
+      "reviewed_at": "2026-12-04",
+      "rubric_version": "prestige-v2"
+    },
     "hancock whitney": {
       "aliases": [
         "Hancock Whitney Bank"
@@ -40717,8 +40732,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 25,
-      "reason": "Recognized civil-rights nonprofit, but it has limited software-engineering brand and its technical internships center largely on IT, systems, and data operations. Ongoing federal fraud charges, which SPLC has denied, further weaken its current career signal.",
+      "prestige_score": 43,
+      "reason": "A nationally recognized civil-rights nonprofit with some technical and data-oriented internship work, but it is not a software-focused employer and has limited software-engineering brand strength or selectivity signal.",
       "reviewed_at": "2026-12-04",
       "rubric_version": "prestige-v2"
     },
