@@ -40717,8 +40717,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 32,
-      "reason": "Nationally recognized civil-rights nonprofit, but its technical internship work centers on systems and data integrity with basic software-development requirements. It is not broadly known as a software engineering employer, so the SWE career signal is limited.",
+      "prestige_score": 45,
+      "reason": "A nationally recognized civil-rights nonprofit with technical and data-related internship roles, but it is not broadly regarded as a software-engineering employer and its technical internships appear oriented toward internal systems and operations rather than a strong engineering brand.",
       "reviewed_at": "2026-12-04",
       "rubric_version": "prestige-v2"
     },
