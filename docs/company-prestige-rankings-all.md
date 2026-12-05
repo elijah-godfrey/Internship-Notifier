@@ -3197,7 +3197,6 @@ Showing **3993** of **3993** cached companies (all cached companies).
 | Sedgwick Claims Management Services | 44 | High | 2026-08-02 | gpt-5.6-terra | No | Sedgwick | Established claims-services employer with technology roles, but limited software-engineering prestige outside its industry. |
 | Sika | 44 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals and construction-materials company, but software engineering is not its primary employer brand. |
 | SOMFY Group | 44 | Medium | 2026-08-02 | gpt-5.6-terra | No | Somfy | Recognized home-automation manufacturer, but not broadly viewed as a notable software engineering destination. |
-| Southern Poverty Law Center | 44 | High | 2026-12-05 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with meaningful public-interest name recognition, but limited software-engineering brand and no evidence of unusually selective engineering hiring. |
 | The Campbell's Company | 44 | High | 2026-07-18 | gpt-5.6-terra | No | - | Well-known consumer-goods employer, but not a notable software-engineering brand. |
 | Tiffany & Co. | 44 | High | 2026-08-02 | gpt-5.6-terra | No | - | An iconic luxury brand, but it has limited distinct prestige as a software engineering employer. |
 | Abacus Insights | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Health-data technology company with specialized engineering work, but limited broad employer recognition. |
@@ -3681,6 +3680,7 @@ Showing **3993** of **3993** cached companies (all cached companies).
 | NAXO | 37 | High | 2026-10-16 | gpt-5.6-terra | No | NAXO Labs LLC | Work appears technically specialized and credible in cyber/forensics, but it is a small professional-services firm with limited broad software-engineering employer recognition or an established SWE internship brand. |
 | Premier Automation | 37 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Industrial automation work can be technically relevant, but the company has limited general software-engineering recognition. |
 | ReCor Medical | 37 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Specialized medical-device company with limited broad software-engineering employer recognition. |
+| Southern Poverty Law Center | 37 | Medium | 2026-12-05 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit with some technical and data-focused internship work, but it has limited software-engineering brand strength and is not generally a selective technology employer. |
 | Tecovas | 37 | High | 2026-08-02 | gpt-5.6-terra | No | - | Growing consumer retail brand, but it has limited recognition as a software engineering employer. |
 | UHIN | 37 | Medium | 2026-08-02 | gpt-5.6-terra | No | Utah Health Information Network | Healthcare information-network work can be technically relevant, but the organization has limited broad software-engineering brand recognition. |
 | Wade Trim | 37 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established civil engineering consultancy, but with limited software-engineering-specific recognition. |
