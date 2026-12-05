@@ -24644,6 +24644,19 @@
       "rubric_version": "prestige-v2",
       "website": "https://kastle.ai"
     },
+    "kawartha dairy": {
+      "aliases": [
+        "kawarthadairy.com"
+      ],
+      "confidence": "high",
+      "display_name": "Kawartha Dairy",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 28,
+      "reason": "Established Canadian dairy manufacturer with recognizable regional consumer brand, but limited evidence of a dedicated software-engineering brand or technical selectivity.",
+      "reviewed_at": "2026-12-05",
+      "rubric_version": "prestige-v2"
+    },
     "kbr": {
       "aliases": [],
       "confidence": "high",
@@ -36652,6 +36665,20 @@
       "reviewed_at": "2026-09-17",
       "rubric_version": "prestige-v1"
     },
+    "rescale": {
+      "aliases": [
+        "tryrescale",
+        "Rescale Platform"
+      ],
+      "confidence": "high",
+      "display_name": "Rescale",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 67,
+      "reason": "Well-funded, established cloud HPC and digital-engineering platform with a credible specialized infrastructure/software brand. Strong technical signal for cloud, distributed systems, and engineering-simulation work, though less broadly recognized or selective than top general-purpose software employers.",
+      "reviewed_at": "2026-12-05",
+      "rubric_version": "prestige-v2"
+    },
     "resideo": {
       "aliases": [
         "Resideo Technologies, Inc.",
@@ -40761,9 +40788,9 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 28,
-      "reason": "Recognized U.S. civil-rights nonprofit, but its internship is oriented toward systems/data integrity rather than a strong software-engineering brand. Technical hiring signal appears limited, and ongoing federal fraud charges create material reputational uncertainty.",
-      "reviewed_at": "2026-12-04",
+      "prestige_score": 43,
+      "reason": "Nationally recognized civil-rights nonprofit with an internal technology function, but it is not a technology employer and has limited software-engineering brand strength or demonstrated engineering selectivity.",
+      "reviewed_at": "2026-12-05",
       "rubric_version": "prestige-v2"
     },
     "southern star central gas pipeline": {
@@ -42679,6 +42706,21 @@
       "prestige_score": 48,
       "reason": "Credible game-engineering work and is developing KILLER INN with Square Enix/TBS GAMES, but it remains a small, niche studio with limited broad software-engineering brand recognition.",
       "reviewed_at": "2026-10-16",
+      "rubric_version": "prestige-v2"
+    },
+    "tactile medical": {
+      "aliases": [
+        "Tactile Systems Technology, Inc.",
+        "TCMD",
+        "tactilemedical.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Tactile Medical",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 46,
+      "reason": "Established public medical-device company with credible regulated embedded-software and connected-device work. It is a solid niche signal for medical-device engineering, but has limited broad software-engineering brand recognition and no evident elite internship-selectivity signal.",
+      "reviewed_at": "2026-12-05",
       "rubric_version": "prestige-v2"
     },
     "tahoe therapeutics": {
