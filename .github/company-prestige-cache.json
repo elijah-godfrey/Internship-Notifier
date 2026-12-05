@@ -34873,6 +34873,20 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "preference model": {
+      "aliases": [
+        "Preference Model Labs",
+        "preferencemodel.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Preference Model",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 64,
+      "reason": "A technically credible, a16z-backed frontier-AI infrastructure startup with relevant RL engineering work and experienced founding leadership. Its software-engineering signal is promising but still narrow and early-stage, with limited broad employer recognition.",
+      "reviewed_at": "2026-12-05",
+      "rubric_version": "prestige-v2"
+    },
     "preferred risk insurance services": {
       "aliases": [
         "PRIScorp",
@@ -40788,8 +40802,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 43,
-      "reason": "Nationally recognized civil-rights nonprofit, but its technical work is primarily internal support rather than a prominent software-engineering brand, with limited evidence of exceptional SWE selectivity.",
+      "prestige_score": 34,
+      "reason": "Nationally recognized civil-rights nonprofit, but its software and engineering function is primarily an internal support organization rather than a broadly selective or well-known engineering brand.",
       "reviewed_at": "2026-12-05",
       "rubric_version": "prestige-v2"
     },
