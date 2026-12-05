@@ -40789,7 +40789,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 28,
-      "reason": "Recognized U.S. civil-rights nonprofit, but its technical roles support a mission-driven organization rather than a notable software engineering brand. Its internship selection signal and broader engineering reputation appear limited.",
+      "reason": "Recognized U.S. civil-rights nonprofit, but it has limited software-engineering brand and its technical internships center on internal systems and data operations rather than selective product engineering. Ongoing serious legal and reputational issues further weaken its career signal.",
       "reviewed_at": "2026-12-05",
       "rubric_version": "prestige-v2"
     },
@@ -43475,6 +43475,17 @@
       "prestige_score": 58,
       "reason": "Y Combinator admission and a technically relevant AI/ML-focused founding team provide a positive early-career signal, but it is a very new, small company with no established software-engineering or internship brand yet.",
       "reviewed_at": "2026-10-16",
+      "rubric_version": "prestige-v2"
+    },
+    "terrapower": {
+      "aliases": [],
+      "confidence": "medium",
+      "display_name": "TerraPower",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 62,
+      "reason": "A high-profile advanced-nuclear company with credible, first-of-a-kind reactor work and software-adjacent technical internships. It is a solid specialized engineering signal, though its software-engineering brand and demonstrated internship selectivity are less established than those of leading software employers.",
+      "reviewed_at": "2026-12-05",
       "rubric_version": "prestige-v2"
     },
     "tesco": {
