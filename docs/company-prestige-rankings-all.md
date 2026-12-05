@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3991** of **3991** cached companies (all cached companies).
+Showing **3992** of **3992** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1122,6 +1122,7 @@ Showing **3991** of **3991** cached companies (all cached companies).
 | SciTec, Inc. | 64 | High | 2026-10-16 | gpt-5.6-terra | No | Firefly Aerospace subsidiary | Long-standing work in missile warning, defense, remote sensing, and command-and-control systems—plus active software-engineering internship hiring—creates a solid, specialized technical signal, but it has substantially less broad software-industry recognition than top-tier technology employers. |
 | Smartly.io | 64 | High | 2026-08-02 | gpt-5.6-terra | No | Smartly | Well-regarded adtech and marketing-automation company with a credible product-engineering reputation, though niche relative to top general-tech firms. |
 | Sony Pictures Entertainment | 64 | Medium | 2026-08-01 | gpt-5.6-terra | No | Sony Pictures, SPE | A globally recognized entertainment company with meaningful engineering work in digital media, streaming, and production technology, but its software engineering brand and internship selectivity are less prominent than those of leading technology employers. |
+| Starfish Space | 64 | High | 2026-12-05 | gpt-5.6-terra | No | starfishspace.com | Well-funded satellite-servicing startup with meaningful NASA, Space Force, and commercial traction; a strong but niche aerospace/autonomy engineering signal rather than a broadly elite software brand. |
 | Statistics Canada | 64 | High | 2026-09-11 | gpt-5.6-terra | No | StatCan | Well-regarded national statistical agency with meaningful data and public-sector technical work, though not a top software-engineering brand. |
 | Stratolaunch | 64 | Medium | 2026-10-30 | gpt-5.6-terra | No | Stratolaunch Systems | Specialized, technically credible hypersonics and aerospace-defense employer with meaningful flight-software and systems engineering work. It is a respected niche signal, but its software-engineering brand and broad selectivity recognition are materially narrower than top-tier technology or major aerospace employers. |
 | Synchrony Financial | 64 | High | 2026-07-18 | gpt-5.6-terra | No | Synchrony | Recognized financial-services company with meaningful technology work; a solid but not elite software-engineering signal. |
@@ -3654,7 +3655,7 @@ Showing **3991** of **3991** cached companies (all cached companies).
 | Ruekert & Mielke | 38 | Medium | 2026-09-03 | gpt-5.6-terra | No | R/M | Established regional engineering consultancy, though its reputation is primarily in civil and municipal engineering rather than software. |
 | SanMar | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established apparel and promotional-products distributor with limited software-engineering brand recognition. |
 | SFMOMA | 38 | High | 2026-08-02 | gpt-5.6-terra | No | San Francisco Museum of Modern Art | Well-regarded cultural institution, but it has limited relevance or recognition as a software-engineering employer. |
-| Southern Poverty Law Center | 38 | High | 2026-12-05 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit, but its engineering work appears to be internal IT, data, and development systems rather than a widely recognized software engineering brand; the internship therefore carries limited SWE-specific prestige. |
+| Southern Poverty Law Center | 38 | High | 2026-12-05 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit with meaningful name recognition, but its technical work is primarily internal nonprofit systems and data operations rather than a selective, broadly respected software-engineering brand. |
 | Spot Freight | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Logistics-focused company with limited software-engineering brand recognition and a narrower industry signal. |
 | Standard Aero | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | StandardAero | Established aerospace maintenance company, though software engineering is not central to its employer reputation. |
 | T1D Exchange | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected diabetes research nonprofit, but it has limited standalone software-engineering prestige. |
