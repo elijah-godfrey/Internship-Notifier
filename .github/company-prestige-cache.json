@@ -40802,8 +40802,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 43,
-      "reason": "Nationally recognized civil-rights nonprofit, but its technical work is primarily internal systems and data operations rather than a strong software-engineering brand; engineering selectivity signal appears limited.",
+      "prestige_score": 35,
+      "reason": "Nationally recognized civil-rights nonprofit, but its public technical roles center on internal IT, data, and operational systems rather than a strong or selective software-engineering brand.",
       "reviewed_at": "2026-12-05",
       "rubric_version": "prestige-v2"
     },
