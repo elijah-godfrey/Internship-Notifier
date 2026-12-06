@@ -3197,7 +3197,6 @@ Showing **3993** of **3993** cached companies (all cached companies).
 | Sedgwick Claims Management Services | 44 | High | 2026-08-02 | gpt-5.6-terra | No | Sedgwick | Established claims-services employer with technology roles, but limited software-engineering prestige outside its industry. |
 | Sika | 44 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals and construction-materials company, but software engineering is not its primary employer brand. |
 | SOMFY Group | 44 | Medium | 2026-08-02 | gpt-5.6-terra | No | Somfy | Recognized home-automation manufacturer, but not broadly viewed as a notable software engineering destination. |
-| Southern Poverty Law Center | 44 | Medium | 2026-12-06 | gpt-5.6-terra | No | SPLC, splcenter.org | An established, nationally recognized civil-rights nonprofit with technical roles, but limited standalone software-engineering brand and little evidence of broad SWE selectivity. |
 | The Campbell's Company | 44 | High | 2026-07-18 | gpt-5.6-terra | No | - | Well-known consumer-goods employer, but not a notable software-engineering brand. |
 | Tiffany & Co. | 44 | High | 2026-08-02 | gpt-5.6-terra | No | - | An iconic luxury brand, but it has limited distinct prestige as a software engineering employer. |
 | Abacus Insights | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Health-data technology company with specialized engineering work, but limited broad employer recognition. |
@@ -3657,6 +3656,7 @@ Showing **3993** of **3993** cached companies (all cached companies).
 | Ruekert & Mielke | 38 | Medium | 2026-09-03 | gpt-5.6-terra | No | R/M | Established regional engineering consultancy, though its reputation is primarily in civil and municipal engineering rather than software. |
 | SanMar | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established apparel and promotional-products distributor with limited software-engineering brand recognition. |
 | SFMOMA | 38 | High | 2026-08-02 | gpt-5.6-terra | No | San Francisco Museum of Modern Art | Well-regarded cultural institution, but it has limited relevance or recognition as a software-engineering employer. |
+| Southern Poverty Law Center | 38 | Medium | 2026-12-06 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit, but it is not broadly regarded as a software-engineering employer and its technical internship roles appear oriented toward internal IT, data, and digital operations rather than a strong engineering brand. |
 | Spot Freight | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Logistics-focused company with limited software-engineering brand recognition and a narrower industry signal. |
 | Standard Aero | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | StandardAero | Established aerospace maintenance company, though software engineering is not central to its employer reputation. |
 | T1D Exchange | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected diabetes research nonprofit, but it has limited standalone software-engineering prestige. |
