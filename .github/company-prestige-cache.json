@@ -40832,7 +40832,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 38,
-      "reason": "A nationally recognized civil-rights nonprofit with an established public-interest reputation, but limited software-engineering brand and no clear evidence of highly selective engineering hiring. Technical roles appear oriented toward internal systems and data operations rather than a prominent engineering organization.",
+      "reason": "Nationally recognizable public-interest civil-rights nonprofit, but its technical internships center on internal IT, data, and operations rather than a strong software-engineering product or research brand. It provides some mission-driven professional signal but limited SWE selectivity and engineering-market recognition.",
       "reviewed_at": "2026-12-06",
       "rubric_version": "prestige-v2"
     },
