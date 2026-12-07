@@ -40825,14 +40825,15 @@
     "southern poverty law center": {
       "aliases": [
         "SPLC",
+        "SPLC Action Fund",
         "splcenter.org"
       ],
       "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 45,
-      "reason": "Nationally recognized civil-rights nonprofit with a credible public-interest brand, but limited software-engineering-specific reputation and no clear evidence of highly selective SWE internship hiring.",
+      "prestige_score": 22,
+      "reason": "Recognized U.S. civil-rights nonprofit, but its technical roles are support functions rather than a strong software-engineering brand, with limited evidence of exceptional engineering selectivity. Ongoing high-profile federal fraud charges further weaken its career signal.",
       "reviewed_at": "2026-12-07",
       "rubric_version": "prestige-v2"
     },
