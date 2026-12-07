@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3995** of **3995** cached companies (all cached companies).
+Showing **3996** of **3996** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1116,6 +1116,7 @@ Showing **3995** of **3995** cached companies (all cached companies).
 | PowerSchool | 64 | High | 2026-08-02 | gpt-5.6-terra | No | PowerSchool Holdings | Established education-software company with a recognizable SaaS engineering signal, though not top-tier tech prestige. |
 | PowerSchool Group | 64 | High | 2026-08-02 | gpt-5.6-terra | No | PowerSchool, PowerSchool Holdings | Established education-software company with a recognizable SaaS engineering signal, though not top-tier tech prestige. |
 | Preference Model | 64 | Medium | 2026-12-05 | gpt-5.6-terra | No | Preference Model Labs, preferencemodel.com | A technically credible, a16z-backed frontier-AI infrastructure startup with relevant RL engineering work and experienced founding leadership. Its software-engineering signal is promising but still narrow and early-stage, with limited broad employer recognition. |
+| Rabobank | 64 | Medium | 2026-12-07 | gpt-5.6-terra | No | Coöperatieve Rabobank U.A., Rabo, Rabobank Group | Established international Dutch bank with substantial in-house engineering across cloud, data, AI, and financial-crime systems. It is a solid enterprise-fintech signal, though its software-engineering brand and demonstrated internship selectivity are not broadly top-tier. |
 | Rambus | 64 | High | 2026-11-11 | gpt-5.6-terra | No | RMBS, rambus.com | Established semiconductor and silicon-IP company with credible engineering depth in memory interfaces, security, and data-center infrastructure. It is a solid technical signal, especially for systems, hardware-adjacent, firmware, and security roles, but has less broad software-engineering brand recognition and selectivity signal than top-tier software employers. |
 | Raptor Maps | 64 | Medium | 2026-11-17 | gpt-5.6-terra | No | raptormaps.com, Raptor Solar | VC-backed, YC-alumni climate-software company with a technically substantive product spanning geospatial data, computer vision, robotics, and solar-asset operations. It is a credible specialized engineering signal, but its brand and demonstrated selectivity are not broadly top-tier across software engineering. |
 | REGENT | 64 | Medium | 2026-11-10 | gpt-5.6-terra | No | Regent Craft, regentcraft.com | Well-funded, technically ambitious seaglider and maritime-mobility startup with credible aerospace and defense engineering signals. It is a solid engineering brand, though its software reputation and internship selectivity are not broadly established at top-tier software-company levels. |
@@ -3501,6 +3502,7 @@ Showing **3995** of **3995** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
+| Southern Poverty Law Center | 42 | Medium | 2026-12-07 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with meaningful public visibility, but it is not a technology-first employer and has a limited software-engineering brand. Its technical internships appear oriented toward internal IT, systems, data integrity, and project work rather than a highly selective SWE pipeline. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
@@ -3735,7 +3737,6 @@ Showing **3995** of **3995** cached companies (all cached companies).
 | Rogers Behavioral Health | 35 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized behavioral-health provider, but it has little established software-engineering employer reputation. |
 | ScentAir | 35 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Niche scent-marketing and technology company with limited visibility or selectivity as a software-engineering employer. |
 | Solinst Canada Ltd | 35 | Medium | 2026-09-11 | gpt-5.6-terra | No | Solinst | Established scientific-instrumentation employer, but it carries limited software-engineering brand recognition. |
-| Southern Poverty Law Center | 35 | High | 2026-12-07 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized public-interest civil-rights nonprofit, but it has limited software-engineering brand strength and its technical internships appear focused on internal IT, data integrity, and systems operations rather than a selective engineering program. |
 | Strathcona County | 35 | High | 2026-08-02 | gpt-5.6-terra | No | - | Municipal government employer with limited software-engineering brand and primarily regional recognition. |
 | The Health Management Academy | 35 | Medium | 2026-08-02 | gpt-5.6-terra | No | THMA | Healthcare leadership and advisory organization with limited known software-engineering employer signal. |
 | The Marzetti Company | 35 | High | 2026-11-10 | gpt-5.6-terra | No | Lancaster Colony Corporation, T. Marzetti Company, MZTI, marzetticompany.com | Established public specialty-food manufacturer with recognizable consumer brands, but it is not a software-focused employer and has limited software-engineering brand or technical-career signal. |
