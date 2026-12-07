@@ -40832,7 +40832,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 22,
-      "reason": "Recognized U.S. civil-rights nonprofit, but it has limited software-engineering brand and its technical internships emphasize internal systems, data integrity, and IT rather than a selective engineering pipeline. Current federal fraud charges also create a material reputational concern.",
+      "reason": "Recognized civil-rights nonprofit, but it has limited software-engineering brand and its technical internships appear centered on IT, systems, and data support rather than selective product engineering. Ongoing serious public legal and reputational concerns further weaken its career signal.",
       "reviewed_at": "2026-12-07",
       "rubric_version": "prestige-v2"
     },
