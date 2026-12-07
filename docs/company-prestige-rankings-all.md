@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3996** of **3996** cached companies (all cached companies).
+Showing **3997** of **3997** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -949,6 +949,7 @@ Showing **3996** of **3996** cached companies (all cached companies).
 | Sequence Holdings | 66 | Medium | 2026-10-16 | gpt-5.6-terra | No | Sequence, Sequence AI Holdings Inc | A very new AI-and-engineering-focused holding company with $75M financing and backing from firms including Lux Capital, 8VC, and Conviction. |
 | Simbe | 66 | High | 2026-10-23 | gpt-5.6-terra | No | Simbe Robotics, simberobotics.com | Well-funded, commercially deployed retail-robotics company with substantive computer-vision, autonomous-systems, and AI engineering work. Its technical signal is solid—particularly for robotics—but its brand recognition and internship selectivity are below broadly elite software employers. |
 | Skyworks | 66 | High | 2026-12-06 | gpt-5.6-terra | No | Skyworks Solutions, SWKS | Established semiconductor employer with a genuine software internship program and a strong specialized RF, analog, and embedded engineering reputation; its software brand is less broadly recognized than leading general-purpose software firms. |
+| Smartsheet | 66 | High | 2026-12-07 | gpt-5.6-terra | No | SMAR | Established enterprise work-management SaaS company with a substantial engineering organization and recognizable product, offering a solid positive software-engineering signal but not a broadly top-tier engineering brand. |
 | Span | 66 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Well-regarded energy hardware and software startup with a credible engineering reputation, though narrower than major tech firms. |
 | SPS Commerce Inc | 66 | High | 2026-09-11 | gpt-5.6-terra | No | - | Established public B2B SaaS company with a solid engineering signal, though not generally viewed as elite-tier technology prestige. |
 | SpyCloud | 66 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Well-regarded cybersecurity company in its specialty, offering a solid but relatively niche engineering signal. |
@@ -3696,7 +3697,6 @@ Showing **3996** of **3996** cached companies (all cached companies).
 | Navaide | 36 | Medium | 2026-07-18 | gpt-5.6-terra | No | - | Government-focused technology consultancy with limited broad software-engineering brand recognition. |
 | Polk County | 36 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | A local-government employer can offer practical technical work, but carries limited broad software-engineering prestige. |
 | ResponsiveAds, Inc. | 36 | Medium | 2026-10-16 | gpt-5.6-terra | No | RAD | Real software/product work, but its small, niche ad-tech footprint and limited broad engineering-industry recognition make it a limited software-engineering prestige signal. |
-| Southern Poverty Law Center | 36 | Medium | 2026-12-07 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with technical internship opportunities, but its employer brand is centered on litigation, advocacy, and research rather than software engineering. It provides limited software-engineering career signal and no evidence of exceptional technical selectivity. |
 | Taylor Corporation | 36 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established business-services and printing company, but not widely recognized for software engineering excellence. |
 | The Friedkin Group | 36 | Medium | 2026-09-12 | gpt-5.6-terra | No | Friedkin Group | Established diversified holding company, but it has limited visibility or selectivity as a software-engineering employer. |
 | The Tech Interactive | 36 | High | 2026-11-25 | gpt-5.6-terra | No | The Tech, The Tech Museum of Innovation, thetech.org | Well-regarded Silicon Valley nonprofit science and STEAM-education center, but it is not primarily a software company and has limited software-engineering employer recognition or demonstrated internship selectivity. |
@@ -4004,6 +4004,7 @@ Showing **3996** of **3996** cached companies (all cached companies).
 | IcePond Software Solutions Inc | 22 | Low | 2026-10-16 | gpt-5.6-terra | No | - | For a software engineering internship, the name therefore carries limited demonstrated career signal. |
 | Irixion Corp | 22 | Low | 2026-10-16 | gpt-5.6-terra | No | - | A very new, little-publicly-established company, with no verified public evidence found of a recognized engineering brand, selective internship pipeline, major funding, or notable technical reputation. |
 | PressW | 22 | Low | 2026-09-16 | gpt-5.6-terra | No | - | Limited identifiable evidence of an established software-engineering employer brand or broadly recognized internship selectivity under this name. |
+| Southern Poverty Law Center | 22 | High | 2026-12-07 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit, but its technical internships emphasize internal IT, data, and operations rather than a strong software-engineering brand. Ongoing serious criminal allegations also materially weaken employer signal. |
 | Spill the Code | 22 | High | 2026-10-16 | gpt-5.6-terra | No | Academy of Intelligent Minds, Academy of Intelligent Minds, Mississauga | It operates local youth technology programs and an education app, but public evidence indicates a small education-focused business rather than an established software-engineering employer with a recognized engineering brand or demonstrated internship selectivity. |
 | Trndzy Corp. | 22 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | A real product presence, but public evidence indicates a very early-stage beta/alpha company with limited established engineering brand, selectivity signal, or broader industry recognition. |
 | Harris Central Appraisal District | 21 | Medium | 2026-08-02 | gpt-5.6-terra | No | HCAD | Local public appraisal entity with little broader software engineering employer recognition. |

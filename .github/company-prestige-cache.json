@@ -40226,6 +40226,19 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "smartsheet": {
+      "aliases": [
+        "SMAR"
+      ],
+      "confidence": "high",
+      "display_name": "Smartsheet",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 66,
+      "reason": "Established enterprise work-management SaaS company with a substantial engineering organization and recognizable product, offering a solid positive software-engineering signal but not a broadly top-tier engineering brand.",
+      "reviewed_at": "2026-12-07",
+      "rubric_version": "prestige-v2"
+    },
     "smarty": {
       "aliases": [
         "SmartyStreets",
@@ -40842,12 +40855,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 36,
-      "reason": "Nationally recognized civil-rights nonprofit with technical internship opportunities, but its employer brand is centered on litigation, advocacy, and research rather than software engineering. It provides limited software-engineering career signal and no evidence of exceptional technical selectivity.",
+      "prestige_score": 22,
+      "reason": "Nationally recognized civil-rights nonprofit, but its technical internships emphasize internal IT, data, and operations rather than a strong software-engineering brand. Ongoing serious criminal allegations also materially weaken employer signal.",
       "reviewed_at": "2026-12-07",
       "rubric_version": "prestige-v2"
     },
