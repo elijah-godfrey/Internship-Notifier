@@ -40870,12 +40870,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 30,
-      "reason": "Nationally recognized civil-rights nonprofit, but it has limited software-engineering brand strength; available technical internships appear centered on internal IT, systems, and data work rather than a selective SWE pipeline. Ongoing legal proceedings add reputational uncertainty.",
+      "prestige_score": 46,
+      "reason": "Recognized U.S. civil-rights nonprofit with a legitimate technical-systems internship, but it has limited software-engineering brand strength and is not a selective technology employer.",
       "reviewed_at": "2026-12-08",
       "rubric_version": "prestige-v2"
     },
