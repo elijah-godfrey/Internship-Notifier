@@ -40868,14 +40868,14 @@
     "southern poverty law center": {
       "aliases": [
         "SPLC",
-        "SPLC Action Fund"
+        "splcenter.org"
       ],
       "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 34,
-      "reason": "Well-known civil-rights nonprofit, but its technical work is primarily internal IT, data, and digital operations rather than a recognized software-engineering brand. A technical internship offers relevant experience, though it is a limited signal for mainstream software-engineering recruiting.",
+      "prestige_score": 43,
+      "reason": "Recognized national civil-rights nonprofit, but its available technical internship centers on systems and data integrity and requires only basic software-development knowledge, giving it limited general software-engineering brand signal.",
       "reviewed_at": "2026-12-08",
       "rubric_version": "prestige-v2"
     },
