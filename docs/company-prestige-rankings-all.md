@@ -3505,7 +3505,6 @@ Showing **4001** of **4001** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
-| Southern Poverty Law Center | 42 | High | 2026-12-08 | gpt-5.6-terra | No | SPLC, splcenter.org | Well-known civil-rights nonprofit with a recognizable public-interest brand, but limited software-engineering reputation and a systems/data-focused internship rather than a strong engineering pipeline. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
@@ -3975,6 +3974,7 @@ Showing **4001** of **4001** cached companies (all cached companies).
 | PHI Air Medical | 25 | Medium | 2026-08-02 | gpt-5.6-terra | No | PHI Air Medical Group | Established air-medical operator, but it has limited software-engineering brand recognition or technical hiring signal. |
 | Rhoda AI | 25 | Low | 2026-09-23 | gpt-5.6-terra | No | - | Limited verifiable public signal as a recognized or selective software-engineering employer; likely a small or early-stage AI brand. |
 | Shinwoo TNS Co Ltd | 25 | Low | 2026-09-11 | gpt-5.6-terra | No | - | Limited identifiable evidence of a recognized software-engineering employer brand. |
+| Southern Poverty Law Center | 25 | High | 2026-12-08 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized civil-rights nonprofit, but it is not a software-focused employer and its technical internships are primarily IT, systems, and data support rather than a strong software-engineering brand. Ongoing public legal controversy further weakens its career signal. |
 | Tenet3 | 25 | Low | 2026-10-10 | gpt-5.6-terra | No | - | Limited verifiable recognition as a software-engineering employer; its technical brand and internship selectivity are not broadly established. |
 | Treehouse Strategy and Communications | 25 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Strategy and communications focus provides little clear software-engineering employer signal. |
 | Truland Equipment | 25 | Medium | 2026-07-18 | gpt-5.6-terra | No | - | Primarily an equipment dealership business with limited relevant software-engineering prestige. |
