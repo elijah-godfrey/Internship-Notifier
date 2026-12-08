@@ -40870,12 +40870,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 43,
-      "reason": "Nationally recognized civil-rights nonprofit with established technical and data-support roles, but it is not a technology employer and carries limited software-engineering brand or selectivity signal.",
+      "prestige_score": 32,
+      "reason": "Recognized civil-rights nonprofit, but it has a limited software-engineering brand and the relevant internship is oriented toward development systems, data integrity, and operations rather than a selective product-engineering program.",
       "reviewed_at": "2026-12-08",
       "rubric_version": "prestige-v2"
     },
@@ -46903,6 +46903,21 @@
       "reason": "Established global automotive supplier with meaningful embedded, ADAS, and mobility software work, though not an elite general software signal.",
       "reviewed_at": "2026-07-18",
       "rubric_version": "prestige-v1"
+    },
+    "validus": {
+      "aliases": [
+        "Validus Risk Management",
+        "VRM",
+        "Validus Group"
+      ],
+      "confidence": "medium",
+      "display_name": "Validus",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 57,
+      "reason": "Established, technology-enabled financial-risk advisory firm with a proprietary platform and international operations, providing a credible niche fintech signal. Its software-engineering brand and internship selectivity are not broadly recognized at the level of leading technology or quantitative-finance employers.",
+      "reviewed_at": "2026-12-08",
+      "rubric_version": "prestige-v2"
     },
     "valkai": {
       "aliases": [],

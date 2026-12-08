@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3999** of **3999** cached companies (all cached companies).
+Showing **4000** of **4000** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1864,6 +1864,7 @@ Showing **3999** of **3999** cached companies (all cached companies).
 | UnitX | 57 | Medium | 2026-09-03 | gpt-5.6-terra | No | - | Industrial computer-vision company with credible applied AI and automation work, though recognition remains specialized. |
 | Upvest | 57 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Credible fintech infrastructure company, though its engineering signal is primarily regional and industry-specific. |
 | Utah State University | 57 | High | 2026-09-09 | gpt-5.6-terra | No | USU | Recognized public research university that can offer credible technical and research experience, though it is not broadly a top software-engineering employer brand. |
+| Validus | 57 | Medium | 2026-12-08 | gpt-5.6-terra | No | Validus Risk Management, VRM, Validus Group | Established, technology-enabled financial-risk advisory firm with a proprietary platform and international operations, providing a credible niche fintech signal. Its software-engineering brand and internship selectivity are not broadly recognized at the level of leading technology or quantitative-finance employers. |
 | Vatic Investments | 57 | Medium | 2026-11-03 | gpt-5.6-terra | No | Vatic Labs, Vatic Labs Operations LLC, vaticlabs.ai, vaticinvestments.com | Small, specialized quantitative-trading firm with engineering work in low-latency systems and AI-driven trading. It offers a relevant technical signal, but its software-engineering brand and broad industry recognition are materially below leading quant firms. |
 | Viavi Solutions | 57 | Medium | 2026-08-02 | gpt-5.6-terra | No | VIAVI | Respected network-testing and communications technology company with a solid specialized engineering signal. |
 | Washington University in St. Louis | 57 | Medium | 2026-08-02 | gpt-5.6-terra | No | Wash U, WashU | Highly respected university, but its employer signal for a software engineering internship is more academic than software-industry focused. |
@@ -3370,7 +3371,6 @@ Showing **3999** of **3999** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
-| Southern Poverty Law Center | 43 | High | 2026-12-08 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with established technical and data-support roles, but it is not a technology employer and carries limited software-engineering brand or selectivity signal. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
@@ -3823,6 +3823,7 @@ Showing **3999** of **3999** cached companies (all cached companies).
 | Philer Inc. | 32 | Medium | 2026-10-16 | gpt-5.6-terra | No | Philer AI | A real software product and regulatory-program participation, but public evidence indicates a small, early-stage, niche company rather than a broadly recognized or highly selective software-engineering employer. |
 | RLB LLP | 32 | Medium | 2026-09-11 | gpt-5.6-terra | No | - | Primarily a professional-services firm; limited evidence of a notable software-engineering employer brand. |
 | Somerce | 32 | High | 2026-10-16 | gpt-5.6-terra | No | - | A proprietary LiveHost platform and hires in data and engineering, but it is a young, marketing-services-focused firm with limited broad recognition or established software-engineering brand. |
+| Southern Poverty Law Center | 32 | Medium | 2026-12-08 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized civil-rights nonprofit, but it has a limited software-engineering brand and the relevant internship is oriented toward development systems, data integrity, and operations rather than a selective product-engineering program. |
 | Statsyuk Analytics Inc. | 32 | Medium | 2026-10-16 | gpt-5.6-terra | No | Statsyuk, Statsyuk Analytique Inc. | Computer-vision product offers technically relevant work, but the company is newly established, very small, and has limited broad recognition or demonstrated selectivity as a software-engineering employer. |
 | TransForm Automotive Canada Ltd | 32 | High | 2026-10-16 | gpt-5.6-terra | No | Amsted Automotive, Means Industries, TransForm Automotive | A credible Tier-1 automotive powertrain and precision metal-forming manufacturer with global engineering operations, but public evidence centers on manufacturing and mechanical/propulsion engineering rather than a recognized software-engineering organization or selective software internship brand. |
 | Trilogy Health Services | 32 | High | 2026-11-10 | gpt-5.6-terra | No | Trilogy Health, trilogyhs.com | Established Midwest senior-care operator, but it is not known as a software company and has limited software-engineering brand or technical-selectivity signal. |
