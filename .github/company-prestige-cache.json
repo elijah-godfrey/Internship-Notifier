@@ -40875,7 +40875,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 35,
-      "reason": "Nationally recognized civil-rights nonprofit, but its internship signal is primarily in advocacy, legal, research, and internal IT/data work rather than a strong software-engineering brand or highly selective technical recruiting pipeline.",
+      "reason": "Nationally recognized public-interest nonprofit, but its career signal is centered on civil-rights advocacy and legal work rather than software engineering. The identified internship involves internal systems and data-integrity support with basic development expectations, so its SWE brand and selectivity signal are limited.",
       "reviewed_at": "2026-12-08",
       "rubric_version": "prestige-v2"
     },
