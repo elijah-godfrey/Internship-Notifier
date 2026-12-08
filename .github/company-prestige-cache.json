@@ -1836,6 +1836,21 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "ally financial": {
+      "aliases": [
+        "Ally",
+        "Ally Bank",
+        "GMAC"
+      ],
+      "confidence": "high",
+      "display_name": "Ally Financial",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 62,
+      "reason": "Established public digital bank and auto-finance company with meaningful technology, data/AI, and software-engineering internship tracks. It is a solid recognizable financial-services signal, though its engineering brand and internship selectivity are not generally viewed as top-tier tech.",
+      "reviewed_at": "2026-12-08",
+      "rubric_version": "prestige-v2"
+    },
     "alo yoga": {
       "aliases": [],
       "confidence": "medium",
@@ -40855,12 +40870,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 43,
-      "reason": "Recognized U.S. civil-rights nonprofit with technical internships involving data systems and IT, but it has a limited software-engineering brand and is not a broadly selective engineering employer.",
+      "prestige_score": 42,
+      "reason": "Nationally recognized civil-rights nonprofit with meaningful technical/data work, but limited software-engineering brand and selectivity signal relative to dedicated technology employers.",
       "reviewed_at": "2026-12-08",
       "rubric_version": "prestige-v2"
     },
@@ -46401,6 +46416,21 @@
       "reason": "Established research university with solid technical credibility, but a modest broader software-engineering employer signal.",
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
+    },
+    "university of phoenix": {
+      "aliases": [
+        "UOPX",
+        "The University of Phoenix, Inc.",
+        "Phoenix Education Partners"
+      ],
+      "confidence": "high",
+      "display_name": "University of Phoenix",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 27,
+      "reason": "A nationally known online higher-education institution with internal IT and application-development roles, but it has little software-engineering employer cachet and long-standing reputational concerns tied to its for-profit education history.",
+      "reviewed_at": "2026-12-08",
+      "rubric_version": "prestige-v2"
     },
     "university of pikeville": {
       "aliases": [

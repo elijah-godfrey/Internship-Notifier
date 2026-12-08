@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **3997** of **3997** cached companies (all cached companies).
+Showing **3999** of **3999** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1255,6 +1255,7 @@ Showing **3997** of **3997** cached companies (all cached companies).
 | Albedo | 62 | Medium | 2026-09-03 | gpt-5.6-terra | No | Albedo Space | Visible space-tech startup with technically demanding satellite and data products, offering a solid specialized engineering signal. |
 | Aledade | 62 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized healthcare technology company with meaningful data and software work, but limited elite engineering-brand visibility. |
 | All Options | 62 | Medium | 2026-11-17 | gpt-5.6-terra | No | All Options International, All Options USA, All Options International B.V. | Established proprietary options market maker with a technically demanding trading-systems environment and international operations. It is a solid signal for engineering roles in quantitative finance, though its software brand and broad name recognition are notably narrower than leading global market-making firms. |
+| Ally Financial | 62 | High | 2026-12-08 | gpt-5.6-terra | No | Ally, Ally Bank, GMAC | Established public digital bank and auto-finance company with meaningful technology, data/AI, and software-engineering internship tracks. It is a solid recognizable financial-services signal, though its engineering brand and internship selectivity are not generally viewed as top-tier tech. |
 | Amca | 62 | Medium | 2026-10-19 | gpt-5.6-terra | No | Advanced Manufacturing Company of America, amca.com, amca.company, amca.co | Well-funded aerospace-and-defense manufacturer with meaningful software work supporting engineering and factory systems, but it is a young company with limited established software-engineering brand recognition. |
 | Anomali | 62 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized cybersecurity vendor with relevant technical work, though below the field's top engineering brands. |
 | Aon | 62 | High | 2026-10-12 | gpt-5.6-terra | No | - | Well-known global professional-services and insurance-brokerage firm; an internship is a solid enterprise-tech signal, though its software engineering brand is not viewed as top-tier relative to dedicated technology companies. |
@@ -3369,7 +3370,6 @@ Showing **3997** of **3997** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
-| Southern Poverty Law Center | 43 | Medium | 2026-12-08 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with technical internships involving data systems and IT, but it has a limited software-engineering brand and is not a broadly selective engineering employer. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
@@ -3504,6 +3504,7 @@ Showing **3997** of **3997** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
+| Southern Poverty Law Center | 42 | High | 2026-12-08 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with meaningful technical/data work, but limited software-engineering brand and selectivity signal relative to dedicated technology employers. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
@@ -3950,6 +3951,7 @@ Showing **3997** of **3997** cached companies (all cached companies).
 | QC Quality of Course Inc. | 27 | Medium | 2026-10-16 | gpt-5.6-terra | No | QC Career School, QC Event School, QC Makeup Academy, QC Design School, QC Pet Studies, QC Wellness Studies, Winghill Writing School | An established niche distance-education business, but public evidence indicates limited software-engineering brand recognition, technical selectivity, or broader engineering-industry signal. |
 | Sunwater Capital | 27 | High | 2026-10-16 | gpt-5.6-terra | No | Sunwater Capital Management LLC | Investments in data/healthcare businesses, but its own public profile is primarily investment management rather than a recognized software-engineering employer, with limited evidence of a substantial engineering internship brand. |
 | Titan Materials Group | 27 | Low | 2026-09-16 | gpt-5.6-terra | No | - | Limited evidence of a broadly recognized software-engineering reputation; the name appears industry-specific rather than a strong technical career signal. |
+| University of Phoenix | 27 | High | 2026-12-08 | gpt-5.6-terra | No | UOPX, The University of Phoenix, Inc., Phoenix Education Partners | A nationally known online higher-education institution with internal IT and application-development roles, but it has little software-engineering employer cachet and long-standing reputational concerns tied to its for-profit education history. |
 | VSC Fire & Security | 27 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialized contractor, but it has little recognized software engineering employer prestige. |
 | Bee Sweet Citrus | 26 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Agribusiness employer with little established visibility or selectivity as a software-engineering destination. |
 | ConnectPrep | 26 | High | 2026-10-16 | gpt-5.6-terra | No | ConnectPrep University | Some internal EdTech/product work, but it is not broadly recognized as a software-engineering employer and has limited technical-brand or selectivity signal for an SWE internship. |
