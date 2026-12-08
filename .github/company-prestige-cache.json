@@ -40888,8 +40888,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 35,
-      "reason": "Recognized national civil-rights nonprofit, but its software engineering brand is limited; the identified internship is centered on development systems and data integrity rather than a prominent engineering product organization.",
+      "prestige_score": 38,
+      "reason": "Recognized civil-rights nonprofit, but its technical internship is oriented toward internal systems and data integrity rather than a strong software-engineering brand, giving it limited SWE recruiting signal.",
       "reviewed_at": "2026-12-08",
       "rubric_version": "prestige-v2"
     },
