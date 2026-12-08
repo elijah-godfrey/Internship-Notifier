@@ -40874,8 +40874,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 42,
-      "reason": "A nationally known civil-rights nonprofit, but its software roles appear to support internal systems, data integrity, and operations rather than a recognized engineering product organization. It offers some positive mission-driven nonprofit signal, but limited software-engineering brand strength and selectivity evidence.",
+      "prestige_score": 38,
+      "reason": "SPLC is a nationally recognized civil-rights nonprofit with technical and data-systems internship work, but it is not a software company and has limited software-engineering brand or selectivity signal compared with established technology employers.",
       "reviewed_at": "2026-12-08",
       "rubric_version": "prestige-v2"
     },
