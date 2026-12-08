@@ -24820,6 +24820,23 @@
       "reviewed_at": "2026-10-16",
       "rubric_version": "prestige-v2"
     },
+    "kentucky farm bureau": {
+      "aliases": [
+        "KFB",
+        "Kentucky Farm Bureau Insurance",
+        "Kentucky Farm Bureau Mutual Insurance Company",
+        "Kentucky Farm Bureau Federation",
+        "kyfb.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Kentucky Farm Bureau",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 48,
+      "reason": "A well-established Kentucky insurance organization with in-house IT and application-programming internship work, but its employer recognition and software-engineering brand are primarily regional rather than broadly prestigious.",
+      "reviewed_at": "2026-12-08",
+      "rubric_version": "prestige-v2"
+    },
     "kepler communications": {
       "aliases": [
         "Kepler"
@@ -40882,14 +40899,14 @@
     "southern poverty law center": {
       "aliases": [
         "SPLC",
-        "splcenter.org"
+        "SPLC Action Fund"
       ],
       "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 46,
-      "reason": "A nationally recognized civil-rights nonprofit with meaningful technology and data work, but not a broadly prestigious or highly selective software-engineering employer; its technical internships are oriented toward internal IT, systems, and data operations rather than a strong engineering brand.",
+      "prestige_score": 31,
+      "reason": "Recognized civil-rights nonprofit, but its software work appears primarily internal IT, systems, and data support rather than a differentiated engineering organization. It provides limited software-engineering brand signal versus established technology employers.",
       "reviewed_at": "2026-12-08",
       "rubric_version": "prestige-v2"
     },
@@ -43818,6 +43835,22 @@
       "reason": "Leading AI research institute with a strong research reputation and highly selective machine-learning engineering signal.",
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
+    },
+    "the american housing": {
+      "aliases": [
+        "American Housing Corp",
+        "AHC",
+        "americanhousing.com",
+        "americanhousing.co"
+      ],
+      "confidence": "medium",
+      "display_name": "The American Housing Corporation",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 35,
+      "reason": "Very early-stage Austin housing-manufacturing startup with a small but real software function building its internal operating platform. The technical scope is interesting, but the company is new and has limited established software-engineering recognition or demonstrated internship selectivity.",
+      "reviewed_at": "2026-12-08",
+      "rubric_version": "prestige-v2"
     },
     "the andersons": {
       "aliases": [],
@@ -47706,6 +47739,21 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "virginia green": {
+      "aliases": [
+        "G. Grattan, LLC",
+        "Virginia Green Lawn Care",
+        "virginiagreen.com"
+      ],
+      "confidence": "high",
+      "display_name": "Virginia Green",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 28,
+      "reason": "A growing regional lawn-care services company with corporate IT and data-analytics work, but little established software-engineering brand, technical selectivity, or broad recognition as a destination for SWE internships.",
+      "reviewed_at": "2026-12-08",
+      "rubric_version": "prestige-v2"
+    },
     "viridien": {
       "aliases": [
         "CGG",
@@ -48968,6 +49016,19 @@
       "reason": "Respected investment bank and asset manager; technical roles carry a solid but finance-specific signal.",
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
+    },
+    "williams international": {
+      "aliases": [
+        "Williams Research Corporation"
+      ],
+      "confidence": "medium",
+      "display_name": "Williams International",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 61,
+      "reason": "Established, specialized jet-engine manufacturer with credible embedded-controls and enterprise software work; a solid aerospace engineering signal, though its software brand and internship selectivity are not broadly prominent.",
+      "reviewed_at": "2026-12-08",
+      "rubric_version": "prestige-v2"
     },
     "williams sonoma": {
       "aliases": [],
