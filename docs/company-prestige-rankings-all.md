@@ -3508,6 +3508,7 @@ Showing **4007** of **4007** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
+| Southern Poverty Law Center | 42 | High | 2026-12-09 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with meaningful digital and IT work, but it is not a technology-led employer and has limited software-engineering brand or selectivity signal. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
@@ -4026,7 +4027,6 @@ Showing **4007** of **4007** cached companies (all cached companies).
 
 | Company | Score | Confidence | Reviewed | Model | Manual | Aliases | Reason |
 | --- | ---: | --- | --- | --- | :---: | --- | --- |
-| Southern Poverty Law Center | 19 | Medium | 2026-12-09 | gpt-5.6-terra | No | SPLC, splcenter.org | Established civil-rights nonprofit, but its internal IT/data work is not a recognized software-engineering career signal; serious current legal allegations further weaken employer reputation. |
 | Cowboy Space | 18 | Low | 2026-09-22 | gpt-5.6-terra | No | - | Little verifiable evidence of an established software-engineering employer brand or selective internship signal under this exact name. |
 | Denver | 18 | Low | 2026-10-16 | gpt-5.6-terra | No | Denver Software Engineering, Spencer Website Design, City and County of Denver, identity unclear | The closest software-company match found was Denver Software Engineering, a small self-owned web/software consulting business; it has limited broader software-engineering brand recognition. |
 | Furcon Environmental Inc. | 16 | High | 2026-10-16 | gpt-5.6-terra | No | Furcon, Furcon General Contracting | Credible regional public-sector contracting activity but no evident software-engineering business, technical product brand, or meaningful software internship career signal. |
