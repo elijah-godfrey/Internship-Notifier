@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **4005** of **4005** cached companies (all cached companies).
+Showing **4007** of **4007** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1251,6 +1251,7 @@ Showing **4005** of **4005** cached companies (all cached companies).
 | Vendelux | 63 | High | 2026-10-16 | gpt-5.6-terra | No | - | Substantial Series B backing and modern product-engineering work make it a solid positive startup signal, but its niche, relatively young brand lacks the broad engineering recognition of top-tier employers. |
 | Western Union | 63 | High | 2026-08-02 | gpt-5.6-terra | No | - | Globally recognized payments company with meaningful technology and platform engineering relevance. |
 | Westinghouse | 63 | High | 2026-10-19 | gpt-5.6-terra | No | Westinghouse Electric Company, Westinghouse Nuclear, westinghousenuclear.com | A globally recognized nuclear-technology and engineering company with meaningful software work in safety-critical digital systems. It is a strong specialized signal for nuclear, industrial, and regulated engineering, though its software brand is less broadly prestigious than leading software-first employers. |
+| Absci | 62 | Medium | 2026-12-09 | gpt-5.6-terra | No | ABSI, absci.com, abscibio.com | Public AI-native drug-discovery company with meaningful generative-AI and computational-biology work, giving a solid niche technical signal; its software-engineering brand and selectivity are not broadly established at top-tier tech-company level. |
 | Ada | 62 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Known conversational-AI software company with a relevant technical product, but a more limited and less proven prestige signal than major AI firms. |
 | Albedo | 62 | Medium | 2026-09-03 | gpt-5.6-terra | No | Albedo Space | Visible space-tech startup with technically demanding satellite and data products, offering a solid specialized engineering signal. |
 | Aledade | 62 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized healthcare technology company with meaningful data and software work, but limited elite engineering-brand visibility. |
@@ -3373,7 +3374,6 @@ Showing **4005** of **4005** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
-| Southern Poverty Law Center | 43 | High | 2026-12-08 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit with technical and data-oriented internship work, but it is not a software-focused employer and has a limited software-engineering brand or technical-selectivity signal. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
@@ -3508,6 +3508,7 @@ Showing **4005** of **4005** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
+| Southern Poverty Law Center | 42 | Medium | 2026-12-09 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights and public-interest legal nonprofit, but its primary reputation is advocacy and litigation rather than software engineering. Technical internships can offer relevant internal-systems experience, yet the organization has limited standalone engineering-brand signal or demonstrated SWE selectivity. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
@@ -4003,6 +4004,7 @@ Showing **4005** of **4005** cached companies (all cached companies).
 | PPA Engineering Technologies Inc. | 24 | High | 2026-10-16 | gpt-5.6-terra | No | POW Engineering Group, Pow Peterman Consulting Engineers, Pow Technologies, POW Engineering Group / Pow Peterman | Credible multidisciplinary building and industrial engineering work, but public evidence indicates a regional, non-software-focused consultancy rather than an established software-engineering employer or internship signal. |
 | Prospect Equities | 24 | Medium | 2026-08-03 | gpt-5.6-terra | No | - | A real-estate-focused firm with little apparent software-engineering employer reputation. |
 | SPAICE Technology | 24 | Low | 2026-09-14 | gpt-5.6-terra | No | - | Limited verifiable recognition as a software-engineering employer; its technical career signal is unclear. |
+| Viking Forest Products | 24 | High | 2026-12-09 | gpt-5.6-terra | No | Viking Forest, vikingforest.com, Forest City Trading Group | Established wholesale lumber and building-materials distributor, but its public profile centers on commodity trading, logistics, and operations rather than software engineering; it has little evident software-engineering brand or technical internship signal. |
 | Sono Bello | 23 | High | 2026-08-02 | gpt-5.6-terra | No | Sono Bello Centers | Consumer healthcare provider with little meaningful software engineering employer recognition. |
 | Water for Good | 23 | Low | 2026-11-28 | gpt-5.6-terra | No | Lifewater International, Lifewater | International water-and-sanitation nonprofit formed from Water for Good and Lifewater. It has a meaningful mission and some operational technology use, but limited public evidence of a recognized software-engineering organization, selective engineering internship pipeline, or broadly transferable technical-employer signal. |
 | American Rare Earths Limited | 22 | High | 2026-10-16 | gpt-5.6-terra | No | ARR | A niche critical-minerals profile, but public materials position it as a small mining/project-development company rather than a recognized software engineering employer, with little visible software internship or engineering-brand signal. |

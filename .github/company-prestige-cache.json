@@ -416,6 +416,21 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "absci": {
+      "aliases": [
+        "ABSI",
+        "absci.com",
+        "abscibio.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Absci",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 62,
+      "reason": "Public AI-native drug-discovery company with meaningful generative-AI and computational-biology work, giving a solid niche technical signal; its software-engineering brand and selectivity are not broadly established at top-tier tech-company level.",
+      "reviewed_at": "2026-12-09",
+      "rubric_version": "prestige-v2"
+    },
     "abundant": {
       "aliases": [],
       "confidence": "medium",
@@ -40901,13 +40916,13 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 43,
-      "reason": "A nationally recognized civil-rights nonprofit with technical and data-oriented internship work, but it is not a software-focused employer and has a limited software-engineering brand or technical-selectivity signal.",
-      "reviewed_at": "2026-12-08",
+      "prestige_score": 42,
+      "reason": "Nationally recognized civil-rights and public-interest legal nonprofit, but its primary reputation is advocacy and litigation rather than software engineering. Technical internships can offer relevant internal-systems experience, yet the organization has limited standalone engineering-brand signal or demonstrated SWE selectivity.",
+      "reviewed_at": "2026-12-09",
       "rubric_version": "prestige-v2"
     },
     "southern star central gas pipeline": {
@@ -47724,6 +47739,21 @@
       "prestige_score": 58,
       "reason": "Long-standing independent digital product agency with credible engineering, design, and client work; a positive specialized signal, but not a broadly elite software-employer brand.",
       "reviewed_at": "2026-10-19",
+      "rubric_version": "prestige-v2"
+    },
+    "viking forest products": {
+      "aliases": [
+        "Viking Forest",
+        "vikingforest.com",
+        "Forest City Trading Group"
+      ],
+      "confidence": "high",
+      "display_name": "Viking Forest Products",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 24,
+      "reason": "Established wholesale lumber and building-materials distributor, but its public profile centers on commodity trading, logistics, and operations rather than software engineering; it has little evident software-engineering brand or technical internship signal.",
+      "reviewed_at": "2026-12-09",
       "rubric_version": "prestige-v2"
     },
     "viking global": {
