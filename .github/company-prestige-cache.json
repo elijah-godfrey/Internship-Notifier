@@ -40913,15 +40913,14 @@
     },
     "southern poverty law center": {
       "aliases": [
-        "SPLC",
-        "splcenter.org"
+        "SPLC"
       ],
-      "confidence": "high",
+      "confidence": "low",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 32,
-      "reason": "A nationally recognized civil-rights nonprofit, but its technical roles support internal systems and mission operations rather than a broadly recognized software-engineering brand. It offers limited software-specific career signal compared with established technology employers.",
+      "prestige_score": 43,
+      "reason": "Likely the Southern Poverty Law Center: a well-known public-interest nonprofit with technical systems roles, but it is not broadly recognized as a software-engineering employer or a highly selective engineering brand.",
       "reviewed_at": "2026-12-09",
       "rubric_version": "prestige-v2"
     },
