@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **4014** of **4014** cached companies (all cached companies).
+Showing **4015** of **4015** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -2672,6 +2672,7 @@ Showing **4014** of **4014** cached companies (all cached companies).
 | Cambridge Investment Research | 48 | Medium | 2026-09-18 | gpt-5.6-terra | No | - | Established financial-services firm, but it has limited broad recognition or standout selectivity as a software-engineering employer. |
 | Cheiron | 48 | Medium | 2026-09-02 | gpt-5.6-terra | No | - | Established actuarial consulting firm with credible quantitative/technical work, but a limited software-engineering brand and mainly niche industry recognition. |
 | Choice Hotels | 48 | Medium | 2026-08-02 | gpt-5.6-terra | No | Choice Hotels International | Established hospitality company with ordinary software-engineering market recognition. |
+| ClearEdge | 48 | Medium | 2026-12-10 | gpt-5.6-terra | No | ClearEdge IT Solutions, clearedgeit.com | A small, Maryland-based government and intelligence-community technology contractor with meaningful software, cloud, data, and AI work. It provides a credible but primarily regional and clearance-dependent engineering signal rather than broad software-industry prestige. |
 | CLEAResult | 48 | Medium | 2026-07-31 | gpt-5.6-terra | No | - | Established energy-efficiency and sustainability services firm, but its software engineering brand and internship selectivity have limited broad recognition outside its industry. |
 | Cleveland-Cliffs | 48 | Medium | 2026-10-19 | gpt-5.6-terra | No | Cliffs, CLF, Cleveland-Cliffs Iron Company, Cliffs Natural Resources | A major, longstanding North American steel producer with meaningful industrial technology and IT work, but its employer brand is centered on steelmaking rather than software engineering. An internship is a credible regional/industrial signal, though it lacks the broad technical prestige and selectivity associated with leading software employers. |
 | CliftonLarsonAllen | 48 | High | 2026-08-02 | gpt-5.6-terra | No | CLA | Well-regarded professional-services firm, but not known as a major software-engineering employer. |
@@ -3381,6 +3382,7 @@ Showing **4014** of **4014** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
+| Southern Poverty Law Center | 43 | Medium | 2026-12-10 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit with some technology and data-focused internships, but it is not a software-product or engineering-led employer. Its name carries mission-specific public-interest recognition rather than a strong general software-engineering prestige signal. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
@@ -3835,7 +3837,6 @@ Showing **4014** of **4014** cached companies (all cached companies).
 | Philer Inc. | 32 | Medium | 2026-10-16 | gpt-5.6-terra | No | Philer AI | A real software product and regulatory-program participation, but public evidence indicates a small, early-stage, niche company rather than a broadly recognized or highly selective software-engineering employer. |
 | RLB LLP | 32 | Medium | 2026-09-11 | gpt-5.6-terra | No | - | Primarily a professional-services firm; limited evidence of a notable software-engineering employer brand. |
 | Somerce | 32 | High | 2026-10-16 | gpt-5.6-terra | No | - | A proprietary LiveHost platform and hires in data and engineering, but it is a young, marketing-services-focused firm with limited broad recognition or established software-engineering brand. |
-| Southern Poverty Law Center | 32 | Medium | 2026-12-10 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognizable civil-rights nonprofit with technical/data internship roles, but it has little software-engineering brand or demonstrated SWE selectivity; ongoing high-profile legal controversy further weakens its general career signal. |
 | Statsyuk Analytics Inc. | 32 | Medium | 2026-10-16 | gpt-5.6-terra | No | Statsyuk, Statsyuk Analytique Inc. | Computer-vision product offers technically relevant work, but the company is newly established, very small, and has limited broad recognition or demonstrated selectivity as a software-engineering employer. |
 | TransForm Automotive Canada Ltd | 32 | High | 2026-10-16 | gpt-5.6-terra | No | Amsted Automotive, Means Industries, TransForm Automotive | A credible Tier-1 automotive powertrain and precision metal-forming manufacturer with global engineering operations, but public evidence centers on manufacturing and mechanical/propulsion engineering rather than a recognized software-engineering organization or selective software internship brand. |
 | Trilogy Health Services | 32 | High | 2026-11-10 | gpt-5.6-terra | No | Trilogy Health, trilogyhs.com | Established Midwest senior-care operator, but it is not known as a software company and has limited software-engineering brand or technical-selectivity signal. |
