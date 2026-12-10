@@ -40998,12 +40998,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 28,
-      "reason": "Nationally recognized civil-rights nonprofit, but its software roles center on internal data and IT operations rather than a strong software-engineering brand. The ongoing high-profile federal fraud case also creates a material reputational risk.",
+      "prestige_score": 32,
+      "reason": "Recognized U.S. civil-rights nonprofit, but not a software-focused employer; its technical internship signal is primarily mission-specific systems and data work rather than a broadly selective engineering brand.",
       "reviewed_at": "2026-12-10",
       "rubric_version": "prestige-v2"
     },
@@ -47783,6 +47783,20 @@
       "prestige_score": 64,
       "reason": "Well-funded robotics software startup founded by MongoDB co-founder Eliot Horowitz, with a technically credible platform spanning distributed systems, cloud infrastructure, and robotics. It is a solid specialist engineering signal, though its brand recognition and demonstrated selectivity remain below top-tier software employers.",
       "reviewed_at": "2026-10-19",
+      "rubric_version": "prestige-v2"
+    },
+    "viasat": {
+      "aliases": [
+        "VSAT",
+        "Inmarsat"
+      ],
+      "confidence": "high",
+      "display_name": "Viasat",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 67,
+      "reason": "Established global satellite-communications company with substantial engineering work across networking, space systems, embedded software, and security. It is a solid, respected technical signal, especially for aerospace and communications, though its software brand and broad SWE selectivity are below top-tier technology employers.",
+      "reviewed_at": "2026-12-10",
       "rubric_version": "prestige-v2"
     },
     "viatris": {
