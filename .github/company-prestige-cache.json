@@ -5457,6 +5457,19 @@
       "reviewed_at": "2026-09-11",
       "rubric_version": "prestige-v1"
     },
+    "bayesian health": {
+      "aliases": [
+        "bayesianhealth.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Bayesian Health",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 56,
+      "reason": "A credible, research-driven clinical-AI/healthtech startup with FDA-cleared software and notable investor backing, but it remains a small, specialized employer without broad software-engineering brand recognition or demonstrated top-tier internship selectivity.",
+      "reviewed_at": "2026-12-10",
+      "rubric_version": "prestige-v2"
+    },
     "bc pensions": {
       "aliases": [
         "BC Pension Corporation"
@@ -7697,6 +7710,22 @@
       "reason": "Established network technology company with a credible engineering reputation in broadband and cloud platforms.",
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
+    },
+    "callaway golf": {
+      "aliases": [
+        "Topgolf Callaway Brands Corp.",
+        "NYSE: CALY",
+        "Callaway",
+        "callawaygolf.com"
+      ],
+      "confidence": "high",
+      "display_name": "Callaway Golf",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 47,
+      "reason": "Well-recognized golf-equipment company with substantial product engineering and technology activity, but its employer reputation is centered on sporting goods rather than software engineering; a software internship is a positive but industry-specific signal.",
+      "reviewed_at": "2026-12-10",
+      "rubric_version": "prestige-v2"
     },
     "calpion plutus health": {
       "aliases": [
@@ -14761,6 +14790,19 @@
       "reviewed_at": "2026-10-16",
       "rubric_version": "prestige-v2",
       "website": "https://emergingtech.co"
+    },
+    "emerson collective": {
+      "aliases": [
+        "EC"
+      ],
+      "confidence": "medium",
+      "display_name": "Emerson Collective",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 53,
+      "reason": "A well-known Laurene Powell Jobs\u2013founded philanthropy and impact-investing organization with technology roles, but it is not a software-first employer and has limited broad software-engineering brand recognition.",
+      "reviewed_at": "2026-12-10",
+      "rubric_version": "prestige-v2"
     },
     "emerson electric": {
       "aliases": [
@@ -36434,6 +36476,19 @@
       "reviewed_at": "2026-11-06",
       "rubric_version": "prestige-v2"
     },
+    "redapt": {
+      "aliases": [
+        "Attunix"
+      ],
+      "confidence": "medium",
+      "display_name": "Redapt",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 47,
+      "reason": "Established private IT solutions and cloud-infrastructure consultancy with real engineering work, but limited broad recognition or selectivity as a software-engineering employer relative to leading product companies.",
+      "reviewed_at": "2026-12-10",
+      "rubric_version": "prestige-v2"
+    },
     "redgate": {
       "aliases": [
         "Redgate Software",
@@ -40940,16 +40995,15 @@
     },
     "southern poverty law center": {
       "aliases": [
-        "SPLC",
-        "splcenter.org"
+        "SPLC"
       ],
       "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 31,
-      "reason": "A nationally recognized civil-rights nonprofit, but not a software company; technical internships appear focused on internal systems, data integrity, and IT rather than a strong software-engineering product or talent brand.",
-      "reviewed_at": "2026-12-09",
+      "prestige_score": 28,
+      "reason": "Recognized civil-rights nonprofit, but not an established software-engineering employer; technical internships appear data/IT oriented, and ongoing federal fraud and money-laundering charges materially weaken its career signal.",
+      "reviewed_at": "2026-12-10",
       "rubric_version": "prestige-v2"
     },
     "southern star central gas pipeline": {
