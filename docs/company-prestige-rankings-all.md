@@ -3672,7 +3672,6 @@ Showing **4014** of **4014** cached companies (all cached companies).
 | Ruekert & Mielke | 38 | Medium | 2026-09-03 | gpt-5.6-terra | No | R/M | Established regional engineering consultancy, though its reputation is primarily in civil and municipal engineering rather than software. |
 | SanMar | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established apparel and promotional-products distributor with limited software-engineering brand recognition. |
 | SFMOMA | 38 | High | 2026-08-02 | gpt-5.6-terra | No | San Francisco Museum of Modern Art | Well-regarded cultural institution, but it has limited relevance or recognition as a software-engineering employer. |
-| Southern Poverty Law Center | 38 | Medium | 2026-12-10 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit with established technical and IT internship roles, but it has limited software-engineering brand strength and is not generally a selective technology employer. |
 | Spot Freight | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Logistics-focused company with limited software-engineering brand recognition and a narrower industry signal. |
 | Standard Aero | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | StandardAero | Established aerospace maintenance company, though software engineering is not central to its employer reputation. |
 | T1D Exchange | 38 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected diabetes research nonprofit, but it has limited standalone software-engineering prestige. |
@@ -3987,6 +3986,7 @@ Showing **4014** of **4014** cached companies (all cached companies).
 | PHI Air Medical | 25 | Medium | 2026-08-02 | gpt-5.6-terra | No | PHI Air Medical Group | Established air-medical operator, but it has limited software-engineering brand recognition or technical hiring signal. |
 | Rhoda AI | 25 | Low | 2026-09-23 | gpt-5.6-terra | No | - | Limited verifiable public signal as a recognized or selective software-engineering employer; likely a small or early-stage AI brand. |
 | Shinwoo TNS Co Ltd | 25 | Low | 2026-09-11 | gpt-5.6-terra | No | - | Limited identifiable evidence of a recognized software-engineering employer brand. |
+| Southern Poverty Law Center | 25 | Medium | 2026-12-10 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with IT and data-related internships, but it has little dedicated software-engineering brand or evidence of selective SWE recruiting. Its current, highly publicized legal controversy also weakens its career signal. |
 | Tenet3 | 25 | Low | 2026-10-10 | gpt-5.6-terra | No | - | Limited verifiable recognition as a software-engineering employer; its technical brand and internship selectivity are not broadly established. |
 | Treehouse Strategy and Communications | 25 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Strategy and communications focus provides little clear software-engineering employer signal. |
 | Truland Equipment | 25 | Medium | 2026-07-18 | gpt-5.6-terra | No | - | Primarily an equipment dealership business with limited relevant software-engineering prestige. |
