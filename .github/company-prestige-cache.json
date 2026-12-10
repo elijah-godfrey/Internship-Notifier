@@ -41003,7 +41003,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 43,
-      "reason": "Nationally recognized civil-rights nonprofit with established IT and data-oriented internships, but its primary reputation is advocacy and litigation rather than software engineering; technical roles offer a modest, industry-specific engineering signal.",
+      "reason": "Recognized national civil-rights nonprofit, but its engineering work is primarily internal IT, data, and digital-support functions rather than a prominent software-engineering brand. It is a credible mission-driven internship signal, with limited relevance as a selective technical employer.",
       "reviewed_at": "2026-12-10",
       "rubric_version": "prestige-v2"
     },
