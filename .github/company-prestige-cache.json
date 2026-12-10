@@ -40998,12 +40998,12 @@
         "SPLC",
         "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 31,
-      "reason": "Recognized civil-rights nonprofit, but its technical roles appear centered on internal systems and data operations rather than a prominent software-engineering organization; it offers limited engineering-selectivity signal.",
+      "prestige_score": 36,
+      "reason": "Recognized U.S. civil-rights nonprofit with public-interest technology work, but its engineering organization is primarily an internal support function rather than a broadly recognized software employer. An internship can signal mission-driven systems and data experience, though it carries limited general SWE-selectivity or technical-brand value.",
       "reviewed_at": "2026-12-10",
       "rubric_version": "prestige-v2"
     },
