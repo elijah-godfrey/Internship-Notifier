@@ -41002,8 +41002,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 38,
-      "reason": "Nationally recognized civil-rights nonprofit, but its public reputation is in advocacy and litigation rather than software engineering. An internship can signal meaningful internal systems or data work, but has limited technical-brand and selectivity signal.",
+      "prestige_score": 34,
+      "reason": "Recognized U.S. civil-rights and public-interest nonprofit, but its reputation is centered on legal advocacy and research rather than software engineering. A technical internship offers mission-driven IT/data experience, with limited broad SWE-brand or selectivity signal.",
       "reviewed_at": "2026-12-10",
       "rubric_version": "prestige-v2"
     },
