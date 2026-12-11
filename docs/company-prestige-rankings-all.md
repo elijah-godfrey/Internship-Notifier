@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **4024** of **4024** cached companies (all cached companies).
+Showing **4025** of **4025** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1062,6 +1062,7 @@ Showing **4024** of **4024** cached companies (all cached companies).
 | ACI Worldwide | 64 | High | 2026-07-18 | gpt-5.6-terra | No | ACI | Established payments-software company with credible transaction-platform engineering work and a solid fintech signal. |
 | Advanced Energy | 64 | Medium | 2026-07-18 | gpt-5.6-terra | No | Advanced Energy Industries, AEI | Established power-conversion and semiconductor-equipment company with credible engineering work, though not a widely recognized software employer. |
 | AJ Bell | 64 | High | 2026-11-23 | gpt-5.6-terra | No | AJ Bell Investcentre, AJB | Established UK-listed investment-platform company with a meaningful in-house engineering organization and technically consequential fintech products. It is a solid, credible software internship signal, though its engineering brand and selectivity are not broadly viewed as top-tier globally. |
+| Allianz | 64 | High | 2026-12-11 | gpt-5.6-terra | No | Allianz SE, Allianz Group, Allianz Technology | Globally recognized insurer and asset manager with a substantial internal technology organization spanning software, cloud, cybersecurity, data, and AI. It is a solid enterprise-software internship signal, though its engineering brand and internship selectivity are not generally viewed as top-tier technology-industry level. |
 | Axiomatic AI | 64 | Medium | 2026-07-18 | gpt-5.6-terra | No | - | Prominent early-stage AI-for-science company with a strong technical profile, though its employer reputation is still developing. |
 | Bandwidth | 64 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established communications-platform company with relevant cloud and telecom engineering work and solid specialized recognition. |
 | Baselayer | 64 | Medium | 2026-10-16 | gpt-5.6-terra | No | Osiris Ratings, Inc. | Recent $35M Series A, credible fintech customers, and technically substantive identity/risk API work create a solid early-stage fintech signal, but it remains a young company without broad top-tier software-engineering brand recognition. |
@@ -3525,7 +3526,6 @@ Showing **4024** of **4024** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
-| Southern Poverty Law Center | 42 | High | 2026-12-11 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with some technical and data-systems internship work, but it is not broadly known as a software engineering employer and carries limited SWE-specific signaling. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
@@ -3760,6 +3760,7 @@ Showing **4024** of **4024** cached companies (all cached companies).
 | Rogers Behavioral Health | 35 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized behavioral-health provider, but it has little established software-engineering employer reputation. |
 | ScentAir | 35 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Niche scent-marketing and technology company with limited visibility or selectivity as a software-engineering employer. |
 | Solinst Canada Ltd | 35 | Medium | 2026-09-11 | gpt-5.6-terra | No | Solinst | Established scientific-instrumentation employer, but it carries limited software-engineering brand recognition. |
+| Southern Poverty Law Center | 35 | High | 2026-12-11 | gpt-5.6-terra | No | SPLC, splcenter.org | A nationally recognized civil-rights nonprofit with some systems and data-oriented technical roles, but it is not a software-focused employer and carries limited software-engineering brand or selectivity signal. |
 | Strathcona County | 35 | High | 2026-08-02 | gpt-5.6-terra | No | - | Municipal government employer with limited software-engineering brand and primarily regional recognition. |
 | The American Housing Corporation | 35 | Medium | 2026-12-08 | gpt-5.6-terra | No | American Housing Corp, AHC, americanhousing.com, americanhousing.co | Very early-stage Austin housing-manufacturing startup with a small but real software function building its internal operating platform. The technical scope is interesting, but the company is new and has limited established software-engineering recognition or demonstrated internship selectivity. |
 | The Health Management Academy | 35 | Medium | 2026-08-02 | gpt-5.6-terra | No | THMA | Healthcare leadership and advisory organization with limited known software-engineering employer signal. |

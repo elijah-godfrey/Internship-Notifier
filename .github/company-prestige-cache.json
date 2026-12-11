@@ -1792,6 +1792,21 @@
       "reviewed_at": "2026-09-11",
       "rubric_version": "prestige-v1"
     },
+    "allianz": {
+      "aliases": [
+        "Allianz SE",
+        "Allianz Group",
+        "Allianz Technology"
+      ],
+      "confidence": "high",
+      "display_name": "Allianz",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 64,
+      "reason": "Globally recognized insurer and asset manager with a substantial internal technology organization spanning software, cloud, cybersecurity, data, and AI. It is a solid enterprise-software internship signal, though its engineering brand and internship selectivity are not generally viewed as top-tier technology-industry level.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
+    },
     "allied solutions": {
       "aliases": [],
       "confidence": "medium",
@@ -41134,8 +41149,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 42,
-      "reason": "Recognized U.S. civil-rights nonprofit with some technical and data-systems internship work, but it is not broadly known as a software engineering employer and carries limited SWE-specific signaling.",
+      "prestige_score": 35,
+      "reason": "A nationally recognized civil-rights nonprofit with some systems and data-oriented technical roles, but it is not a software-focused employer and carries limited software-engineering brand or selectivity signal.",
       "reviewed_at": "2026-12-11",
       "rubric_version": "prestige-v2"
     },
