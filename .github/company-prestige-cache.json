@@ -41121,7 +41121,7 @@
       "manual_override": false,
       "model": "gpt-5.6-terra",
       "prestige_score": 35,
-      "reason": "Recognized national civil-rights nonprofit, but its brand is legal advocacy and public-interest work rather than software engineering. Technical internships appear oriented toward internal systems, data integrity, and IT support, providing limited SWE-specific career signal.",
+      "reason": "Recognized U.S. civil-rights nonprofit, but its technical internships center on internal systems, data integrity, and IT rather than a broadly recognized software-engineering organization or selective SWE pipeline.",
       "reviewed_at": "2026-12-11",
       "rubric_version": "prestige-v2"
     },
