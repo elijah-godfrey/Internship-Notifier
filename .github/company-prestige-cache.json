@@ -6686,6 +6686,20 @@
       "reviewed_at": "2026-11-13",
       "rubric_version": "prestige-v2"
     },
+    "bnsf railway": {
+      "aliases": [
+        "BNSF",
+        "Burlington Northern Santa Fe"
+      ],
+      "confidence": "high",
+      "display_name": "BNSF Railway",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 58,
+      "reason": "A major, well-established freight-rail operator with a substantial in-house technology organization and real software/platform work, but its engineering brand and internship signal are mainly industry-specific rather than broadly elite in software.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
+    },
     "bny": {
       "aliases": [
         "BNY Mellon",
@@ -41113,14 +41127,15 @@
     },
     "southern poverty law center": {
       "aliases": [
-        "SPLC"
+        "SPLC",
+        "splcenter.org"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 35,
-      "reason": "Established and nationally recognized civil-rights nonprofit, but its technical roles support an advocacy organization rather than a recognized software engineering brand; limited SWE-specific selectivity signal.",
+      "prestige_score": 32,
+      "reason": "Recognized U.S. civil-rights and legal-advocacy nonprofit, but its technical roles are internal IT/data functions rather than a notable software-engineering brand; therefore it offers limited software-engineering career signal.",
       "reviewed_at": "2026-12-11",
       "rubric_version": "prestige-v2"
     },
