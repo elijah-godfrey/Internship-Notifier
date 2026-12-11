@@ -41120,8 +41120,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 35,
-      "reason": "Well-known U.S. civil-rights nonprofit with established organizational recognition, but its technical work is primarily internal systems and data support rather than a broadly recognized software-engineering brand. It provides some relevant technical experience, though it is not typically a strong software-industry prestige signal.",
+      "prestige_score": 42,
+      "reason": "Prominent U.S. civil-rights nonprofit with data and digital operations, but it is not a technology employer and offers limited software-engineering brand signal or demonstrated technical selectivity versus dedicated engineering organizations.",
       "reviewed_at": "2026-12-11",
       "rubric_version": "prestige-v2"
     },
