@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **4027** of **4027** cached companies (all cached companies).
+Showing **4028** of **4028** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1089,6 +1089,7 @@ Showing **4027** of **4027** cached companies (all cached companies).
 | Fable Security Inc | 64 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | $31M launch financing led by Greylock and Redpoint is a meaningful positive signal, but it is a very young company with an emerging—not yet broadly established—software-engineering brand. |
 | FAST Enterprises | 64 | Medium | 2026-08-14 | gpt-5.6-terra | No | - | Well-regarded niche provider of government software, offering a solid technical signal but limited broad consumer-tech recognition. |
 | Freddie Mac | 64 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized financial institution with substantial technology operations and a solid engineering signal. |
+| Genius Sports | 64 | Medium | 2026-12-11 | gpt-5.6-terra | No | GENI, geniussports.com, Galileo NewCo Limited | A publicly traded sports-data and technology company with meaningful engineering work in real-time data, betting, media, and sports analytics. It is a solid, specialized signal, but its software-engineering brand and selectivity are less broadly recognized than top-tier technology employers. |
 | GIRO | 64 | Medium | 2026-11-18 | gpt-5.6-terra | No | Le Groupe en informatique et recherche opérationnelle, giro.ca, HASTUS, GeoRoute | Established, globally deployed enterprise software company with a credible specialization in operations-research and optimization systems for transit and postal operations. It offers meaningful technical work, particularly in algorithms and large-scale business software, but has limited broad recognition outside its niche. |
 | Gitar, Inc. | 64 | High | 2026-10-16 | gpt-5.6-terra | No | Gitar AI | Developer-tools focus, funding, and acquisition provide a solid technical signal, but its very short independent history and limited standalone name recognition keep it below top-tier internship prestige. |
 | Gorgias | 64 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Well-known e-commerce customer-support SaaS company with a credible startup engineering signal. |
@@ -3528,6 +3529,7 @@ Showing **4027** of **4027** cached companies (all cached companies).
 | Skechers | 42 | High | 2026-08-02 | gpt-5.6-terra | No | - | Major consumer brand, but not broadly regarded as a selective or especially prominent software-engineering employer. |
 | SKYGRiD Construction Inc | 42 | Medium | 2026-09-11 | gpt-5.6-terra | No | SKYGRiD | A recognized construction-sector employer, but its brand is not a major software-engineering career signal. |
 | Solenis | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established specialty-chemicals company, but it offers limited broad software engineering brand recognition. |
+| Southern Poverty Law Center | 42 | High | 2026-12-11 | gpt-5.6-terra | No | SPLC, Southern Poverty Law Center (SPLC), splcenter.org | A nationally recognized civil-rights nonprofit, but its internship is oriented toward development systems and data integrity rather than a well-known software engineering organization. It offers a modest, mission-driven technical signal rather than a broadly strong engineering-brand signal. |
 | Specialisterne | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Recognized specialized employment and consulting organization, but limited general software-engineering brand strength. |
 | State Employees' Credit Union (SECU) | 42 | Medium | 2026-08-02 | gpt-5.6-terra | No | SECU | Large regional credit-union employer with technology roles, but limited national software-engineering prestige. |
 | Strattec | 42 | Medium | 2026-09-03 | gpt-5.6-terra | No | STRATTEC Security Corporation | Established automotive security-components manufacturer with some embedded-technology relevance, but limited software brand strength. |
@@ -3848,7 +3850,6 @@ Showing **4027** of **4027** cached companies (all cached companies).
 | Philer Inc. | 32 | Medium | 2026-10-16 | gpt-5.6-terra | No | Philer AI | A real software product and regulatory-program participation, but public evidence indicates a small, early-stage, niche company rather than a broadly recognized or highly selective software-engineering employer. |
 | RLB LLP | 32 | Medium | 2026-09-11 | gpt-5.6-terra | No | - | Primarily a professional-services firm; limited evidence of a notable software-engineering employer brand. |
 | Somerce | 32 | High | 2026-10-16 | gpt-5.6-terra | No | - | A proprietary LiveHost platform and hires in data and engineering, but it is a young, marketing-services-focused firm with limited broad recognition or established software-engineering brand. |
-| Southern Poverty Law Center | 32 | Medium | 2026-12-11 | gpt-5.6-terra | No | SPLC, splcenter.org | Nationally recognized civil-rights nonprofit, but its technical work is principally internal IT, data, and digital operations rather than a widely recognized software engineering organization or selective engineering pipeline. Current legal and reputational controversy further weakens its career signal. |
 | Statsyuk Analytics Inc. | 32 | Medium | 2026-10-16 | gpt-5.6-terra | No | Statsyuk, Statsyuk Analytique Inc. | Computer-vision product offers technically relevant work, but the company is newly established, very small, and has limited broad recognition or demonstrated selectivity as a software-engineering employer. |
 | TransForm Automotive Canada Ltd | 32 | High | 2026-10-16 | gpt-5.6-terra | No | Amsted Automotive, Means Industries, TransForm Automotive | A credible Tier-1 automotive powertrain and precision metal-forming manufacturer with global engineering operations, but public evidence centers on manufacturing and mechanical/propulsion engineering rather than a recognized software-engineering organization or selective software internship brand. |
 | Trilogy Health Services | 32 | High | 2026-11-10 | gpt-5.6-terra | No | Trilogy Health, trilogyhs.com | Established Midwest senior-care operator, but it is not known as a software company and has limited software-engineering brand or technical-selectivity signal. |

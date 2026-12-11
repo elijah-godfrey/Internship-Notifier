@@ -19096,6 +19096,21 @@
       "reviewed_at": "2026-10-16",
       "rubric_version": "prestige-v2"
     },
+    "genius sports": {
+      "aliases": [
+        "GENI",
+        "geniussports.com",
+        "Galileo NewCo Limited"
+      ],
+      "confidence": "medium",
+      "display_name": "Genius Sports",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 64,
+      "reason": "A publicly traded sports-data and technology company with meaningful engineering work in real-time data, betting, media, and sports analytics. It is a solid, specialized signal, but its software-engineering brand and selectivity are less broadly recognized than top-tier technology employers.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
+    },
     "genmab": {
       "aliases": [
         "Genmab A/S"
@@ -41170,14 +41185,15 @@
     "southern poverty law center": {
       "aliases": [
         "SPLC",
+        "Southern Poverty Law Center (SPLC)",
         "splcenter.org"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 32,
-      "reason": "Nationally recognized civil-rights nonprofit, but its technical work is principally internal IT, data, and digital operations rather than a widely recognized software engineering organization or selective engineering pipeline. Current legal and reputational controversy further weakens its career signal.",
+      "prestige_score": 42,
+      "reason": "A nationally recognized civil-rights nonprofit, but its internship is oriented toward development systems and data integrity rather than a well-known software engineering organization. It offers a modest, mission-driven technical signal rather than a broadly strong engineering-brand signal.",
       "reviewed_at": "2026-12-11",
       "rubric_version": "prestige-v2"
     },
