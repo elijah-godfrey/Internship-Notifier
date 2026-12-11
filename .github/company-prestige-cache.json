@@ -41120,8 +41120,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 34,
-      "reason": "Nationally recognized civil-rights nonprofit with some internal technical and data-systems work, but it is not a software-focused employer and offers limited software-engineering career signal or selectivity relative to established tech organizations.",
+      "prestige_score": 38,
+      "reason": "A nationally recognized civil-rights nonprofit with relevant systems and data work, but it is not a technology-focused employer and has limited software-engineering brand strength or demonstrated SWE selectivity.",
       "reviewed_at": "2026-12-11",
       "rubric_version": "prestige-v2"
     },
