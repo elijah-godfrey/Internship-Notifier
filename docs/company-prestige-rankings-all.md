@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **4021** of **4021** cached companies (all cached companies).
+Showing **4022** of **4022** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1607,6 +1607,7 @@ Showing **4021** of **4021** cached companies (all cached companies).
 | FINRA | 58 | High | 2026-08-02 | gpt-5.6-terra | No | Financial Industry Regulatory Authority | A highly recognized financial-regulatory organization with credible technology work, though not a top software employer brand. |
 | First Resonance | 58 | Medium | 2026-11-23 | gpt-5.6-terra | No | ION Factory OS, ION, firstresonance.io | Specialized, venture-backed manufacturing-software startup with credible hard-tech roots, a modern Factory OS product, and meaningful industry traction. It is a positive signal for industrial software, but remains a small, niche employer without broad software-engineering prestige or a clearly established high-selectivity brand. |
 | Forerunner | 58 | Medium | 2026-08-02 | gpt-5.6-terra | No | Forerunner Ventures | Well-known consumer-focused venture firm, but software-engineering roles are not its primary employer identity. |
+| FormFactor | 58 | Medium | 2026-12-11 | gpt-5.6-terra | No | FORM, formfactor.com, Cascade Microtech | Established public semiconductor test-and-measurement specialist with credible engineering depth in probe, measurement, and automation systems. It is well regarded within its niche, but has a comparatively limited general software-engineering brand and internship signal. |
 | Fortive | 58 | High | 2026-08-02 | gpt-5.6-terra | No | - | Respected industrial technology parent company with meaningful software-adjacent businesses, but a moderate rather than elite software-engineering signal. |
 | Frazer-Nash Consultancy | 58 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Respected specialist engineering consultancy, with software relevance but more domain-specific than broadly recognized. |
 | Fred Hutchinson Cancer Center | 58 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Highly respected research institution; technical work can be strong, but it is not chiefly a software employer. |
@@ -3388,7 +3389,7 @@ Showing **4021** of **4021** cached companies (all cached companies).
 | Schreiber Foods | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established food manufacturer, but its software-engineering brand is primarily industry-specific and not widely prestigious. |
 | SCS Engineers | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established environmental consulting firm, but it has limited software-engineering brand recognition. |
 | Sonoco | 43 | High | 2026-08-02 | gpt-5.6-terra | No | - | Large packaging manufacturer, but its software engineering organization is not a notable technical career signal. |
-| Southern Poverty Law Center | 43 | High | 2026-12-11 | gpt-5.6-terra | No | SPLC, splcenter.org | Well-known public-interest civil-rights nonprofit with recognizable mission-driven work, but limited software-engineering brand and technical selectivity; its technical internships are oriented toward internal systems, data integrity, and operations rather than product engineering. |
+| Southern Poverty Law Center | 43 | Medium | 2026-12-11 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized U.S. civil-rights nonprofit with technical and data-oriented internships, but it is not a software-focused employer and carries limited software-engineering brand or selectivity signal. |
 | SpawGlass | 43 | Medium | 2026-09-09 | gpt-5.6-terra | No | SpawGlass Contractors | Established regional construction firm, but it has limited recognition as a software engineering employer. |
 | Spherix Global Insights US, Inc. | 43 | High | 2026-10-16 | gpt-5.6-terra | No | Spherix Global Insights | An established niche in biopharma intelligence and data products, but its public internship offering is research-focused and there is limited evidence of a broadly recognized or highly selective software-engineering brand. |
 | St. Louis University | 43 | Medium | 2026-08-02 | gpt-5.6-terra | No | Saint Louis University, SLU | Recognized university employer, but software engineering is not its primary employer brand. |
