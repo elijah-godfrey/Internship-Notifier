@@ -4,7 +4,7 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **4026** of **4026** cached companies (all cached companies).
+Showing **4027** of **4027** cached companies (all cached companies).
 
 ## Exceptional (90-100)
 
@@ -1625,6 +1625,7 @@ Showing **4026** of **4026** cached companies (all cached companies).
 | Gumloop | 58 | Medium | 2026-08-01 | gpt-5.6-terra | No | - | Emerging AI automation startup with a relevant technical product and some startup-market visibility, but a limited established track record and less broadly recognized engineering signal than top-tier technology employers. |
 | H&R Block | 58 | High | 2026-10-19 | gpt-5.6-terra | No | HRB, H&R Block Digital | Well-known public tax-preparation and fintech company with meaningful consumer software and a structured engineering internship path, but its employer brand is primarily tax services rather than a broadly elite software-engineering destination. |
 | H3X Technologies | 58 | High | 2026-10-16 | gpt-5.6-terra | No | H3X | $20M Series A, aerospace/defense contracts, and technically demanding integrated motor-drive work make it a credible deep-tech engineering signal, but it remains a small, specialized hardware company without broad software-engineering brand recognition. |
+| Haleon | 58 | Medium | 2026-12-11 | gpt-5.6-terra | No | GSK Consumer Healthcare, HLN | Large, established consumer-health company spun out of GSK, with meaningful digital, data, and technology functions. It is a credible enterprise internship signal, but consumer healthcare is not broadly regarded as a top-tier software-engineering employer or especially selective engineering brand. |
 | Hayden AI | 58 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | AI and computer-vision startup with relevant technical work, but a comparatively limited and less established employer brand. |
 | Health Canada | 58 | High | 2026-09-11 | gpt-5.6-terra | No | - | Major federal institution with credible technical and public-service experience, though not generally a top-tier software engineering brand. |
 | Heron Power | 58 | Medium | 2026-10-16 | gpt-5.6-terra | No | Heron Power Electronics | Major Series A/B backing and technically ambitious software-integrated power-conversion work make it a credible, selective climate/industrial-tech signal, but it is a very young company with a primarily hardware-focused and not yet broadly established software-engineering brand. |
@@ -3708,7 +3709,6 @@ Showing **4026** of **4026** cached companies (all cached companies).
 | NAXO | 37 | High | 2026-10-16 | gpt-5.6-terra | No | NAXO Labs LLC | Work appears technically specialized and credible in cyber/forensics, but it is a small professional-services firm with limited broad software-engineering employer recognition or an established SWE internship brand. |
 | Premier Automation | 37 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Industrial automation work can be technically relevant, but the company has limited general software-engineering recognition. |
 | ReCor Medical | 37 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Specialized medical-device company with limited broad software-engineering employer recognition. |
-| Southern Poverty Law Center | 37 | Medium | 2026-12-11 | gpt-5.6-terra | No | SPLC, splcenter.org | Recognized national civil-rights nonprofit, but it is not a technology employer and its technical internships appear focused on internal systems, data integrity, and IT rather than a strong software-engineering brand. This is a limited-to-moderate technical career signal. |
 | Tecovas | 37 | High | 2026-08-02 | gpt-5.6-terra | No | - | Growing consumer retail brand, but it has limited recognition as a software engineering employer. |
 | UHIN | 37 | Medium | 2026-08-02 | gpt-5.6-terra | No | Utah Health Information Network | Healthcare information-network work can be technically relevant, but the organization has limited broad software-engineering brand recognition. |
 | Wade Trim | 37 | Medium | 2026-08-02 | gpt-5.6-terra | No | - | Established civil engineering consultancy, but with limited software-engineering-specific recognition. |
@@ -3796,6 +3796,7 @@ Showing **4026** of **4026** cached companies (all cached companies).
 | Practising Law Institute | 34 | Medium | 2026-08-02 | gpt-5.6-terra | No | PLI | Respected legal-education nonprofit, but it has limited software-engineering employer recognition. |
 | Red Rabbit Robotics | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | - | Public robotics/ROS and hardware work provides some relevant technical signal, but the company is very small and newly established, with limited broad employer recognition or demonstrated software-engineering selectivity. |
 | Scout Clean Energy | 34 | High | 2026-10-19 | gpt-5.6-terra | No | Scout, Brookfield Renewable portfolio company | Established U.S. renewable-energy developer and operator backed by Brookfield, but its public engineering footprint is centered on power projects, operations, and infrastructure rather than a recognized software-engineering organization or internship pipeline. |
+| Southern Poverty Law Center | 34 | Medium | 2026-12-11 | gpt-5.6-terra | No | SPLC, splcenter.org | Well-known U.S. civil-rights and public-interest legal nonprofit, but it has a limited software-engineering brand and its technical internships appear oriented toward internal systems, data integrity, or IT rather than highly selective product engineering. |
 | Squint Cognition Inc. | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | Squint AI Inc. | A technically specialized product focus in explainable and safety-critical AI and an active engineering/research team, but it is a small, early-stage company with limited broad software-engineering recognition or demonstrated internship selectivity. |
 | STRS Ohio | 34 | High | 2026-08-02 | gpt-5.6-terra | No | State Teachers Retirement System of Ohio | Public pension system with limited relevance or recognition as a software-engineering employer. |
 | System Canada Technologies | 34 | Medium | 2026-10-16 | gpt-5.6-terra | No | SystemCanada, SCT, System Canada | Technical roles across enterprise software and embedded systems, but public evidence indicates a services/staffing-oriented employer with limited broad software-engineering brand recognition or demonstrated internship selectivity. |

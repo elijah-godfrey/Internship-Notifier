@@ -20584,6 +20584,20 @@
       "reviewed_at": "2026-10-16",
       "rubric_version": "prestige-v2"
     },
+    "haleon": {
+      "aliases": [
+        "GSK Consumer Healthcare",
+        "HLN"
+      ],
+      "confidence": "medium",
+      "display_name": "Haleon",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 58,
+      "reason": "Large, established consumer-health company spun out of GSK, with meaningful digital, data, and technology functions. It is a credible enterprise internship signal, but consumer healthcare is not broadly regarded as a top-tier software-engineering employer or especially selective engineering brand.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
+    },
     "halliburton": {
       "aliases": [],
       "confidence": "high",
@@ -41162,8 +41176,8 @@
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 37,
-      "reason": "Recognized national civil-rights nonprofit, but it is not a technology employer and its technical internships appear focused on internal systems, data integrity, and IT rather than a strong software-engineering brand. This is a limited-to-moderate technical career signal.",
+      "prestige_score": 34,
+      "reason": "Well-known U.S. civil-rights and public-interest legal nonprofit, but it has a limited software-engineering brand and its technical internships appear oriented toward internal systems, data integrity, or IT rather than highly selective product engineering.",
       "reviewed_at": "2026-12-11",
       "rubric_version": "prestige-v2"
     },
