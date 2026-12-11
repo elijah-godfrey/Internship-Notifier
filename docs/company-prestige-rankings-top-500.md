@@ -4,9 +4,9 @@
 
 Scores measure software-engineering internship career prestige only: technical reputation, selectivity, and career signal. They do not include pay, work-life balance, location, or return-offer likelihood.
 
-Showing **500** of **4015** cached companies (maximum 500).
+Showing **500** of **4021** cached companies (maximum 500).
 
-_The 3515 lowest-scored companies are omitted by the report cap._
+_The 3521 lowest-scored companies are omitted by the report cap._
 
 ## Exceptional (90-100)
 
@@ -480,6 +480,7 @@ _The 3515 lowest-scored companies are omitted by the report cap._
 | Astranis | 72 | Medium | 2026-07-24 | gpt-5.6-terra | No | Astranis Space Technologies | Well-regarded, selective space-tech startup with technically demanding work; its software brand is strong in the aerospace/startup niche but less broadly established than major software firms. |
 | Attentive | 72 | High | 2026-08-02 | gpt-5.6-terra | No | Attentive Mobile | Respected growth-stage marketing technology company with a credible product-engineering reputation and competitive hiring. |
 | Axon | 72 | High | 2026-07-27 | gpt-5.6-terra | No | Axon Enterprise | Recognized public-safety technology company with meaningful software products and a solid engineering signal, though not in the broad top tier of software employers. |
+| Basecamp Research | 72 | High | 2026-12-11 | gpt-5.6-terra | No | BCR, basecamp-research.com | Well-funded frontier AI-for-biology startup with a serious technical mission and growing engineering presence; strong emerging signal, though its software-engineering brand remains less established than top generalist AI labs. |
 | Blackstone | 72 | High | 2026-08-02 | gpt-5.6-terra | No | - | Elite, highly selective finance brand; engineering roles benefit from its strong overall career signal, despite a less prominent software brand than major tech firms. |
 | Brave | 72 | Medium | 2026-09-05 | gpt-5.6-terra | No | Brave Software, Brave Browser | The privacy-focused browser company has a respected open-source and browser-engineering brand, though it is smaller and less selective than top platform firms. |
 | Bugcrowd | 72 | High | 2026-08-02 | gpt-5.6-terra | No | - | Well-recognized cybersecurity platform with a credible technical brand in crowdsourced security and vulnerability disclosure. |
@@ -521,4 +522,3 @@ _The 3515 lowest-scored companies are omitted by the report cap._
 | LexisNexis Risk Solutions | 72 | High | 2026-07-18 | gpt-5.6-terra | No | LexisNexis Risk Solutions Group | Respected data, analytics, and risk-technology employer with technically substantial products and a strong industry signal. |
 | Loop | 72 | Medium | 2026-10-16 | gpt-5.6-terra | No | Loop Payments | Substantial Series C backing and technically ambitious enterprise AI platform make it a strong and growing engineering signal, though it remains much less broadly established than top-tier technology employers. |
 | Manhattan Associates | 72 | High | 2026-08-02 | gpt-5.6-terra | No | - | Respected enterprise supply-chain software company with a strong domain-specific engineering and product reputation. |
-| Marqeta | 72 | High | 2026-08-02 | gpt-5.6-terra | No | - | Recognized payments-API fintech with a strong modern engineering and infrastructure reputation. |

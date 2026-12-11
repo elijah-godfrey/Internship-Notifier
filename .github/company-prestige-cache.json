@@ -5376,6 +5376,20 @@
       "reviewed_at": "2026-07-18",
       "rubric_version": "prestige-v1"
     },
+    "basecamp research": {
+      "aliases": [
+        "BCR",
+        "basecamp-research.com"
+      ],
+      "confidence": "high",
+      "display_name": "Basecamp Research",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 72,
+      "reason": "Well-funded frontier AI-for-biology startup with a serious technical mission and growing engineering presence; strong emerging signal, though its software-engineering brand remains less established than top generalist AI labs.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
+    },
     "baselayer": {
       "aliases": [
         "Osiris Ratings, Inc."
@@ -8497,6 +8511,21 @@
       "reason": "Established insurance-technology and automotive-claims software company, with a solid but primarily industry-specific engineering signal.",
       "reviewed_at": "2026-07-27",
       "rubric_version": "prestige-v1"
+    },
+    "cdphp": {
+      "aliases": [
+        "Capital District Physicians' Health Plan, Inc.",
+        "CDPHP Universal Benefits, Inc.",
+        "Capital District Physicians' Healthcare Network, Inc."
+      ],
+      "confidence": "high",
+      "display_name": "CDPHP",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 45,
+      "reason": "Established regional nonprofit health insurer with real data, cloud, AI, and software-development work, but limited national recognition or selectivity as a software-engineering employer.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
     },
     "cdw": {
       "aliases": [],
@@ -15227,6 +15256,21 @@
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
     },
+    "ensign bickford industries": {
+      "aliases": [
+        "EBI",
+        "Ensign-Bickford Aerospace & Defense",
+        "EBAD"
+      ],
+      "confidence": "medium",
+      "display_name": "Ensign-Bickford Industries",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 46,
+      "reason": "Established private science-and-technology conglomerate with credible aerospace/defense engineering operations, but it is primarily a hardware, manufacturing, and life-sciences holding company rather than a recognized software engineering employer.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
+    },
     "ensono": {
       "aliases": [],
       "confidence": "medium",
@@ -21933,6 +21977,21 @@
       "reason": "Recognized Canadian polytechnic, but an education institution rather than a prominent software-engineering employer.",
       "reviewed_at": "2026-09-11",
       "rubric_version": "prestige-v1"
+    },
+    "humble": {
+      "aliases": [
+        "Humble Robotics",
+        "humblerobotics.ai",
+        "Humble Hauler"
+      ],
+      "confidence": "low",
+      "display_name": "Humble",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 55,
+      "reason": "Well-funded autonomous-freight startup with a technically demanding robotics and AV focus, but it is very new and has not yet established a broad software-engineering brand or track record.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
     },
     "hunt oil": {
       "aliases": [],
@@ -37338,6 +37397,21 @@
       "reviewed_at": "2026-07-29",
       "rubric_version": "prestige-v1"
     },
+    "richmond national": {
+      "aliases": [
+        "Richmond National Group",
+        "Richmond National Insurance Company",
+        "Richmond National Services"
+      ],
+      "confidence": "medium",
+      "display_name": "Richmond National",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 43,
+      "reason": "A growing specialty insurance carrier with an in-house modern software function, but limited broad recognition or demonstrated selectivity as a software-engineering employer.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
+    },
     "ricoh canada": {
       "aliases": [
         "Ricoh"
@@ -41009,14 +41083,15 @@
     },
     "southern poverty law center": {
       "aliases": [
-        "SPLC"
+        "SPLC",
+        "splcenter.org"
       ],
       "confidence": "high",
       "display_name": "Southern Poverty Law Center",
       "manual_override": false,
       "model": "gpt-5.6-terra",
-      "prestige_score": 42,
-      "reason": "A nationally recognized civil-rights nonprofit, but its technical roles center on internal IT, systems, and data operations rather than a broadly recognized software-engineering organization. It offers a modest, mission-specific engineering signal rather than a strong SWE brand.",
+      "prestige_score": 24,
+      "reason": "Recognized civil-rights nonprofit with some internal technology roles, but it has limited software-engineering brand strength or technical selectivity; ongoing high-profile legal allegations further weaken its career signal.",
       "reviewed_at": "2026-12-11",
       "rubric_version": "prestige-v2"
     },
@@ -49243,6 +49318,22 @@
       "reason": "The Alphabet-affiliated drone-delivery company has a strong advanced-technology and engineering signal.",
       "reviewed_at": "2026-08-02",
       "rubric_version": "prestige-v1"
+    },
+    "winklevoss capital": {
+      "aliases": [
+        "Winklevoss Capital Fund",
+        "Winklevoss Capital Management",
+        "WCF",
+        "winklevosscapital.com"
+      ],
+      "confidence": "medium",
+      "display_name": "Winklevoss Capital",
+      "manual_override": false,
+      "model": "gpt-5.6-terra",
+      "prestige_score": 48,
+      "reason": "Known early-stage technology and crypto investment firm founded by Cameron and Tyler Winklevoss, but it is not a broadly recognized software-engineering employer.",
+      "reviewed_at": "2026-12-11",
+      "rubric_version": "prestige-v2"
     },
     "winsupply": {
       "aliases": [],
