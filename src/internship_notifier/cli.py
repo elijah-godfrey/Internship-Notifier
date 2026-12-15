@@ -477,7 +477,7 @@ def _mark_repost_title(listing: dict[str, Any]) -> None:
     title = str(listing.get("title") or "").strip()
     if title.casefold().endswith("(reposted)"):
         return
-    listing["title"] = f"{title} (reposted)" if title else "(reposted)"
+    listing["title"] = f"{title} (Reposted)" if title else "(Reposted)"
 
 
 def _select_quant_notifications(
@@ -493,7 +493,7 @@ def _select_quant_notifications(
     ``MAX_QUANT_REPOSTS`` times. A later date past that limit is recorded and
     stays quiet. A seen role with no stored date keeps the current date and
     stays quiet, so roles recorded before dates were tracked are not resent.
-    A repost's title gains ``(reposted)`` for the notification only.
+    A repost's title gains ``(Reposted)`` for the notification only.
     """
     selected: list[dict[str, Any]] = []
     for row in rows:
@@ -524,8 +524,9 @@ def _select_quant_rows(
     categories: list[str],
     exclude_categories: list[str],
     countries: list[str],
+    include_graduate_degrees: bool,
 ) -> list[dict[str, Any]]:
-    """Apply the same season, category, and country filters used for SimplifyJobs."""
+    """Apply the same season, category, country, and degree filters as SimplifyJobs."""
     rows = [row for row in listings if keep_for_source(row, source)]
     if not all_categories:
         rows = filters.filter_by_categories(rows, set(categories))
@@ -533,6 +534,8 @@ def _select_quant_rows(
         rows = filters.filter_excluding_categories(rows, set(exclude_categories))
     if countries:
         rows = filters.filter_by_countries(rows, set(countries))
+    if not include_graduate_degrees:
+        rows = filters.filter_undergraduate_only(rows)
     return rows
 
 
@@ -701,6 +704,9 @@ def run(argv: list[str] | None = None) -> int:
         file_cfg.prestige if file_cfg is not None else PrestigeTomlConfig()
     )
     countries = list(file_cfg.countries) if file_cfg is not None else []
+    include_graduate_degrees = (
+        file_cfg.include_graduate_degrees if file_cfg is not None else True
+    )
     prestige_cache = (
         load_prestige_cache(prestige_cache_path)
         if prestige_config.enabled
@@ -759,6 +765,8 @@ def run(argv: list[str] | None = None) -> int:
         filtered = filters.filter_excluding_categories(filtered, set(exclude_categories))
     if countries:
         filtered = filters.filter_by_countries(filtered, set(countries))
+    if not include_graduate_degrees:
+        filtered = filters.filter_undergraduate_only(filtered)
 
     simplify_url_keys = collect_url_keys(raw)
     quant_rows = _select_quant_rows(
@@ -768,6 +776,7 @@ def run(argv: list[str] | None = None) -> int:
         categories=categories,
         exclude_categories=exclude_categories,
         countries=countries,
+        include_graduate_degrees=include_graduate_degrees,
     )
     fresh_quant: list[dict[str, Any]] = []
     listed_in_simplify: list[dict[str, Any]] = []

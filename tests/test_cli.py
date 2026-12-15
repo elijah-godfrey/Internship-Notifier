@@ -45,6 +45,7 @@ def _write_notifier(
     benchmark_company: str | None = None,
     exclude_categories: list[str] | None = None,
     countries: list[str] | None = None,
+    include_graduate_degrees: bool | None = None,
 ) -> Path:
     path = tmp / "notifier.toml"
     ac = "true" if all_categories else "false"
@@ -56,6 +57,9 @@ def _write_notifier(
     if countries:
         names = ", ".join(f'"{name}"' for name in countries)
         excluded = f"{excluded}\ncountries = [{names}]"
+    if include_graduate_degrees is not None:
+        flag = "true" if include_graduate_degrees else "false"
+        excluded = f"{excluded}\ninclude_graduate_degrees = {flag}"
     prestige = ""
     if minimum_score is not None:
         prestige = f"[prestige]\nminimum_score = {minimum_score}"
@@ -563,6 +567,77 @@ class TestRunNewRows:
         assert "3" not in loaded.seen_ids
         assert "qs:url:jobs.example/sg" not in loaded.seen_ids
         assert "qs:url:jobs.example/missing" not in loaded.seen_ids
+
+    def test_graduate_only_roles_are_skipped_when_the_toggle_is_off(
+        self, tmp_path, clear_smtp_env, capsys
+    ) -> None:
+        cfg = _write_notifier(tmp_path, include_graduate_degrees=False)
+        state_path = tmp_path / "state.json"
+        _write_state(
+            state_path,
+            NotifierState(
+                listings_sha="old-sha",
+                seen_ids={"1"},
+                quant_scraper_bootstrapped=True,
+            ),
+        )
+        quant_bs = _quant_row(
+            company="QuantBachelor",
+            url="https://jobs.example/bs",
+            listing_id="qs:url:jobs.example/bs",
+            keys=["url:jobs.example/bs"],
+        )
+        quant_bs["degrees"] = ["Bachelor's"]
+        quant_phd = _quant_row(
+            company="QuantPhd",
+            url="https://jobs.example/phd",
+            listing_id="qs:url:jobs.example/phd",
+            keys=["url:jobs.example/phd"],
+        )
+        quant_phd["degrees"] = ["PhD"]
+        rows = [
+            _offseason_row(id="2", company_name="BachelorCo", degrees=["Bachelor's"]),
+            _offseason_row(
+                id="3",
+                company_name="BothCo",
+                degrees=["Bachelor's", "Master's"],
+            ),
+            _offseason_row(id="4", company_name="MastersCo", degrees=["Master's"]),
+            _offseason_row(id="5", company_name="PhdCo", title="PhD Research Intern"),
+        ]
+        meta = {"sha": "fresh-sha", "size": 4, "download_url": "https://example.com/raw"}
+        snapshot = QuantScraperPoll(
+            shas={"quant-scraper/Quant-Internships-New-Grad-2027": "readme-sha"},
+            listings=[quant_bs, quant_phd],
+            changed=True,
+        )
+
+        with (
+            patch(
+                "internship_notifier.github_listings.get_listings_metadata",
+                return_value=meta,
+            ),
+            patch(
+                "internship_notifier.github_listings.fetch_listings_json",
+                return_value=rows,
+            ),
+            patch("internship_notifier.cli.fetch_quant_scraper", return_value=snapshot),
+        ):
+            code = run(["--config", str(cfg), "--state-path", str(state_path)])
+
+        assert code == 0
+        output = capsys.readouterr().out
+        assert "BachelorCo" in output
+        assert "BothCo" in output
+        assert "QuantBachelor" in output
+        assert "MastersCo" not in output
+        assert "PhdCo" not in output
+        assert "QuantPhd" not in output
+        loaded = load_state(state_path)
+        assert loaded.seen_ids >= {"2", "3", "qs:url:jobs.example/bs"}
+        assert "4" not in loaded.seen_ids
+        assert "5" not in loaded.seen_ids
+        assert "qs:url:jobs.example/phd" not in loaded.seen_ids
 
     def test_sends_email_when_smtp_configured(
         self, tmp_path, monkeypatch: pytest.MonkeyPatch, capsys
@@ -1409,7 +1484,7 @@ class TestQuantScraperPoll:
 
         assert code == 0
         output = capsys.readouterr().out
-        assert "Jane Street | Winter Intern (reposted) |" in output
+        assert "Jane Street | Winter Intern (Reposted) |" in output
         assert "https://jobs.example/repost" in output
         loaded = load_state(state_path)
         assert loaded.quant_scraper_posted[listing_id] == "2026-11-13"

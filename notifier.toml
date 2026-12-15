@@ -10,6 +10,10 @@ exclude_categories = ["Hardware Engineering", "Product Management"]
 # Keep a listing when any of its locations is in one of these countries.
 countries = ["United States", "Canada", "United Kingdom"]
 
+# false sends a role only when a bachelor's or associate's student can apply.
+# true also sends master's, PhD, and MBA-only roles.
+include_graduate_degrees = false
+
 # Only notify for companies ranked at least as prestigious as Carta.
 [prestige]
 benchmark_company = "Carta"

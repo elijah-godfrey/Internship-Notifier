@@ -11,6 +11,8 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from internship_notifier.email_format import graduate_degree_label
+
 Listing = dict[str, Any]
 
 # Upstream: list_updater/constants.py — companies blocked from the summer README
@@ -301,6 +303,24 @@ def infer_country_codes(locations: object) -> set[str]:
         if code is not None:
             codes.add(code)
     return codes
+
+
+def filter_undergraduate_only(listings: list[Listing]) -> list[Listing]:
+    """Keep roles a bachelor's or associate's student can apply to.
+
+    A role is dropped when it requires a master's, PhD, or MBA and does not
+    accept a bachelor's or associate's degree. Roles with no degree signal
+    stay. The check is the same one that labels graduate-only roles in email.
+
+    Args:
+        listings: Already source-filtered listings.
+
+    Returns:
+        Listings that are not graduate-only.
+    """
+    return [
+        listing for listing in listings if graduate_degree_label(listing) is None
+    ]
 
 
 def filter_by_countries(

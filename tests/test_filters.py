@@ -11,6 +11,7 @@ from internship_notifier.filters import (
     filter_excluding_categories,
     filter_off_season,
     filter_summer,
+    filter_undergraduate_only,
     infer_country_codes,
 )
 
@@ -181,6 +182,30 @@ class TestFilterExcludingCategories:
         ]
         kept = filter_excluding_categories(rows, {"Quantitative Finance"})
         assert kept == [rows[2]]
+
+
+class TestUndergraduateOnly:
+    def test_keeps_roles_a_bachelors_student_can_apply_to(self) -> None:
+        rows = [
+            {"id": "bs", "title": "Software Engineer Intern", "degrees": ["Bachelor's"]},
+            {
+                "id": "both",
+                "title": "Software Engineer Intern",
+                "degrees": ["Bachelor's", "Master's"],
+            },
+            {"id": "blank", "title": "Software Engineer Intern"},
+            {"id": "data", "title": "Master Data Management Intern"},
+        ]
+        assert filter_undergraduate_only(rows) == rows
+
+    def test_drops_graduate_only_roles(self) -> None:
+        rows = [
+            {"id": "ms", "title": "Software Engineer Intern", "degrees": ["Master's"]},
+            {"id": "phd", "title": "Research Intern", "degrees": ["PhD"]},
+            {"id": "mba", "title": "Finance Intern", "degrees": ["MBA"]},
+            {"id": "title", "title": "PhD Research Intern"},
+        ]
+        assert filter_undergraduate_only(rows) == []
 
 
 class TestCountryFilter:

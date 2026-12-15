@@ -171,6 +171,44 @@ class TestLoadNotifierToml:
         with pytest.raises(ValueError, match="unknown country"):
             load_notifier_toml(p)
 
+    def test_graduate_degrees_stay_included_when_the_toggle_is_omitted(
+        self, tmp_path
+    ) -> None:
+        p = tmp_path / "notifier.toml"
+        _write_toml(
+            p,
+            """
+            source = "all"
+            all_categories = true
+            """,
+        )
+        assert load_notifier_toml(p).include_graduate_degrees is True
+
+    def test_loads_graduate_degree_toggle(self, tmp_path) -> None:
+        p = tmp_path / "notifier.toml"
+        _write_toml(
+            p,
+            """
+            source = "all"
+            all_categories = true
+            include_graduate_degrees = false
+            """,
+        )
+        assert load_notifier_toml(p).include_graduate_degrees is False
+
+    def test_graduate_degree_toggle_must_be_boolean(self, tmp_path) -> None:
+        p = tmp_path / "notifier.toml"
+        _write_toml(
+            p,
+            """
+            source = "all"
+            all_categories = true
+            include_graduate_degrees = "no"
+            """,
+        )
+        with pytest.raises(ValueError, match="include_graduate_degrees"):
+            load_notifier_toml(p)
+
     def test_categories_non_empty_when_not_all(self, tmp_path) -> None:
         p = tmp_path / "notifier.toml"
         _write_toml(

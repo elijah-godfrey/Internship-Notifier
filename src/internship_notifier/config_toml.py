@@ -52,6 +52,9 @@ class NotifierTomlConfig:
         exclude_categories: Canonical category names to drop after the allow-list.
         countries: Country codes to allow (``US``, ``CA``, ``GB``). Empty means no
             country filter.
+        include_graduate_degrees: When ``False``, drop roles that require a
+            master's, PhD, or MBA and do not accept a bachelor's or associate's
+            degree. ``True`` keeps those roles.
         prestige: Optional company-prestige threshold settings.
     """
 
@@ -60,6 +63,7 @@ class NotifierTomlConfig:
     categories: list[str]
     exclude_categories: list[str] = field(default_factory=list)
     countries: list[str] = field(default_factory=list)
+    include_graduate_degrees: bool = True
     prestige: PrestigeTomlConfig = field(default_factory=PrestigeTomlConfig)
 
 
@@ -86,6 +90,21 @@ def _load_countries(data: dict[str, Any]) -> list[str]:
             seen.add(code)
             codes.append(code)
     return codes
+
+
+def _load_include_graduate_degrees(data: dict[str, Any]) -> bool:
+    """Parse the optional master's / PhD inclusion switch.
+
+    Omitted means those roles stay in the notification, which is the previous
+    behavior. ``false`` keeps only roles a bachelor's or associate's student
+    can apply to.
+    """
+    if "include_graduate_degrees" not in data:
+        return True
+    value = data["include_graduate_degrees"]
+    if not isinstance(value, bool):
+        raise ValueError("notifier.toml: 'include_graduate_degrees' must be a boolean")
+    return value
 
 
 def _load_string_list(data: dict[str, Any], key: str) -> list[str]:
@@ -180,6 +199,7 @@ def load_notifier_toml(path: Path) -> NotifierTomlConfig:
         categories=categories,
         exclude_categories=_load_string_list(data, "exclude_categories"),
         countries=_load_countries(data),
+        include_graduate_degrees=_load_include_graduate_degrees(data),
         prestige=_load_prestige_config(data),
     )
 

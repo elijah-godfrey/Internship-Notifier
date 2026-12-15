@@ -15,6 +15,7 @@ internship lists, and emails you only when a new listing appears.
 - Keeps state (`seen_ids` + `listings_sha`) so you do not get duplicates
 - Optionally sends formatted HTML email via SMTP, with a plain-text fallback
 - Labels a posting when it requires a master's, PhD, or MBA and does not accept a bachelor's or associate's degree
+- Can skip those graduate-only postings so only bachelor's and associate's roles are emailed
 
 Quant-scraper graduate roles and insight programmes are not tracked. The first
 poll after this source is added marks the internships already in those READMEs
@@ -38,6 +39,7 @@ Set what you want to track:
 - `categories = [...]` only matters when `all_categories = false`
 - `exclude_categories = [...]` drops those categories after the allow-list. A README name such as `"Hardware Engineering"` also matches the short tag stored on most listings, such as `"Hardware"`
 - `countries = ["United States", "Canada", "United Kingdom"]` keeps a listing only when a location is in one of those countries. Quant-scraper roles use the country codes on quant-scraper.com. SimplifyJobs roles are matched from the city and state text. A role listed in more than one country stays if any of them is allowed.
+- `include_graduate_degrees = false` sends a role only when a bachelor's or associate's degree is accepted. Master's, PhD, and MBA-only roles are skipped. Omit the setting, or set it to `true`, to keep those roles and label them in the email.
 
 If you change filters later, run bootstrap again once.
 
