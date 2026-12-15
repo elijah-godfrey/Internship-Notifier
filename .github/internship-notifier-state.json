@@ -53,7 +53,7 @@
     "qs:greenhouse:8138097": "2026-11-06",
     "qs:greenhouse:8140140": "2026-11-06",
     "qs:greenhouse:8140169": "2026-11-06",
-    "qs:greenhouse:8168315": "2026-10-20",
+    "qs:greenhouse:8168315": "2026-12-14",
     "qs:greenhouse:8171699": "2026-11-16",
     "qs:greenhouse:8175441": "2026-10-30",
     "qs:greenhouse:8175471": "2026-10-30",
@@ -323,6 +323,7 @@
   "quant_scraper_repost_counts": {
     "qs:greenhouse:5297134007": 1,
     "qs:greenhouse:8083292": 2,
+    "qs:greenhouse:8168315": 1,
     "qs:greenhouse:8356789": 1,
     "qs:greenhouse:8356815": 1,
     "qs:greenhouse:8415869": 1,
