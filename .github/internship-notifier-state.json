@@ -331,7 +331,8 @@
     "qs:workday:paypal.wd1.myworkdayjobs.com:R0138587": "2026-11-06",
     "qs:workday:salesforce.wd12.myworkdayjobs.com:JR364927": "2026-12-10",
     "qs:workday:salesforce.wd12.myworkdayjobs.com:JR366655": "2026-11-11",
-    "qs:workday:salesforce.wd12.myworkdayjobs.com:JR367516": "2026-11-11"
+    "qs:workday:salesforce.wd12.myworkdayjobs.com:JR367516": "2026-11-11",
+    "qs:workday:tencent.wd1.myworkdayjobs.com:R108514": "2026-12-21"
   },
   "quant_scraper_posted_baselined": true,
   "quant_scraper_repost_counts": {
@@ -948,6 +949,7 @@
     "url:snapchat.wd1.myworkdayjobs.com/snap/job/los-angeles-california/xmlname-2027-generative-media-researc_r0047179",
     "url:squarepoint-capital.com/opportunity-details",
     "url:tencent.wd1.myworkdayjobs.com/tencent_careers/job/united-kingdom-london/cyber-security-intern_r108126",
+    "url:tencent.wd1.myworkdayjobs.com/tencent_careers/job/united-kingdom-london/xmlname--tencent-cloud-2028-bright-star-program--product-solution-architect-intern--maas_r108514",
     "url:tencent.wd1.myworkdayjobs.com/tencent_careers/job/us-california-los-angeles/game-research---development-intern--engine-research_r107344-1",
     "url:tencent.wd1.myworkdayjobs.com/tencent_careers/job/us-california-palo-alto/cloud-media-services-intern_r107794",
     "url:tencent.wd1.myworkdayjobs.com/tencent_careers/job/us-california-palo-alto/cloud-media-services-intern_r108186",
@@ -994,7 +996,8 @@
     "workday:tencent.wd1.myworkdayjobs.com:R108126",
     "workday:tencent.wd1.myworkdayjobs.com:R108141",
     "workday:tencent.wd1.myworkdayjobs.com:R108158",
-    "workday:tencent.wd1.myworkdayjobs.com:R108186"
+    "workday:tencent.wd1.myworkdayjobs.com:R108186",
+    "workday:tencent.wd1.myworkdayjobs.com:R108514"
   ],
   "seen_ids": [
     "00026218-6b9b-420f-a490-b3b29742cf17",
@@ -26082,6 +26085,7 @@
     "qs:workday:tencent.wd1.myworkdayjobs.com:R108126",
     "qs:workday:tencent.wd1.myworkdayjobs.com:R108141",
     "qs:workday:tencent.wd1.myworkdayjobs.com:R108158",
-    "qs:workday:tencent.wd1.myworkdayjobs.com:R108186"
+    "qs:workday:tencent.wd1.myworkdayjobs.com:R108186",
+    "qs:workday:tencent.wd1.myworkdayjobs.com:R108514"
   ]
 }
