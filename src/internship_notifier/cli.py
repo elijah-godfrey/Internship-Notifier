@@ -526,8 +526,13 @@ def _select_quant_rows(
     countries: list[str],
     include_graduate_degrees: bool,
 ) -> list[dict[str, Any]]:
-    """Apply the same season, category, country, and degree filters as SimplifyJobs."""
+    """Apply season, software-title, category, country, and degree filters.
+
+    Quant-scraper rows also have to look like software-related work. SimplifyJobs
+    rows keep their existing category filter only.
+    """
     rows = [row for row in listings if keep_for_source(row, source)]
+    rows = filters.filter_software_related_quant_listings(rows)
     if not all_categories:
         rows = filters.filter_by_categories(rows, set(categories))
     if exclude_categories:

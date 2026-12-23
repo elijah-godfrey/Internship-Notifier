@@ -10,9 +10,11 @@ from internship_notifier.filters import (
     filter_by_countries,
     filter_excluding_categories,
     filter_off_season,
+    filter_software_related_quant_listings,
     filter_summer,
     filter_undergraduate_only,
     infer_country_codes,
+    is_software_related_quant_listing,
 )
 
 
@@ -250,3 +252,273 @@ class TestCountryFilter:
     def test_empty_allow_list_keeps_every_listing(self) -> None:
         rows = [{"id": "sg", "locations": ["Singapore"]}]
         assert filter_by_countries(rows, set()) == rows
+
+
+class TestSoftwareRelatedQuantTitles:
+    def test_keeps_software_ml_and_infra_titles(self) -> None:
+        titles = [
+            "Software Engineer Intern",
+            "Quantitative Developer Intern",
+            "System Dev Engineer Internship 2027",
+            "Campus Systems Engineer (Intern)",
+            "Software Engineering Intern - AI Tools for Hardware Engineering",
+            "Security Engineer Intern",
+            "Data Engineer Intern",
+            "AI Software Engineer Intern",
+            "Software Engineering Intern, AI Inference Systems - Summer 2027",
+            "FY27 Intern - GPU Compiler Development Internship - Canada (4 months)",
+        ]
+        for title in titles:
+            assert is_software_related_quant_listing(
+                {"title": title, "category": "Software Engineering"}
+            ), title
+
+    def test_drops_marketing_support_science_and_hardware_titles(self) -> None:
+        rows = [
+            {
+                "title": "Technical Marketing Engineer Intern, Physical AI",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Account Cloud Engineer (ACE) Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Cloud Service Centre Site Reliability Developer Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Surrogate Modeling Intern, AI Thermals, Fluids and Materials",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "AI Platform & Strategy Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "2027 Intern - Design Research",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Hardware Engineer Internship - Summer 2027",
+                "category": "Software Engineering",
+            },
+            {
+                "title": (
+                    "Associate Engagement Manager Intern- National Security, "
+                    "AWS Professional Services"
+                ),
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Applied Scientist Intern, Prime Air Flight Sciences - Vehicle Design",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "2027 Intern - Experience Researcher",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Research Scientist Intern, Image Sensor Design and Characterization",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Intern Hardware Engineer (Embedded Systems and Python)",
+                "category": "Hardware Engineering",
+            },
+            {
+                "title": "NVIDIA 2027 Internships: Autonomous Vehicles and Robotics",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Formal Methods Research and Development",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Software Solutions Engineering Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "ASIC Firmware / Embedded Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Machine Learning Researcher",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Quantitative Research Intern (NLP)",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Research Intern 2027",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "AI Research Scientist - Intern",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Research Engineer Intern",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Intern Conversion - Applied Scientist",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "2027 Applied Science Internship",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Internship - Site Reliability Engineer",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Machine Learning Engineer Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Deep Learning Software Engineering Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Reinforcement Learning Intern",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Math Libraries Intern, cuEST",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Sparse Linear Algebra Libraries Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Cyber Security Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Cybersecurity Intern - Summer 2027",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Cybersecurity Engineer",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Quality Assurance Engineer, Summer US 2027",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Intern, QA Engineer (Javascript) - 12 months",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Software QA Developer Intern - 2027",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "SWQA Test Development Intern, GPU Communications Libraries - 2027",
+                "category": "Software Engineering",
+            },
+            {
+                "title": (
+                    "Software Development Engineer in Test Intern"
+                    "(TikTok-Testing)- 2027 Summer"
+                ),
+                "category": "Software Engineering",
+            },
+            {
+                "title": "SDET Intern",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Technical Writer Intern, Developer Experience (Summer 2027)",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Data Science Intern (2027 Start)",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Data Science Analyst II (Intern) - Untied States",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "Software Engineering Intern, Test Development - 2027",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "Test Development Software Engineering Intern - 2027",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "CUDA Full Stack & AI Test Dev Intern - 2027",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": (
+                    "FY27 Intern - Software Validation Engineering Internship "
+                    "- Canada (16 months)"
+                ),
+                "category": "Software Engineering",
+            },
+            {
+                "title": (
+                    "Software Development Engineer Intern "
+                    "(Global E-Commerce - Quality Platform & AI Test Automation)"
+                ),
+                "category": "Software Engineering",
+            },
+            {
+                "title": "AI Demand Intelligence Intern, 2027 Summer U.S.",
+                "category": "Software Engineering",
+            },
+            {
+                "title": (
+                    "Technical Learning Content Development Intern, "
+                    "Physical AI - Summer 2027"
+                ),
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "2027 Intern - AI & Architecture",
+                "category": "Software Engineering",
+            },
+            {
+                "title": "2027 Applied AI Engineer Intern, New York",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "MLOps Physical AI Data Intern - 2027",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": "AI-Driven BOM Generation & Management",
+                "category": "Data Science, AI & Machine Learning",
+            },
+            {
+                "title": (
+                    "FY27 Intern - Embedded Software Engineering Intern "
+                    "- Canada (16 months)"
+                ),
+                "category": "Software Engineering",
+            },
+            {
+                "title": (
+                    "FY27 Intern - Firmware/Embedded Software Engineering "
+                    "Internship - Canada (12 or 16 months)"
+                ),
+                "category": "Software Engineering",
+            },
+        ]
+        assert filter_software_related_quant_listings(rows) == []

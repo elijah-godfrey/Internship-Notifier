@@ -3,7 +3,9 @@
 Constants and logic mirror ``list_updater/listings.py`` and ``commands.py`` in
 https://github.com/SimplifyJobs/Summer2027-Internships (``dev`` branch).
 Country matching for SimplifyJobs reads the location text. Quant-scraper rows
-already carry country codes from quant-scraper.com.
+already carry country codes from quant-scraper.com. Quant-scraper titles are
+also checked for software-related work, because those READMEs file many
+non-software internships under software or AI headings.
 """
 
 from __future__ import annotations
@@ -303,6 +305,113 @@ def infer_country_codes(locations: object) -> set[str]:
         if code is not None:
             codes.add(code)
     return codes
+
+
+# Quant-scraper README sections map many titles onto Software Engineering or
+# AI/ML. These phrases are customer, science, hardware-adjacent, or support
+# roles even when the title also says engineer or developer.
+_QUANT_HARD_DROP = re.compile(
+    r"""
+    technical\s+marketing | marketing\s+engineer | \bmarketing\b |
+    account\s+cloud | account\s+manager | account\s+executive | \bsales\b |
+    solutions?\s+architect | product\s+solution | solutions?\s+engineer |
+    customer\s+engineer | customer\s+success |
+    service\s+cent(?:re|er) |
+    design\s+research | ux\s+research | user\s+research | \bux\b |
+    experience\s+research |
+    motion\s+graphics | \bart\s+intern\b |
+    surrogate\s+model | digital\s+twin | \bcfd\b | computational\s+fluid |
+    cooling\s+research | advanced\s+cooling | applied\s+physics |
+    flight\s+sciences | vehicle\s+design | image\s+sensor |
+    people\s+scientist |
+    \bmechanical\b | manufacturing |
+    platform\s*&\s*strategy | strategy\s+intern | ai\s+strategy |
+    strategy\s*&\s*research |
+    finance\s+intern | product\s+manager | program\s+manag |
+    delivery\s+consultant | \bconsultant\b | operations\s+research |
+    engagement\s+manager | developer\s+relationship | developer\s+relations |
+    helpdesk | product\s+support | cloud\s+support | support\s+engineering |
+    strategy\s*&\s*planning | \bmechatronics\b | national\s+security |
+    \bresearcher\b | \bresearch\b | \bscientist\b | applied\s+science |
+    site\s+reliability | \bsre\b |
+    machine\s+learning | \bml\b | deep\s+learning | reinforcement\s+learning |
+    math\s+librar | libraries\s+intern | cyber |
+    \bqa\b | \bsdet\b | swqa | quality\s+assurance | quality\s+platform |
+    engineer\s+in\s+test | software\s+test | test\s+dev(?:elopment)? |
+    test\s+automation | software\s+validation | validation\s+engineer |
+    technical\s+writer | data\s+scien | \bmlops\b |
+    16[\s-]+months?
+    """,
+    re.IGNORECASE | re.VERBOSE,
+)
+_QUANT_HARDWARE_DROP = re.compile(
+    r"""
+    \basic\b | \bvlsi\b | \bsilicon\b | analog | mixed[\s-]?signal |
+    physical\s+design | design\s+verification | digital\s+design |
+    \bhardware\b | \bfpga\b | optical | photonic |
+    industrial\s+design | product\s+design |
+    circuit\s+design | radio\s+(?:interface|unit)
+    """,
+    re.IGNORECASE | re.VERBOSE,
+)
+_QUANT_SOFTWARE_OVERRIDE = re.compile(
+    r"software|developer|compiler|\bswe\b|\bsde\b",
+    re.IGNORECASE,
+)
+_QUANT_SOFTWARE_KEEP = re.compile(
+    r"""
+    software | developer | programmer | \bswe\b | \bsde\b |
+    (?:^|[^a-z0-9])sw(?:$|[^a-z0-9]) |
+    back[\s-]?end | front[\s-]?end | full[\s-]?stack |
+    android | \bios\b | mobile\s+engineer | mobile\s+app |
+    quant(?:itative)?\s+(?:developer|dev) | quantitative\s+development |
+    infrastructure | \binfra\b |
+    security\s+engineer | security\s+engineering | security\s+intern |
+    compiler | firmware | embedded |
+    data\s+engineer | data\s+warehouse | devops | dev[\s-]?ops |
+    forward\s+deployed |
+    c\+\+ | python |
+    linux\s+engineer | windows\s+engineer | network\s+engineer |
+    network\s+development | kernel |
+    platform\s+engineer | systems?\s+software | systems?\s+engineer |
+    system\s+dev(?:elopment)?\s+engineer | development\s+engineer |
+    cloud\s+engineer | rendering | graphics\s+tooling |
+    perf(?:ormance)?\s+engineer(?:ing)? |
+    anti-?cheat |
+    technology\s+(?:summer\s+)?internship | tech\s+internship
+    """,
+    re.IGNORECASE | re.VERBOSE,
+)
+
+
+def is_software_related_quant_listing(listing: Listing) -> bool:
+    """Return whether a quant-scraper title looks like software-related work.
+
+    The check is intentionally broad: software, quant dev, infrastructure,
+    data engineering, and security titles stay. An AI word alone does not
+    keep a title. Marketing, account, strategy, scientific modeling,
+    hardware, support, researcher, research engineer, scientist, SRE,
+    machine learning, math libraries, QA, SDET, test development, software
+    validation, technical writer, data science, cybersecurity, and
+    16-month titles drop. A hardware phrase still stays when the title
+    also names software, a developer, or a compiler.
+    """
+    title = str(listing.get("title") or "")
+    if not title.strip():
+        return False
+    if _QUANT_HARD_DROP.search(title):
+        return False
+    if _QUANT_HARDWARE_DROP.search(title) and not _QUANT_SOFTWARE_OVERRIDE.search(title):
+        return False
+    return _QUANT_SOFTWARE_KEEP.search(title) is not None
+
+
+def filter_software_related_quant_listings(listings: list[Listing]) -> list[Listing]:
+    """Keep quant-scraper listings whose titles look software-related.
+
+    SimplifyJobs rows are not passed through this filter.
+    """
+    return [listing for listing in listings if is_software_related_quant_listing(listing)]
 
 
 def filter_undergraduate_only(listings: list[Listing]) -> list[Listing]:

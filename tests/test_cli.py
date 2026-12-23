@@ -1275,7 +1275,7 @@ def _quant_row(
         "id": listing_id,
         "apply_keys": keys,
         "company_name": company,
-        "title": "Winter Intern",
+        "title": "Winter Software Intern",
         "category": "Software Engineering",
         "url": url,
         "locations": ["New York"],
@@ -1353,6 +1353,70 @@ class TestQuantScraperPoll:
         assert loaded.quant_scraper_shas == {
             "quant-scraper/Quant-Internships-New-Grad-2027": "readme-sha"
         }
+
+    def test_quant_title_filter_skips_non_software_and_leaves_simplify_alone(
+        self, tmp_path, clear_smtp_env, capsys
+    ) -> None:
+        cfg = _write_notifier(tmp_path)
+        state_path = tmp_path / "state.json"
+        _write_state(
+            state_path,
+            NotifierState(
+                listings_sha="old-sha",
+                seen_ids={"1"},
+                closed_ids_sha="old-sha",
+                quant_scraper_bootstrapped=True,
+            ),
+        )
+        software = _quant_row(
+            company="GoodQuant",
+            url="https://jobs.example/swe",
+            listing_id="qs:url:jobs.example/swe",
+            keys=["url:jobs.example/swe"],
+        )
+        marketing = _quant_row(
+            company="SkipQuant",
+            url="https://jobs.example/marketing",
+            listing_id="qs:url:jobs.example/marketing",
+            keys=["url:jobs.example/marketing"],
+        )
+        marketing["title"] = "Technical Marketing Engineer Intern"
+        meta = {"sha": "fresh-sha", "size": 1, "download_url": "https://example.com/raw"}
+        snapshot = QuantScraperPoll(
+            shas={"quant-scraper/Quant-Internships-New-Grad-2027": "readme-sha"},
+            listings=[software, marketing],
+            changed=True,
+        )
+
+        with (
+            patch(
+                "internship_notifier.github_listings.get_listings_metadata",
+                return_value=meta,
+            ),
+            patch(
+                "internship_notifier.github_listings.fetch_listings_json",
+                return_value=[
+                    _offseason_row(id="1"),
+                    _offseason_row(
+                        id="2",
+                        company_name="Simplify Co",
+                        title="Technical Marketing Engineer Intern",
+                    ),
+                ],
+            ),
+            patch("internship_notifier.cli.fetch_quant_scraper", return_value=snapshot),
+        ):
+            code = run(["--config", str(cfg), "--state-path", str(state_path)])
+
+        assert code == 0
+        output = capsys.readouterr().out
+        assert "GoodQuant" in output
+        assert "Simplify Co" in output
+        assert "SkipQuant" not in output
+        loaded = load_state(state_path)
+        assert "qs:url:jobs.example/swe" in loaded.seen_ids
+        assert "qs:url:jobs.example/marketing" not in loaded.seen_ids
+        assert "2" in loaded.seen_ids
 
     def test_first_poll_marks_current_quant_roles_without_email(
         self, tmp_path, clear_smtp_env, capsys
@@ -1484,7 +1548,7 @@ class TestQuantScraperPoll:
 
         assert code == 0
         output = capsys.readouterr().out
-        assert "Jane Street | Winter Intern (Reposted) |" in output
+        assert "Jane Street | Winter Software Intern (Reposted) |" in output
         assert "https://jobs.example/repost" in output
         loaded = load_state(state_path)
         assert loaded.quant_scraper_posted[listing_id] == "2026-11-13"

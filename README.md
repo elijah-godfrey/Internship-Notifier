@@ -21,6 +21,14 @@ Quant-scraper graduate roles and insight programmes are not tracked. The first
 poll after this source is added marks the internships already in those READMEs
 as seen, so the backlog is not emailed. Later polls email a role from those
 READMEs only when it is new there and SimplifyJobs does not already list it.
+Quant-scraper titles also have to look software-related, including software,
+quant development, infrastructure, data engineering, and security. An AI
+word alone does not keep a title. Marketing, account, strategy, scientific
+modeling, hardware, support, researcher, research engineer, scientist, SRE,
+machine learning, math libraries, QA, SDET, test development, software
+validation, technical writer, data science, cybersecurity, and 16-month
+titles are skipped.
+SimplifyJobs keeps its own category filter.
 
 ## 1) Install
 
@@ -38,8 +46,9 @@ Set what you want to track:
 - `all_categories = true` to include all categories for that source
 - `categories = [...]` only matters when `all_categories = false`
 - `exclude_categories = [...]` drops those categories after the allow-list. A README name such as `"Hardware Engineering"` also matches the short tag stored on most listings, such as `"Hardware"`
-- `countries = ["United States", "Canada", "United Kingdom"]` keeps a listing only when a location is in one of those countries. Quant-scraper roles use the country codes on quant-scraper.com. SimplifyJobs roles are matched from the city and state text. A role listed in more than one country stays if any of them is allowed.
+- `countries = ["United States", "Canada"]` keeps a listing only when a location is in one of those countries. Quant-scraper roles use the country codes on quant-scraper.com. SimplifyJobs roles are matched from the city and state text. A role listed in more than one country stays if any of them is allowed.
 - `include_graduate_degrees = false` sends a role only when a bachelor's or associate's degree is accepted. Master's, PhD, and MBA-only roles are skipped. Omit the setting, or set it to `true`, to keep those roles and label them in the email.
+- Quant-scraper listings are also limited to software-related titles. That check does not apply to SimplifyJobs.
 
 If you change filters later, run bootstrap again once.
 

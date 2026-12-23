@@ -8,7 +8,7 @@ all_categories = true
 exclude_categories = ["Hardware Engineering", "Product Management"]
 
 # Keep a listing when any of its locations is in one of these countries.
-countries = ["United States", "Canada", "United Kingdom"]
+countries = ["United States", "Canada"]
 
 # false sends a role only when a bachelor's or associate's student can apply.
 # true also sends master's, PhD, and MBA-only roles.
