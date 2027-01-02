@@ -174,8 +174,8 @@ class TestOpenAIPrestigeRanker:
         client = MagicMock()
         ranker = OpenAIPrestigeRanker(client=client)
 
-        with pytest.raises(ValueError, match="at most 1"):
-            ranker.rank_companies(["Acme", "Beta"])
+        with pytest.raises(ValueError, match="at most 10"):
+            ranker.rank_companies([f"Company {index}" for index in range(11)])
         client.responses.parse.assert_not_called()
 
         client.responses.parse.side_effect = [
@@ -239,9 +239,9 @@ class TestOpenAIPrestigeRanker:
         )
         ranker = OpenAIPrestigeRanker(client=client)
 
-        with pytest.raises(ValueError, match="at most 1"):
+        with pytest.raises(PrestigeRankingError, match="omitted"):
             ranker.rank_companies(["Acme", "Beta"])
-        client.responses.parse.assert_not_called()
+        client.responses.parse.assert_called_once()
 
     def test_model_can_be_overridden(self) -> None:
         client = MagicMock()
@@ -364,6 +364,60 @@ class TestStaleRefresh:
             reviewed_at=date(2026, 7, 17),
         )
 
+    def test_refresh_batches_stale_companies_together(self) -> None:
+        cache = PrestigeCache()
+        cache.put(
+            CompanyPrestige(
+                display_name="First",
+                prestige_score=60,
+                confidence="low",
+                reason="Old assessment.",
+                reviewed_at=date(2025, 1, 1),
+                model="old-model",
+            )
+        )
+        cache.put(
+            CompanyPrestige(
+                display_name="Second",
+                prestige_score=70,
+                confidence="medium",
+                reason="Old assessment.",
+                reviewed_at=date(2025, 2, 1),
+                model="old-model",
+            )
+        )
+        ranker = MagicMock()
+        ranker.rank_companies.return_value = [
+            CompanyPrestige(
+                display_name="First",
+                prestige_score=61,
+                confidence="high",
+                reason="Refreshed assessment.",
+                reviewed_at=date(2026, 7, 17),
+                model="new-model",
+            ),
+            CompanyPrestige(
+                display_name="Second",
+                prestige_score=71,
+                confidence="high",
+                reason="Refreshed assessment.",
+                reviewed_at=date(2026, 7, 17),
+                model="new-model",
+            ),
+        ]
+
+        result = refresh_stale_companies(
+            cache,
+            ranker,
+            as_of=date(2026, 7, 17),
+        )
+
+        assert result.refreshed == 2
+        ranker.rank_companies.assert_called_once_with(
+            ["First", "Second"],
+            reviewed_at=date(2026, 7, 17),
+        )
+
     def test_refresh_failure_is_reported_and_other_entries_continue(self) -> None:
         cache = PrestigeCache()
         first = CompanyPrestige(
@@ -385,18 +439,19 @@ class TestStaleRefresh:
         cache.put(first)
         cache.put(second)
         ranker = MagicMock()
-        ranker.rank_companies.side_effect = [
+        ranker.rank_companies.side_effect = PrestigeRankingError(
+            "temporary API failure"
+        )
+        ranker.rank_company.side_effect = [
             PrestigeRankingError("temporary API failure"),
-            [
-                CompanyPrestige(
-                    display_name="Second",
-                    prestige_score=75,
-                    confidence="high",
-                    reason="Refreshed assessment.",
-                    reviewed_at=date(2026, 7, 17),
-                    model="new-model",
-                )
-            ],
+            CompanyPrestige(
+                display_name="Second",
+                prestige_score=75,
+                confidence="high",
+                reason="Refreshed assessment.",
+                reviewed_at=date(2026, 7, 17),
+                model="new-model",
+            ),
         ]
 
         result = refresh_stale_companies(

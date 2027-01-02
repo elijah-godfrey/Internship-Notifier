@@ -13,6 +13,7 @@ from internship_notifier.prestige import (
     PRESTIGE_RUBRIC_VERSION,
     CompanyPrestige,
     PrestigeCache,
+    assessment_is_stale,
     load_prestige_cache,
     meets_prestige_threshold,
     normalize_company_name,
@@ -197,7 +198,7 @@ class TestPrestigeCache:
         )
         assert cache.stale_assessments(as_of=date(2026, 7, 17)) == []
 
-    def test_stale_assessments_skip_previous_rubric(self) -> None:
+    def test_stale_assessments_include_previous_rubric(self) -> None:
         cache = PrestigeCache()
         cache.put(
             _assessment(
@@ -207,11 +208,13 @@ class TestPrestigeCache:
                 rubric_version="prestige-v1",
             )
         )
-        assert cache.stale_assessments(as_of=date(2026, 7, 17)) == []
+        stale = cache.stale_assessments(as_of=date(2026, 7, 17))
+        assert [entry.display_name for entry in stale] == ["Old Rubric"]
+        assert assessment_is_stale(stale[0], as_of=date(2026, 7, 17))
 
-    def test_stale_assessments_default_limit_is_25(self) -> None:
+    def test_stale_assessments_default_limit_is_50(self) -> None:
         cache = PrestigeCache()
-        for index in range(30):
+        for index in range(55):
             cache.put(
                 _assessment(
                     display_name=f"Company {index}",
@@ -219,7 +222,7 @@ class TestPrestigeCache:
                     reviewed_at=date(2025, 1, 1),
                 )
             )
-        assert len(cache.stale_assessments(as_of=date(2026, 7, 17))) == 25
+        assert len(cache.stale_assessments(as_of=date(2026, 7, 17))) == 50
 
     def test_save_and_load_roundtrip(self, tmp_path) -> None:
         path = tmp_path / "cache.json"

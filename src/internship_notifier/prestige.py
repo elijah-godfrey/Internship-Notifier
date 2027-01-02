@@ -21,7 +21,7 @@ from internship_notifier.state import default_state_path
 CACHE_SCHEMA_VERSION = 1
 PRESTIGE_RUBRIC_VERSION = "prestige-v2"
 DEFAULT_REFRESH_AFTER_MONTHS = 4
-DEFAULT_MAX_REFRESHES_PER_RUN = 25
+DEFAULT_MAX_REFRESHES_PER_RUN = 50
 Confidence = Literal["low", "medium", "high"]
 ALLOWED_CONFIDENCE: frozenset[str] = frozenset({"low", "medium", "high"})
 
@@ -288,23 +288,19 @@ class PrestigeCache:
         refresh_after_months: int = DEFAULT_REFRESH_AFTER_MONTHS,
         limit: int = DEFAULT_MAX_REFRESHES_PER_RUN,
     ) -> list[CompanyPrestige]:
-        """Return oldest stale current-rubric assessments, capped per run.
-
-        Scores from an older rubric are left for the manual rerank command so a
-        scheduled poll does not migrate the whole cache.
-        """
+        """Return oldest stale automatic assessments, capped per run."""
         if refresh_after_months < 1:
             raise ValueError("refresh_after_months must be at least 1")
         if limit < 0:
             raise ValueError("limit must not be negative")
-        cutoff = _months_before(as_of or date.today(), refresh_after_months)
+        review_date = as_of or date.today()
         stale = [
             assessment
             for assessment in self.companies.values()
-            if (
-                not assessment.manual_override
-                and assessment.rubric_version == PRESTIGE_RUBRIC_VERSION
-                and assessment.reviewed_at <= cutoff
+            if assessment_is_stale(
+                assessment,
+                as_of=review_date,
+                refresh_after_months=refresh_after_months,
             )
         ]
         return sorted(stale, key=lambda assessment: assessment.reviewed_at)[:limit]
@@ -393,6 +389,26 @@ def resolve_minimum_score(
         return None
     benchmark = cache.get(config.benchmark_company)
     return benchmark.prestige_score if benchmark is not None else None
+
+
+def assessment_is_stale(
+    assessment: CompanyPrestige,
+    *,
+    as_of: date | None = None,
+    refresh_after_months: int = DEFAULT_REFRESH_AFTER_MONTHS,
+) -> bool:
+    """Return whether an automatic score is old enough to refresh.
+
+    Manual overrides stay frozen. Rubric version does not matter: every
+    automatic score is eligible once its review date is at least
+    ``refresh_after_months`` old.
+    """
+    if refresh_after_months < 1:
+        raise ValueError("refresh_after_months must be at least 1")
+    if assessment.manual_override:
+        return False
+    cutoff = _months_before(as_of or date.today(), refresh_after_months)
+    return assessment.reviewed_at <= cutoff
 
 
 def meets_prestige_threshold(prestige_score: int, minimum_score: int) -> bool:

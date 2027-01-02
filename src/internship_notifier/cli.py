@@ -22,6 +22,7 @@ from internship_notifier.config_toml import (
 )
 from internship_notifier.prestige import (
     PrestigeCache,
+    assessment_is_stale,
     load_prestige_cache,
     meets_prestige_threshold,
     normalize_company_name,
@@ -29,10 +30,11 @@ from internship_notifier.prestige import (
     save_prestige_cache,
 )
 from internship_notifier.prestige_ranker import (
+    DEFAULT_REFRESH_BATCH_SIZE,
     OpenAIPrestigeRanker,
     PrestigeRankingError,
     get_or_rank_companies,
-    refresh_stale_companies,
+    refresh_companies,
 )
 from internship_notifier.quant_scraper import (
     collect_url_keys,
@@ -45,7 +47,6 @@ from internship_notifier.state import NotifierState, load_state, save_state
 
 # Leave room in the 10-minute poll gap for the email and the state commit.
 DEFAULT_RANKING_BUDGET_SECONDS = 480
-IDLE_PRESTIGE_REFRESH_LIMIT = 1
 # A quant-scraper role can be emailed once when it is new, then once more when
 # its posted date moves later. Further later dates are recorded and stay quiet.
 MAX_QUANT_REPOSTS = 1
@@ -289,16 +290,26 @@ def _send_notification_batch(
     print(f"Sent email to {settings.mail_to}.", file=sys.stderr)
 
 
+def _remaining_budget(deadline: float) -> float:
+    """Return seconds left before ``deadline``, or zero when it has passed."""
+    return max(0.0, deadline - time.monotonic())
+
+
 def _refresh_prestige_cache(
     config: PrestigeTomlConfig,
     cache: PrestigeCache,
     cache_path: Path | None,
     *,
     dry_run: bool,
-    limit: int,
+    budget_seconds: float,
 ) -> None:
-    """Refresh a few stale scores on a poll that has nothing new to rank."""
-    if not config.enabled or dry_run or limit < 1 or not cache.stale_assessments(limit=limit):
+    """Refresh stale scores in batches while ranking time remains."""
+    if (
+        not config.enabled
+        or dry_run
+        or budget_seconds <= 0
+        or not cache.stale_assessments(limit=1)
+    ):
         return
     try:
         ranker = OpenAIPrestigeRanker()
@@ -306,21 +317,44 @@ def _refresh_prestige_cache(
         print(f"Warning: prestige cache refresh skipped: {exc}", file=sys.stderr)
         return
 
-    result = refresh_stale_companies(
-        cache,
-        ranker,
-        limit=limit,
-        on_cache_change=lambda changed_cache: save_prestige_cache(
-            changed_cache,
-            cache_path,
-        ),
-    )
-    print(
-        f"Prestige cache refresh: {result.refreshed} updated, "
-        f"{len(result.failures)} failed.",
-        file=sys.stderr,
-    )
-    for failure in result.failures:
+    deadline = time.monotonic() + budget_seconds
+    refreshed = 0
+    failures: list[str] = []
+    failed_keys: set[str] = set()
+    while _remaining_budget(deadline) > 0:
+        stale = [
+            assessment
+            for assessment in cache.stale_assessments(
+                limit=DEFAULT_REFRESH_BATCH_SIZE + len(failed_keys)
+            )
+            if normalize_company_name(assessment.display_name) not in failed_keys
+        ][:DEFAULT_REFRESH_BATCH_SIZE]
+        if not stale:
+            break
+        result = refresh_companies(
+            cache,
+            ranker,
+            [assessment.display_name for assessment in stale],
+            on_cache_change=lambda changed_cache: save_prestige_cache(
+                changed_cache,
+                cache_path,
+            ),
+        )
+        refreshed += result.refreshed
+        failures.extend(result.failures)
+        failed_keys.update(
+            normalize_company_name(failure.split(":", 1)[0])
+            for failure in result.failures
+        )
+        if result.refreshed == 0:
+            break
+    if refreshed or failures:
+        print(
+            f"Prestige cache refresh: {refreshed} updated, "
+            f"{len(failures)} failed.",
+            file=sys.stderr,
+        )
+    for failure in failures:
         print(f"Warning: prestige refresh failed for {failure}", file=sys.stderr)
 
 
@@ -329,7 +363,7 @@ def _rank_until_budget(
     groups: dict[str, list[dict[str, Any]]],
     cache: PrestigeCache,
     *,
-    budget_seconds: float,
+    deadline: float,
     dry_run: bool,
     cache_path: Path | None,
 ) -> tuple[list[str], list[str]]:
@@ -338,10 +372,9 @@ def _rank_until_budget(
     Returns the companies that now have a score, and the companies left unseen.
     A failed lookup stays in the deferred list so the next poll can retry it.
     """
-    if not order or budget_seconds <= 0:
+    if not order or _remaining_budget(deadline) <= 0:
         return [], list(order)
     ranker = OpenAIPrestigeRanker()
-    deadline = time.monotonic() + budget_seconds
     ranked: list[str] = []
     deferred: list[str] = []
     for index, key in enumerate(order):
@@ -371,6 +404,73 @@ def _rank_until_budget(
     return ranked, deferred
 
 
+def _refresh_listed_until_budget(
+    order: list[str],
+    groups: dict[str, list[dict[str, Any]]],
+    cache: PrestigeCache,
+    *,
+    deadline: float,
+    dry_run: bool,
+    cache_path: Path | None,
+) -> tuple[list[str], list[str]]:
+    """Refresh stale listed companies in batches before they are filtered.
+
+    Returns the companies that now have a fresh score, and the companies left
+    unseen. A failed refresh stays deferred so the next poll can retry it.
+    """
+    if not order:
+        return [], []
+    if _remaining_budget(deadline) <= 0:
+        return [], list(order)
+    try:
+        ranker = OpenAIPrestigeRanker()
+    except RuntimeError as exc:
+        print(f"Warning: prestige refresh skipped: {exc}", file=sys.stderr)
+        return [], list(order)
+
+    refreshed: list[str] = []
+    deferred: list[str] = []
+    for start in range(0, len(order), DEFAULT_REFRESH_BATCH_SIZE):
+        batch = order[start : start + DEFAULT_REFRESH_BATCH_SIZE]
+        if time.monotonic() >= deadline:
+            deferred.extend(order[start:])
+            break
+        names = [_company_name(groups[key][0]) for key in batch]
+        result = refresh_companies(
+            cache,
+            ranker,
+            names,
+            on_cache_change=(
+                None
+                if dry_run
+                else lambda changed_cache: save_prestige_cache(
+                    changed_cache,
+                    cache_path,
+                )
+            ),
+        )
+        failed_names = {
+            failure.split(":", 1)[0] for failure in result.failures
+        }
+        for key, name in zip(batch, names, strict=True):
+            assessment = cache.get(name)
+            if (
+                assessment is None
+                or assessment_is_stale(assessment)
+                or name in failed_names
+            ):
+                print(
+                    f"Warning: prestige refresh failed for {name}",
+                    file=sys.stderr,
+                )
+                deferred.append(key)
+                continue
+            refreshed.append(key)
+        for failure in result.failures:
+            print(f"Warning: prestige refresh failed for {failure}", file=sys.stderr)
+    return refreshed, deferred
+
+
 def _ensure_prestige_threshold(
     config: PrestigeTomlConfig,
     cache: PrestigeCache,
@@ -380,18 +480,43 @@ def _ensure_prestige_threshold(
 ) -> int | None:
     """Return the prestige cutoff, ranking the benchmark company when it is new."""
     benchmark = config.benchmark_company
-    if benchmark is not None and cache.get(benchmark) is None:
+    assessment = cache.get(benchmark) if benchmark is not None else None
+    if benchmark is not None and (
+        assessment is None or assessment_is_stale(assessment)
+    ):
         try:
-            get_or_rank_companies(
-                [benchmark],
-                cache,
-                OpenAIPrestigeRanker(),
-                on_cache_change=(
-                    None
-                    if dry_run
-                    else lambda changed_cache: save_prestige_cache(changed_cache, cache_path)
-                ),
-            )
+            ranker = OpenAIPrestigeRanker()
+            if assessment is None:
+                get_or_rank_companies(
+                    [benchmark],
+                    cache,
+                    ranker,
+                    on_cache_change=(
+                        None
+                        if dry_run
+                        else lambda changed_cache: save_prestige_cache(
+                            changed_cache, cache_path
+                        )
+                    ),
+                )
+            else:
+                result = refresh_companies(
+                    cache,
+                    ranker,
+                    [benchmark],
+                    on_cache_change=(
+                        None
+                        if dry_run
+                        else lambda changed_cache: save_prestige_cache(
+                            changed_cache, cache_path
+                        )
+                    ),
+                )
+                refreshed = cache.get(benchmark)
+                if result.failures or refreshed is None or assessment_is_stale(refreshed):
+                    raise PrestigeRankingError(
+                        f"could not refresh stale benchmark company {benchmark}"
+                    )
         except (PrestigeRankingError, RuntimeError) as exc:
             print(f"Warning: could not rank benchmark company: {exc}", file=sys.stderr)
             return None
@@ -673,8 +798,8 @@ def run(argv: list[str] | None = None) -> int:
         "--ranking-budget-seconds",
         type=float,
         default=DEFAULT_RANKING_BUDGET_SECONDS,
-        help="Stop starting new company lookups after this many seconds "
-        "(default: %(default)s). Companies that already have a score are still emailed.",
+        help="Stop starting new company lookups or refreshes after this many seconds "
+        "(default: %(default)s). Companies with a fresh cached score are still emailed.",
     )
     ns = parser.parse_args(argv)
     if ns.ranking_budget_seconds < 0:
@@ -738,7 +863,7 @@ def run(argv: list[str] | None = None) -> int:
             prestige_cache,
             prestige_cache_path,
             dry_run=ns.dry_run,
-            limit=IDLE_PRESTIGE_REFRESH_LIMIT,
+            budget_seconds=ns.ranking_budget_seconds,
         )
         return 0
 
@@ -759,7 +884,7 @@ def run(argv: list[str] | None = None) -> int:
             prestige_cache,
             prestige_cache_path,
             dry_run=ns.dry_run,
-            limit=IDLE_PRESTIGE_REFRESH_LIMIT,
+            budget_seconds=ns.ranking_budget_seconds,
         )
         return 0
 
@@ -895,7 +1020,7 @@ def run(argv: list[str] | None = None) -> int:
             prestige_cache,
             prestige_cache_path,
             dry_run=ns.dry_run,
-            limit=IDLE_PRESTIGE_REFRESH_LIMIT,
+            budget_seconds=ns.ranking_budget_seconds,
         )
         return _finish_poll(
             state,
@@ -953,9 +1078,20 @@ def run(argv: list[str] | None = None) -> int:
         )
 
     order, groups = _group_rows_by_company(new_rows)
-    known = [key for key in order if prestige_cache.get(_company_name(groups[key][0]))]
-    unknown = [key for key in order if key not in set(known)]
-    known_rows = [row for key in known for row in groups[key]]
+    fresh_known: list[str] = []
+    stale_known: list[str] = []
+    unknown: list[str] = []
+    for key in order:
+        assessment = prestige_cache.get(_company_name(groups[key][0]))
+        if assessment is None:
+            unknown.append(key)
+        elif assessment_is_stale(assessment):
+            stale_known.append(key)
+        else:
+            fresh_known.append(key)
+
+    deadline = time.monotonic() + ns.ranking_budget_seconds
+    known_rows = [row for key in fresh_known for row in groups[key]]
     known_eligible = _eligible_rows(known_rows, prestige_cache, threshold)
     _deliver_notifications(
         known_eligible,
@@ -976,8 +1112,44 @@ def run(argv: list[str] | None = None) -> int:
             quant_shas=quant_shas_when_complete,
         )
 
-    ranked: list[str] = []
+    refreshed: list[str] = []
     deferred: list[str] = []
+    if stale_known:
+        print(
+            f"Prestige refresh: {len(stale_known)} stale listed company or companies, "
+            f"up to {DEFAULT_REFRESH_BATCH_SIZE} per request.",
+            file=sys.stderr,
+        )
+        refreshed, deferred = _refresh_listed_until_budget(
+            stale_known,
+            groups,
+            prestige_cache,
+            deadline=deadline,
+            dry_run=ns.dry_run,
+            cache_path=prestige_cache_path,
+        )
+    refreshed_rows = [row for key in refreshed for row in groups[key]]
+    refreshed_eligible = _eligible_rows(refreshed_rows, prestige_cache, threshold)
+    _deliver_notifications(
+        refreshed_eligible,
+        state=state,
+        prestige_config=prestige_config,
+        prestige_cache=prestige_cache,
+        dry_run=ns.dry_run,
+    )
+    if not ns.dry_run and refreshed_rows:
+        _finish_poll(
+            state,
+            state_path,
+            new_sha=new_sha,
+            decided_rows=refreshed_rows,
+            dry_run=False,
+            complete=False,
+            closed_ids=closed_ids,
+            quant_shas=quant_shas_when_complete,
+        )
+
+    ranked: list[str] = []
     if unknown:
         print(
             f"Prestige ranking: {len(unknown)} uncached company or companies, "
@@ -985,17 +1157,18 @@ def run(argv: list[str] | None = None) -> int:
             file=sys.stderr,
         )
         try:
-            ranked, deferred = _rank_until_budget(
+            ranked, unknown_deferred = _rank_until_budget(
                 unknown,
                 groups,
                 prestige_cache,
-                budget_seconds=ns.ranking_budget_seconds,
+                deadline=deadline,
                 dry_run=ns.dry_run,
                 cache_path=prestige_cache_path,
             )
+            deferred.extend(unknown_deferred)
         except RuntimeError as exc:
             print(f"Warning: prestige ranking skipped: {exc}", file=sys.stderr)
-            deferred = list(unknown)
+            deferred.extend(unknown)
 
     ranked_rows = [row for key in ranked for row in groups[key]]
     ranked_eligible = _eligible_rows(ranked_rows, prestige_cache, threshold)
@@ -1006,9 +1179,10 @@ def run(argv: list[str] | None = None) -> int:
         prestige_cache=prestige_cache,
         dry_run=ns.dry_run,
     )
-    decided = [*known_rows, *ranked_rows]
+    decided = [*known_rows, *refreshed_rows, *ranked_rows]
     print(
-        f"Prestige filter: {len(known_eligible) + len(ranked_eligible)} of "
+        "Prestige filter: "
+        f"{len(known_eligible) + len(refreshed_eligible) + len(ranked_eligible)} of "
         f"{len(decided)} decided listing(s) met minimum score {threshold}.",
         file=sys.stderr,
     )
@@ -1021,16 +1195,37 @@ def run(argv: list[str] | None = None) -> int:
     if ns.dry_run:
         print(
             f"Dry-run: {len(new_rows)} new listing(s), "
-            f"{len(known_eligible) + len(ranked_eligible)} eligible "
+            f"{len(known_eligible) + len(refreshed_eligible) + len(ranked_eligible)} "
+            "eligible "
             "(state and prestige cache not saved).",
             file=sys.stderr,
         )
         return 0
+    if not ns.dry_run and ranked_rows:
+        _finish_poll(
+            state,
+            state_path,
+            new_sha=new_sha,
+            decided_rows=ranked_rows,
+            dry_run=False,
+            complete=False,
+            closed_ids=closed_ids,
+            quant_shas=quant_shas_when_complete,
+        )
+    remaining = _remaining_budget(deadline)
+    if remaining > 0:
+        _refresh_prestige_cache(
+            prestige_config,
+            prestige_cache,
+            prestige_cache_path,
+            dry_run=ns.dry_run,
+            budget_seconds=remaining,
+        )
     return _finish_poll(
         state,
         state_path,
         new_sha=new_sha,
-        decided_rows=ranked_rows,
+        decided_rows=[],
         dry_run=False,
         complete=not deferred,
         closed_ids=closed_ids,

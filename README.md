@@ -76,15 +76,21 @@ balance, location, and return-offer odds are deliberately excluded.
 
 The first time an unknown company appears, GPT-5.6 Terra searches the company's
 site and public coverage, then ranks that one company and writes the result to
-`.github/company-prestige-cache.json`. Later listings reuse the cached score.
-Automatic scores already on the current rubric are refreshed after four months,
-at most 25 per workflow run. Entries with `"manual_override": true` are never
-refreshed automatically.
+`.github/company-prestige-cache.json`. Later listings reuse the cached score
+when it is still fresh. After four months, every automatic score is stale,
+including scores from an older rubric. A new listing for a stale company
+refreshes that company first, in batches of up to 10, and uses the new score.
+If that refresh cannot finish in the current poll, the listing stays unseen
+and is retried later. Quiet polls keep refreshing the rest of the stale cache
+in the same batches, oldest first, until the ranking time budget runs out.
+Entries with `"manual_override": true` are never refreshed automatically.
 
-To rescore companies ranked before web search, run the low-confidence pass until
-it selects nothing, then the medium-confidence pass. High-confidence scores are
-left as they are. Each company is one request, and the cache is saved after
-every success, so you can stop and continue:
+To rescore companies ranked before web search without waiting for the
+four-month refresh, run the low-confidence pass until it selects nothing, then
+the medium-confidence pass. High-confidence old-rubric scores are also picked
+up by the automatic four-month refresh. Each manual rerank company is one
+request, and the cache is saved after every success, so you can stop and
+continue:
 
 ```bash
 python -m internship_notifier.rerank_prestige --confidence low --limit 20

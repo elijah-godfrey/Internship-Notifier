@@ -93,7 +93,7 @@ def _prestige_assessment(
     score: int,
     *,
     aliases: tuple[str, ...] = (),
-    reviewed_at: date = date(2026, 7, 17),
+    reviewed_at: date | None = None,
     manual_override: bool = False,
 ) -> CompanyPrestige:
     return CompanyPrestige(
@@ -101,7 +101,7 @@ def _prestige_assessment(
         prestige_score=score,
         confidence="high",
         reason="Test prestige assessment.",
-        reviewed_at=reviewed_at,
+        reviewed_at=reviewed_at or date.today(),
         model="test-model",
         aliases=aliases,
         manual_override=manual_override,
@@ -1115,7 +1115,7 @@ class TestRunPrestigeFiltering:
         assert loaded.listings_sha == "old"
         assert load_prestige_cache(cache_path).get("Beta") is not None
 
-    def test_idle_poll_refreshes_only_one_stale_company(
+    def test_idle_poll_refreshes_stale_companies_in_one_batch(
         self, tmp_path, clear_smtp_env
     ) -> None:
         cfg = _write_notifier(tmp_path, minimum_score=75)
@@ -1138,8 +1138,11 @@ class TestRunPrestigeFiltering:
         ranker = MagicMock()
 
         def rank_companies(names: list[str], reviewed_at: object = None) -> list:
-            assert names == ["Older"]
-            return [_prestige_assessment("Older", 80)]
+            assert names == ["Older", "Newer"]
+            return [
+                _prestige_assessment("Older", 80),
+                _prestige_assessment("Newer", 70),
+            ]
 
         ranker.rank_companies.side_effect = rank_companies
 
@@ -1169,7 +1172,97 @@ class TestRunPrestigeFiltering:
         assert cache.get("Older") is not None
         assert cache.get("Older").prestige_score == 80
         assert cache.get("Newer") is not None
-        assert cache.get("Newer").prestige_score == 10
+        assert cache.get("Newer").prestige_score == 70
+
+    def test_stale_listed_company_is_refreshed_before_filtering(
+        self, tmp_path, clear_smtp_env, capsys
+    ) -> None:
+        cfg = _write_notifier(tmp_path, minimum_score=75)
+        state_path = tmp_path / "state.json"
+        cache_path = tmp_path / "company-prestige-cache.json"
+        _write_state(state_path, NotifierState(listings_sha="old", seen_ids={"old"}))
+        _write_prestige_cache(
+            cache_path,
+            _prestige_assessment("Acme", 70, reviewed_at=date(2025, 1, 1)),
+        )
+        ranker = MagicMock()
+        ranker.rank_companies.return_value = [_prestige_assessment("Acme", 88)]
+        meta = {"sha": "new", "size": 1, "download_url": "https://example.com/raw"}
+
+        with (
+            patch(
+                "internship_notifier.github_listings.get_listings_metadata",
+                return_value=meta,
+            ),
+            patch(
+                "internship_notifier.github_listings.fetch_listings_json",
+                return_value=[_offseason_row(id="1", company_name="Acme")],
+            ),
+            patch(
+                "internship_notifier.cli.OpenAIPrestigeRanker",
+                return_value=ranker,
+            ),
+        ):
+            code = run(
+                [
+                    "--config",
+                    str(cfg),
+                    "--state-path",
+                    str(state_path),
+                ]
+            )
+
+        assert code == 0
+        ranker.rank_companies.assert_called()
+        assert load_prestige_cache(cache_path).get("Acme").prestige_score == 88
+        assert "Acme" in capsys.readouterr().out
+        assert "1" in load_state(state_path).seen_ids
+
+    def test_failed_stale_refresh_defers_the_listing(
+        self, tmp_path, clear_smtp_env, capsys
+    ) -> None:
+        cfg = _write_notifier(tmp_path, minimum_score=75)
+        state_path = tmp_path / "state.json"
+        cache_path = tmp_path / "company-prestige-cache.json"
+        _write_state(state_path, NotifierState(listings_sha="old", seen_ids={"old"}))
+        _write_prestige_cache(
+            cache_path,
+            _prestige_assessment("Acme", 90, reviewed_at=date(2025, 1, 1)),
+        )
+        ranker = MagicMock()
+        ranker.rank_companies.side_effect = PrestigeRankingError("API unavailable")
+        ranker.rank_company.side_effect = PrestigeRankingError("API unavailable")
+        meta = {"sha": "new", "size": 1, "download_url": "https://example.com/raw"}
+
+        with (
+            patch(
+                "internship_notifier.github_listings.get_listings_metadata",
+                return_value=meta,
+            ),
+            patch(
+                "internship_notifier.github_listings.fetch_listings_json",
+                return_value=[_offseason_row(id="1", company_name="Acme")],
+            ),
+            patch(
+                "internship_notifier.cli.OpenAIPrestigeRanker",
+                return_value=ranker,
+            ),
+        ):
+            code = run(
+                [
+                    "--config",
+                    str(cfg),
+                    "--state-path",
+                    str(state_path),
+                ]
+            )
+
+        assert code == 0
+        assert "Acme" not in capsys.readouterr().out
+        loaded = load_state(state_path)
+        assert "1" not in loaded.seen_ids
+        assert loaded.listings_sha == "old"
+        assert load_prestige_cache(cache_path).get("Acme").prestige_score == 90
 
     def test_only_eligible_rows_are_emailed(
         self, tmp_path, monkeypatch: pytest.MonkeyPatch
